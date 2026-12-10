@@ -354,7 +354,7 @@
     var shown = filtered.slice(0, visibleLimit);
     grid.innerHTML = shown.map(productCard).join('');
     var count = $('#resultCount');
-    if (count) count.textContent = shown.length + ' / ' + filtered.length + ' ' + t('cat.count');
+    if (count) count.textContent = shown.length + ' / ' + (filtered.length > 200 ? '200+' : filtered.length) + ' ' + t('cat.count');
     var empty = $('#emptyState');
     if (empty) empty.style.display = filtered.length ? 'none' : 'block';
     var loadMore = $('#loadMore');
