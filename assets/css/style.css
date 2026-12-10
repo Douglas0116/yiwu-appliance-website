@@ -215,13 +215,12 @@ svg { display: block; }
 .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--green-line); }
 .product-card.hidden { display: none; }
 .product-media {
-  position: relative; block-size: 168px; padding: 12px;
-  background: radial-gradient(circle at 50% 40%, #fff 0, var(--green-soft) 78%);
+  position: relative; aspect-ratio: 1 / 1; padding: 0;
+  background: #fff;
   display: grid; place-items: center; overflow: hidden;
 }
-.product-media::after { content: ''; position: absolute; inset-block-end: -30px; inset-inline-end: -20px; inline-size: 90px; block-size: 90px; border-radius: 50%; background: rgba(0,207,110,.08); }
 .product-media img { position: relative; z-index: 1; inline-size: 100%; block-size: 100%; object-fit: contain; transition: transform .35s; }
-.product-card:hover .product-media img { transform: scale(1.06) translateY(-2px); }
+.product-card:hover .product-media img { transform: none; }
 .product-badge { position: absolute; inset-block-start: 10px; inset-inline-start: 10px; z-index: 2; background: var(--coral); color: #fff; font-size: 9px; font-weight: 800; letter-spacing: .7px; padding: 4px 8px; border-radius: 99px; }
 .product-body { padding: 14px 15px 15px; display: flex; flex-direction: column; flex: 1; }
 .product-model { font-size: 10px; color: var(--green-dark); background: var(--green-soft); padding: 2px 7px; border-radius: 99px; font-weight: 800; letter-spacing: .8px; align-self: flex-start; }
@@ -284,8 +283,8 @@ svg { display: block; }
 
 /* ---------- 商品详情 ---------- */
 .product-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding-block: 38px; align-items: start; }
-.detail-media { background: radial-gradient(circle at 50% 40%, #fff, var(--green-soft)); border: 1px solid var(--green-line); border-radius: var(--radius-lg); padding: 28px; display: grid; place-items: center; }
-.detail-media img { inline-size: 100%; max-block-size: 380px; object-fit: contain; }
+.detail-media { background: #fff; border: 1px solid var(--green-line); border-radius: var(--radius-lg); padding: 0; display: grid; place-items: center; overflow: hidden; }
+.detail-media img { inline-size: 100%; block-size: auto; max-block-size: 760px; object-fit: contain; }
 .detail-info h1 { font-size: clamp(26px, 2.8vw, 36px); line-height: 1.2; margin: 6px 0 10px; letter-spacing: -1px; }
 .detail-model { color: var(--green-dark); background: var(--green-soft); padding: 3px 9px; border-radius: 99px; font-weight: 800; letter-spacing: 1px; font-size: 11px; display: inline-block; }
 .detail-price { font-size: 29px; font-weight: 800; color: var(--ink); margin: 14px 0 2px; letter-spacing: -1px; }
@@ -419,7 +418,7 @@ svg { display: block; }
 @media (max-width: 560px) {
   .category-grid, .value-grid { grid-template-columns: 1fr; }
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .product-media { block-size: 118px; padding: 8px; }
+  .product-media { aspect-ratio: 1 / 1; padding: 0; }
   .product-body { padding: 11px; }
   .product-body h3 { font-size: 12px; }
   .product-body p { font-size: 10.5px; min-block-size: 46px; }
@@ -452,7 +451,7 @@ svg { display: block; }
 .inquiry-close { border:0; background:var(--green-soft); width:36px; height:36px; border-radius:50%; font-size:22px; cursor:pointer; }
 .inquiry-items { flex:1; overflow:auto; padding:14px 18px; display:flex; flex-direction:column; gap:10px; }
 .inquiry-item { display:grid; grid-template-columns:64px 1fr 32px; gap:11px; align-items:center; border:1px solid var(--line); border-radius:12px; padding:9px; }
-.inquiry-item img { width:64px; height:48px; object-fit:contain; background:var(--green-tint); border-radius:8px; }
+.inquiry-item img { width:64px; height:64px; object-fit:contain; background:var(--green-tint); border-radius:8px; }
 .inquiry-item strong, .inquiry-item small { display:block; }
 .inquiry-item small { color:var(--muted); font-size:11px; margin-top:2px; }
 .inquiry-item button { border:0; background:transparent; font-size:20px; cursor:pointer; color:var(--muted); }

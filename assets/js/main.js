@@ -19,6 +19,39 @@
 
   function tr(v) { if (typeof v === 'string') return v; if (!v) return ''; return v[lang] || v.en || ''; }
   function t(k) { return (I18N[lang] && I18N[lang][k] != null) ? I18N[lang][k] : ((I18N.en && I18N.en[k]) || k); }
+
+  var SUBCATEGORY_NAMES = {
+    'Air Fryers': {zh:'空气炸锅',en:'Air Fryers',ar:'قلايات هوائية',fa:'سرخ‌کن‌های هوایی',fr:'Friteuses sans huile',es:'Freidoras de aire'},
+    'Food Processor': {zh:'食物料理机',en:'Food Processor',ar:'محضرة طعام',fa:'غذاساز',fr:'Robot culinaire',es:'Procesador de alimentos'},
+    'Mini Chopper': {zh:'迷你绞碎机',en:'Mini Chopper',ar:'مفرمة صغيرة',fa:'خردکن کوچک',fr:'Mini-hachoir',es:'Mini picadora'},
+    'Kettles': {zh:'电水壶',en:'Kettles',ar:'غلايات',fa:'کتری‌ها',fr:'Bouilloires',es:'Hervidores'},
+    'Electric Irons': {zh:'电熨斗',en:'Electric Irons',ar:'مكاوي كهربائية',fa:'اتوهای برقی',fr:'Fers électriques',es:'Planchas eléctricas'},
+    'Electric Oven': {zh:'电烤箱',en:'Electric Oven',ar:'فرن كهربائي',fa:'فر برقی',fr:'Four électrique',es:'Horno eléctrico'},
+    'Ice Makers': {zh:'制冰机',en:'Ice Makers',ar:'صانعات الثلج',fa:'یخ‌سازها',fr:'Machines à glaçons',es:'Fabricadoras de hielo'},
+    'Powder Crusher': {zh:'粉碎机',en:'Powder Crusher',ar:'مطحنة مسحوق',fa:'آسیاب پودر',fr:'Broyeur à poudre',es:'Trituradora de polvo'},
+    'Blenders': {zh:'搅拌机',en:'Blenders',ar:'خلاطات',fa:'مخلوط‌کن‌ها',fr:'Blenders',es:'Licuadoras'},
+    'Juicers': {zh:'榨汁机',en:'Juicers',ar:'عصارات',fa:'آبمیوه‌گیری‌ها',fr:'Extracteurs de jus',es:'Exprimidores'},
+    'Electric Cookers': {zh:'电饭煲',en:'Electric Cookers',ar:'طباخات كهربائية',fa:'پلوپزهای برقی',fr:'Cuiseurs électriques',es:'Ollas eléctricas'},
+    'Coffee Grinders': {zh:'咖啡研磨机',en:'Coffee Grinders',ar:'مطاحن قهوة',fa:'آسیاب‌های قهوه',fr:'Moulins à café',es:'Molinos de café'},
+    'Hand Mixers': {zh:'手持搅拌器',en:'Hand Mixers',ar:'خلاطات يدوية',fa:'همزن‌های دستی',fr:'Batteurs à main',es:'Batidoras de mano'},
+    'Breakfast Machines': {zh:'早餐机',en:'Breakfast Machines',ar:'أجهزة الإفطار',fa:'دستگاه‌های صبحانه',fr:'Appareils à petit-déjeuner',es:'Máquinas de desayuno'},
+    'Stoves & Hot Plates': {zh:'电炉',en:'Stoves & Hot Plates',ar:'مواقد وألواح تسخين',fa:'اجاق و صفحه برقی',fr:'Plaques de cuisson',es:'Placas de cocina'},
+    'Floral Tea Barrels': {zh:'茶水桶',en:'Hot Water Boilers',ar:'غلايات ماء ساخن',fa:'سماورهای برقی',fr:'Chauffe-eau',es:'Calentadores de agua'},
+    'Meat Grinders': {zh:'绞肉机',en:'Meat Grinders',ar:'مفارم لحم',fa:'چرخ گوشت‌ها',fr:'Hachoirs à viande',es:'Picadoras de carne'},
+    'Heaters': {zh:'取暖器',en:'Heaters',ar:'مدافئ',fa:'بخاری‌ها',fr:'Chauffages',es:'Calefactores'},
+    'Other Kitchenwares': {zh:'其他厨房用品',en:'Other Kitchenwares',ar:'أدوات مطبخ أخرى',fa:'سایر لوازم آشپزخانه',fr:'Autres ustensiles de cuisine',es:'Otros utensilios de cocina'},
+    'Hair Driers': {zh:'吹风机',en:'Hair Dryers',ar:'مجففات شعر',fa:'سشوارها',fr:'Sèche-cheveux',es:'Secadores de pelo'},
+    'Hair curlers': {zh:'卷发器',en:'Hair Curlers',ar:'أجهزة تجعيد الشعر',fa:'فرکننده‌های مو',fr:'Fers à boucler',es:'Rizadores de pelo'},
+    'Straightening Boards': {zh:'直发板',en:'Hair Straighteners',ar:'مملسات شعر',fa:'اتوهای مو',fr:'Lisseurs',es:'Planchas para el cabello'}
+  };
+  function subcategoryName(sub) { return tr(SUBCATEGORY_NAMES[sub] || sub); }
+  function displayModel(p) {
+    if (lang === 'zh') return p.item_no;
+    var model = String(p.item_no || '').replace(/（/g, '(').replace(/）/g, ')')
+      .replace(/^(\d+)型$/, 'Type $1').replace(/型/g, ' Type').replace(/直发板/g, '')
+      .replace(/\s+/g, ' ').trim();
+    return model || tr(p.name);
+  }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function $(sel) { return document.querySelector(sel); }
   function $$(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
@@ -35,7 +68,7 @@
   }
   function inquiryMessage() {
     var lines = inquiryProducts().map(function (p, i) {
-      return (i + 1) + '. ' + p.item_no + ' - ' + tr(p.name) + (p.pcs_per_ctn ? ' (' + p.pcs_per_ctn + ' pcs/ctn)' : '');
+      return (i + 1) + '. ' + displayModel(p) + ' - ' + tr(p.name) + (p.pcs_per_ctn ? ' (' + p.pcs_per_ctn + ' pcs/ctn)' : '');
     });
     return 'Hello MIXDOR, please send me quotations for these models:\n\n' + lines.join('\n') + '\n\nQuantity: ___\nDestination: ___\nOEM/private label: ___';
   }
@@ -71,8 +104,8 @@
     send.classList.toggle('disabled', !items.length);
     send.setAttribute('aria-disabled', items.length ? 'false' : 'true');
     $('#inquiryItems').innerHTML = items.length ? items.map(function (p) {
-      return '<div class="inquiry-item"><img src="assets/images/' + esc(productImage(p)) + '" alt="" width="64" height="48" loading="lazy" />' +
-        '<span><strong>' + esc(p.item_no) + '</strong><small>' + esc(tr(p.name)) + '</small></span>' +
+      return '<div class="inquiry-item"><img src="assets/images/' + esc(productImage(p)) + '" alt="" width="64" height="64" loading="lazy" />' +
+        '<span><strong>' + esc(displayModel(p)) + '</strong><small>' + esc(tr(p.name)) + '</small></span>' +
         '<button type="button" data-inquiry-remove="' + esc(p.id) + '" aria-label="Remove">×</button></div>';
     }).join('') : '<p class="inquiry-empty">' + esc(t('common.emptyInquiry')) + '</p>';
     $$('[data-inquiry-remove]').forEach(function (b) {
@@ -282,15 +315,15 @@
     var b = tr(p.badge);
     var nm = tr(p.name);
     var link = 'product.html?id=' + encodeURIComponent(p.id);
-    var wa = waLink('Hello MIXDOR, I am interested in ' + p.item_no + ' (' + nm + '). Please send me the quotation.');
+    var wa = waLink('Hello MIXDOR, I am interested in ' + displayModel(p) + ' (' + nm + '). Please send me the quotation.');
     var chips = '';
     if (p.pcs_per_ctn) chips += '<span>PCS/CTN: ' + esc(p.pcs_per_ctn) + '</span>';
     if (p.cbm) chips += '<span>CBM: ' + esc(p.cbm) + '</span>';
     return '<article class="product-card reveal" data-id="' + esc(p.id) + '">' +
       '<a class="product-media" href="' + link + '" aria-label="' + esc(nm) + '">' +
       (b ? '<span class="product-badge">' + esc(b) + '</span>' : '') +
-      '<img src="assets/images/' + esc(productImage(p)) + '" alt="' + esc(nm) + '" width="480" height="360" loading="lazy" /></a>' +
-      '<div class="product-body"><span class="product-model">' + esc(p.item_no) + '</span>' +
+      '<img src="assets/images/' + esc(productImage(p)) + '" alt="' + esc(nm) + '" width="1200" height="1200" loading="lazy" /></a>' +
+      '<div class="product-body"><span class="product-model">' + esc(displayModel(p)) + '</span>' +
       '<h3><a href="' + link + '">' + esc(nm) + '</a></h3><p>' + esc(productSummary(p)) + '</p>' +
       (chips ? '<div class="product-chips">' + chips + '</div>' : '') +
       '<div class="product-bottom">' +
@@ -316,9 +349,9 @@
       if (!query) return true;
       var cat = (SITE.categories || []).filter(function (c) { return c.key === p.category; })[0];
       var haystack = [
-        p.item_no, p.subcategory, p.power, p.pcs_per_ctn, p.ctn_size, p.cbm, p.nw_gw,
-        p.name && p.name.zh, p.name && p.name.en,
-        cat && cat.name.zh, cat && cat.name.en
+        p.item_no, displayModel(p), p.subcategory, subcategoryName(p.subcategory), p.power, p.pcs_per_ctn, p.ctn_size, p.cbm, p.nw_gw,
+        p.name && Object.values(p.name).join(' '),
+        cat && Object.values(cat.name).join(' ')
       ].join(' ').toLowerCase();
       return haystack.indexOf(query) >= 0;
     });
@@ -387,7 +420,7 @@
       if (activeSub !== 'all' && subs.indexOf(activeSub) < 0) activeSub = 'all';
       tools.innerHTML =
         '<label><span>' + esc(t('cat.subcategory')) + '</span><select id="subFilter"><option value="all">' + esc(t('cat.allSub')) + '</option>' +
-        subs.map(function (sub) { return '<option value="' + esc(sub) + '"' + (sub === activeSub ? ' selected' : '') + '>' + esc(sub) + '</option>'; }).join('') + '</select></label>' +
+        subs.map(function (sub) { return '<option value="' + esc(sub) + '"' + (sub === activeSub ? ' selected' : '') + '>' + esc(subcategoryName(sub)) + '</option>'; }).join('') + '</select></label>' +
         '<label><span>' + esc(t('cat.sort')) + '</span><select id="sortFilter">' +
         [['featured', t('cat.sortFeatured')], ['hot', t('cat.sortHot')], ['model', t('cat.sortModel')]].map(function (o) {
           return '<option value="' + o[0] + '"' + (o[0] === sortMode ? ' selected' : '') + '>' + esc(o[1]) + '</option>';
@@ -476,14 +509,14 @@
     var cat = (SITE.categories || []).filter(function (c) { return c.key === p.category; })[0];
     var nm = tr(p.name);
     updateProductSeo(p, nm, cat);
-    var wa = waLink('Hello MIXDOR, please quote ' + p.item_no + ' (' + nm + '). Quantity: ___ . Destination: ___ . OEM/private label: ___ .');
+    var wa = waLink('Hello MIXDOR, please quote ' + displayModel(p) + ' (' + nm + '). Quantity: ___ . Destination: ___ . OEM/private label: ___ .');
     box.innerHTML =
-      '<div class="detail-media"><img src="assets/images/' + esc(productImage(p)) + '" alt="' + esc(nm) + '" width="720" height="540" /></div>' +
+      '<div class="detail-media"><img src="assets/images/' + esc(productImage(p)) + '" alt="' + esc(nm) + '" width="1200" height="1200" /></div>' +
       '<div class="detail-info"><a class="back-link" href="categories.html?cat=' + esc(p.category) + '">← ' + esc(t('common.back')) + '</a>' +
       '<h1>' + esc(nm) + '</h1>' +
       '<table class="spec-table detail-spec-table"><tbody>' + specRows(p) + '</tbody></table>' +
       '<div class="detail-actions"><a class="btn btn-primary btn-lg" href="' + wa + '" target="_blank" rel="noopener">' + esc(t('common.inquireWa')) + '</a>' +
-      '<a class="btn btn-outline btn-lg" href="contact.html?product=' + encodeURIComponent(nm + ' ' + p.item_no) + '">' + esc(t('prod.inquire')) + '</a>' +
+      '<a class="btn btn-outline btn-lg" href="contact.html?product=' + encodeURIComponent(nm + ' ' + displayModel(p)) + '">' + esc(t('prod.inquire')) + '</a>' +
       '<button type="button" class="btn btn-outline btn-lg detail-add' + (inquiryIds.indexOf(p.id) >= 0 ? ' added' : '') + '" data-inquiry-toggle="' + esc(p.id) + '">' + esc(inquiryIds.indexOf(p.id) >= 0 ? t('common.added') : t('common.addInquiry')) + '</button></div>' +
       '</div>';
     var rel = $('#relatedProducts');
