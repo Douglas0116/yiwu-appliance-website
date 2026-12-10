@@ -23,7 +23,7 @@ window.SITE = {
   formEndpoint: '',
   formEmail: 'tianjialong0116@gmail.com',
   stats: [
-    { value: '249', label: { zh: '款产品型号', en: 'Product models', ar: 'موديل منتج', fa: 'مدل محصول', fr: 'Modèles de produits', es: 'Modelos de productos' } },
+    { value: '200+', label: { zh: '款产品', en: 'Products', ar: 'منتج', fa: 'محصول', fr: 'Produits', es: 'Productos' } },
     { value: '8', label: { zh: '大产品品类', en: 'Product categories', ar: 'فئات منتجات', fa: 'دسته محصول', fr: 'Catégories', es: 'Categorías' } },
     { value: 'OEM', label: { zh: '贴牌定制', en: 'Private label', ar: 'علامة خاصة', fa: 'برند خصوصی', fr: 'Marque privée', es: 'Marca privada' } },
     { value: 'ODM', label: { zh: '产品开发支持', en: 'Product development', ar: 'تطوير المنتجات', fa: 'توسعه محصول', fr: 'Développement produit', es: 'Desarrollo de productos' } }
