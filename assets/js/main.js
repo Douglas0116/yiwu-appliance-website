@@ -294,7 +294,7 @@
     var wa = waLink('Hello MIXDOR, I am interested in ' + p.item_no + ' (' + nm + '). Please send me the quotation, MOQ and full specifications.');
     var chips = '';
     if (p.pcs_per_ctn) chips += '<span>' + esc(p.pcs_per_ctn) + ' ' + esc(t('common.pcs')) + '</span>';
-    if (p.note) chips += '<span>MOQ: ' + esc(p.note) + '</span>';
+    if (p.note && /^[0-9]/.test(p.note)) chips += '<span>MOQ: ' + esc(p.note) + '</span>';
     if (p.cbm) chips += '<span>CBM: ' + esc(p.cbm) + '</span>';
     return '<article class="product-card reveal" data-id="' + esc(p.id) + '">' +
       '<a class="product-media" href="' + link + '" aria-label="' + esc(nm) + '">' +
@@ -492,7 +492,7 @@
       [t('common.carton'), p.ctn_size],
       [t('common.cbm'), p.cbm],
       [t('common.weight'), p.nw_gw],
-      [t('common.moq'), p.note]
+      [t('common.moq'), p.note && /^[0-9]/.test(p.note) ? p.note : '']
     ].filter(function (item) { return item[1]; });
     box.innerHTML =
       '<div class="detail-media"><img src="assets/images/' + esc(productImage(p)) + '" alt="' + esc(nm) + '" width="720" height="540" /></div>' +

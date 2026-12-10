@@ -45,7 +45,7 @@ window.SITE = {
       name: { zh:'空气炸锅 SA-23906', en:'Air Fryer SA-23906', ar:'Air Fryer SA-23906', fa:'Air Fryer SA-23906', fr:'Air Fryer SA-23906', es:'Air Fryer SA-23906' },
       desc: { zh:'型号 SA-23906。详细规格、包装与认证资料请询价获取。', en:'Model SA-23906. Full specifications available on request.', ar:'Model SA-23906. Full specifications available on request.', fa:'Model SA-23906. Full specifications available on request.', fr:'Model SA-23906. Full specifications available on request.', es:'Model SA-23906. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '4', nw_gw: '16KG', ctn_size: '63*32*71CM', cbm: '0.14', note: 'MOQ:5 CTN'
+      pcs_per_ctn: '4', nw_gw: '16KG', ctn_size: '63*32*71CM', cbm: '0.14', note: '5 CTN'
     },
     {
       id: 'p002-kzg24-10l', item_no: 'KZG24(10L)', category: 'airfryer', subcategory: 'Air Fryers', image: 'breakfast-mx200.svg',
@@ -53,7 +53,7 @@ window.SITE = {
       name: { zh:'空气炸锅 KZG24(10L)', en:'10L Air Fryer KZG24(10L)', ar:'10L Air Fryer KZG24(10L)', fa:'10L Air Fryer KZG24(10L)', fr:'10L Air Fryer KZG24(10L)', es:'10L Air Fryer KZG24(10L)' },
       desc: { zh:'型号 KZG24(10L)。详细规格、包装与认证资料请询价获取。', en:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', ar:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', fa:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', fr:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', es:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:' },
       specs: 'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight:\n4.6KG, easy handling Control: Smart touch control, user-friendly Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade inner pot Loading: 1624pcs / 40HQ Package Size: 673×378×685mm (4pcs/ctn)',
-      pcs_per_ctn: '4', nw_gw: '18.4KG', ctn_size: '673*378*685MM', cbm: '0.175', note: 'MOQ:600 PCS'
+      pcs_per_ctn: '4', nw_gw: '18.4KG', ctn_size: '673*378*685MM', cbm: '0.175', note: '600 PCS'
     },
     {
       id: 'p003-kzg2e-10l', item_no: 'KZG2E(10L)', category: 'airfryer', subcategory: 'Air Fryers', image: 'sandwich-mx100.svg',
@@ -61,7 +61,7 @@ window.SITE = {
       name: { zh:'空气炸锅 KZG2E(10L)', en:'10L Air Fryer KZG2E(10L)', ar:'10L Air Fryer KZG2E(10L)', fa:'10L Air Fryer KZG2E(10L)', fr:'10L Air Fryer KZG2E(10L)', es:'10L Air Fryer KZG2E(10L)' },
       desc: { zh:'型号 KZG2E(10L)。详细规格、包装与认证资料请询价获取。', en:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', ar:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', fa:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', fr:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', es:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:' },
       specs: 'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight:\n4.6KG, easy handling Control: Smart touch control, user-friendly Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade inner pot Loading: 1624pcs / 40HQ Package Size: 673×378×685mm (4pcs/ctn)',
-      pcs_per_ctn: '4', nw_gw: '18.4KG', ctn_size: '673*378*685MM', cbm: '0.175', note: 'MOQ:600 PCS'
+      pcs_per_ctn: '4', nw_gw: '18.4KG', ctn_size: '673*378*685MM', cbm: '0.175', note: '600 PCS'
     },
     {
       id: 'p004-kzg22-10l', item_no: 'KZG22（10L)', category: 'airfryer', subcategory: 'Air Fryers', image: 'coffee-mx12.svg',
@@ -69,7 +69,7 @@ window.SITE = {
       name: { zh:'空气炸锅 KZG22（10L)', en:'10L Air Fryer KZG22（10L)', ar:'10L Air Fryer KZG22（10L)', fa:'10L Air Fryer KZG22（10L)', fr:'10L Air Fryer KZG22（10L)', es:'10L Air Fryer KZG22（10L)' },
       desc: { zh:'型号 KZG22（10L)。详细规格、包装与认证资料请询价获取。', en:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', ar:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', fa:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', fr:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:', es:'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight: 4.6KG, easy handling Control: Smart touch control, user-friendly Voltage:' },
       specs: 'Capacity: 10L, ideal for daily household use Power: 900W / 1400W optional, efficient heating Gross Weight:\n4.6KG, easy handling Control: Smart touch control, user-friendly Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade inner pot Loading: 1624pcs / 40HQ Package Size: 673×378×685mm (4pcs/ctn)',
-      pcs_per_ctn: '4', nw_gw: '18.4KG', ctn_size: '673*378*685MM', cbm: '0.175', note: 'MOQ:600 PCS'
+      pcs_per_ctn: '4', nw_gw: '18.4KG', ctn_size: '673*378*685MM', cbm: '0.175', note: '600 PCS'
     },
     {
       id: 'p005-kqzx08', item_no: 'KQZX08', category: 'airfryer', subcategory: 'Air Fryers', image: 'airfryer-mx550.svg',
@@ -77,7 +77,7 @@ window.SITE = {
       name: { zh:'Air fryer KQZX08', en:'Air fryer KQZX08', ar:'Air fryer KQZX08', fa:'Air fryer KQZX08', fr:'Air fryer KQZX08', es:'Air fryer KQZX08' },
       desc: { zh:'型号 KQZX08。详细规格、包装与认证资料请询价获取。', en:'品名/Productname: Air fryer 型号/Modet:KQZX08 功率/Power:1500W 电压/Voltage:220-240V~/110V 彩盒尺寸/Color box:395*315*395mm 外箱尺寸/Carton box:645*410*425mm(2pcs) 时间/Timer:0-60 minutes 温度/Tempera', ar:'品名/Productname: Air fryer 型号/Modet:KQZX08 功率/Power:1500W 电压/Voltage:220-240V~/110V 彩盒尺寸/Color box:395*315*395mm 外箱尺寸/Carton box:645*410*425mm(2pcs) 时间/Timer:0-60 minutes 温度/Tempera', fa:'品名/Productname: Air fryer 型号/Modet:KQZX08 功率/Power:1500W 电压/Voltage:220-240V~/110V 彩盒尺寸/Color box:395*315*395mm 外箱尺寸/Carton box:645*410*425mm(2pcs) 时间/Timer:0-60 minutes 温度/Tempera', fr:'品名/Productname: Air fryer 型号/Modet:KQZX08 功率/Power:1500W 电压/Voltage:220-240V~/110V 彩盒尺寸/Color box:395*315*395mm 外箱尺寸/Carton box:645*410*425mm(2pcs) 时间/Timer:0-60 minutes 温度/Tempera', es:'品名/Productname: Air fryer 型号/Modet:KQZX08 功率/Power:1500W 电压/Voltage:220-240V~/110V 彩盒尺寸/Color box:395*315*395mm 外箱尺寸/Carton box:645*410*425mm(2pcs) 时间/Timer:0-60 minutes 温度/Tempera' },
       specs: '品名/Productname: Air fryer 型号/Modet:KQZX08 功率/Power:1500W     电压/Voltage:220-240V~/110V 彩盒尺寸/Color box:395*315*395mm 外箱尺寸/Carton box:645*410*425mm(2pcs) 时间/Timer:0-60 minutes     温度/Temperature:70-200°C 容量/Capacity:6.5L     毛重G.W.(kg):5.6kg 材质/Material:ABS+PP+Stainless steel 8个预设菜单/8 preset menus     40HQ:1218pcs',
-      pcs_per_ctn: '2', nw_gw: '11.2KG', ctn_size: '645*410*425MM', cbm: '0.113', note: 'MOQ:20'
+      pcs_per_ctn: '2', nw_gw: '11.2KG', ctn_size: '645*410*425MM', cbm: '0.113', note: '20'
     },
     {
       id: 'p006-sc-6097', item_no: 'SC-6097', category: 'airfryer', subcategory: 'Air Fryers', image: 'sandwich-mx100.svg',
@@ -85,7 +85,7 @@ window.SITE = {
       name: { zh:'空气炸锅 SC-6097', en:'Air fryer SC-6097', ar:'Air fryer SC-6097', fa:'Air fryer SC-6097', fr:'Air fryer SC-6097', es:'Air fryer SC-6097' },
       desc: { zh:'型号 SC-6097。详细规格、包装与认证资料请询价获取。', en:'品名/Product name: Air fryer 型号/Model:SC-6097 功率/Power:2050W 电压/Vdltage:220-240V-/110V 彩盒尺寸/color box:407*355*408mm 外箱尺寸/Carton box:730*415*425mm(2PCS) 时间/Time: 0-60minutes 温度/Temper', ar:'品名/Product name: Air fryer 型号/Model:SC-6097 功率/Power:2050W 电压/Vdltage:220-240V-/110V 彩盒尺寸/color box:407*355*408mm 外箱尺寸/Carton box:730*415*425mm(2PCS) 时间/Time: 0-60minutes 温度/Temper', fa:'品名/Product name: Air fryer 型号/Model:SC-6097 功率/Power:2050W 电压/Vdltage:220-240V-/110V 彩盒尺寸/color box:407*355*408mm 外箱尺寸/Carton box:730*415*425mm(2PCS) 时间/Time: 0-60minutes 温度/Temper', fr:'品名/Product name: Air fryer 型号/Model:SC-6097 功率/Power:2050W 电压/Vdltage:220-240V-/110V 彩盒尺寸/color box:407*355*408mm 外箱尺寸/Carton box:730*415*425mm(2PCS) 时间/Time: 0-60minutes 温度/Temper', es:'品名/Product name: Air fryer 型号/Model:SC-6097 功率/Power:2050W 电压/Vdltage:220-240V-/110V 彩盒尺寸/color box:407*355*408mm 外箱尺寸/Carton box:730*415*425mm(2PCS) 时间/Time: 0-60minutes 温度/Temper' },
       specs: '品名/Product name: Air fryer 型号/Model:SC-6097 功率/Power:2050W     电压/Vdltage:220-240V-/110V 彩盒尺寸/color box:407*355*408mm 外箱尺寸/Carton box:730*415*425mm(2PCS) 时间/Time: 0-60minutes     温度/Temperature:70-200°C 容量/Capacity:\n8.5L     毛重G.W.(kg):6.9kg 材质/Material: ABS+PP +Stairless steel 9个预设菜单/9 preset menus     40HQ:1072pcs',
-      pcs_per_ctn: '2', nw_gw: '13.8KG', ctn_size: '730*415*425MM', cbm: '0.129', note: 'MOQ:20'
+      pcs_per_ctn: '2', nw_gw: '13.8KG', ctn_size: '730*415*425MM', cbm: '0.129', note: '20'
     },
     {
       id: 'p007-sc-6l', item_no: 'SC-6L', category: 'airfryer', subcategory: 'Air Fryers', image: 'sandwich-mx100.svg',
@@ -93,7 +93,7 @@ window.SITE = {
       name: { zh:'空气炸锅 SC-6L', en:'Air Fryer SC-6L', ar:'Air Fryer SC-6L', fa:'Air Fryer SC-6L', fr:'Air Fryer SC-6L', es:'Air Fryer SC-6L' },
       desc: { zh:'型号 SC-6L。详细规格、包装与认证资料请询价获取。', en:'Model SC-6L. Full specifications available on request.', ar:'Model SC-6L. Full specifications available on request.', fa:'Model SC-6L. Full specifications available on request.', fr:'Model SC-6L. Full specifications available on request.', es:'Model SC-6L. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '4', nw_gw: '', ctn_size: '', cbm: '0.138', note: 'MOQ:40'
+      pcs_per_ctn: '4', nw_gw: '', ctn_size: '', cbm: '0.138', note: '40'
     },
     {
       id: 'p008-kzg61-8l', item_no: 'KZG61(8L)', category: 'airfryer', subcategory: 'Air Fryers', image: 'coffee-mx12.svg',
@@ -101,7 +101,7 @@ window.SITE = {
       name: { zh:'空气炸锅 KZG61(8L)', en:'8L Air Fryer KZG61(8L)', ar:'8L Air Fryer KZG61(8L)', fa:'8L Air Fryer KZG61(8L)', fr:'8L Air Fryer KZG61(8L)', es:'8L Air Fryer KZG61(8L)' },
       desc: { zh:'型号 KZG61(8L)。详细规格、包装与认证资料请询价获取。', en:'Capacity: 8L,ideal for daily household use Power: 900W/1400W optional, efficient heating Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade coat', ar:'Capacity: 8L,ideal for daily household use Power: 900W/1400W optional, efficient heating Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade coat', fa:'Capacity: 8L,ideal for daily household use Power: 900W/1400W optional, efficient heating Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade coat', fr:'Capacity: 8L,ideal for daily household use Power: 900W/1400W optional, efficient heating Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade coat', es:'Capacity: 8L,ideal for daily household use Power: 900W/1400W optional, efficient heating Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade coat' },
       specs: 'Capacity: 8L,ideal for daily household use Power: 900W/1400W optional, efficient heating Voltage: 100–240V optional, global voltage compatible Material: PP plastic, food-grade coated inner pot Gross Weight: 4KG, easy handling Control: Smart touch control, user-friendly Loading: 1728pcs/40HQ Package Size: 615×380×692mm (4pcs/ctn)',
-      pcs_per_ctn: '4', nw_gw: '16KG', ctn_size: '615*380*692MM', cbm: '0.162', note: 'MOQ:600 PCS'
+      pcs_per_ctn: '4', nw_gw: '16KG', ctn_size: '615*380*692MM', cbm: '0.162', note: '600 PCS'
     },
     {
       id: 'p009-mx-30101', item_no: 'MX-30101', category: 'foodprep', subcategory: 'Food Processor', image: 'blender-mx808.svg',
@@ -237,7 +237,7 @@ window.SITE = {
       name: { zh:'电热水壶 SA-22062', en:'Electric Kettle SA-22062', ar:'Electric Kettle SA-22062', fa:'Electric Kettle SA-22062', fr:'Electric Kettle SA-22062', es:'Electric Kettle SA-22062' },
       desc: { zh:'型号 SA-22062。详细规格、包装与认证资料请询价获取。', en:'Model SA-22062. Full specifications available on request.', ar:'Model SA-22062. Full specifications available on request.', fa:'Model SA-22062. Full specifications available on request.', fr:'Model SA-22062. Full specifications available on request.', es:'Model SA-22062. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '6', nw_gw: '9.42KG', ctn_size: '63*42.5*34.5CM', cbm: '0.1', note: 'MOQ:1200'
+      pcs_per_ctn: '6', nw_gw: '9.42KG', ctn_size: '63*42.5*34.5CM', cbm: '0.1', note: '1200'
     },
     {
       id: 'p026-mx-41001', item_no: 'MX-41001', category: 'garment', subcategory: 'Electric Irons', image: 'iron-mx240.svg',
@@ -261,7 +261,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7011', en:'Steam Iron MX-7011', ar:'Steam Iron MX-7011', fa:'Steam Iron MX-7011', fr:'Steam Iron MX-7011', es:'Steam Iron MX-7011' },
       desc: { zh:'型号 MX-7011。详细规格、包装与认证资料请询价获取。', en:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.8M electric cord 5.Water tank capacity:460ml 6.Steam rate ', ar:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.8M electric cord 5.Water tank capacity:460ml 6.Steam rate ', fa:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.8M electric cord 5.Water tank capacity:460ml 6.Steam rate ', fr:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.8M electric cord 5.Water tank capacity:460ml 6.Steam rate ', es:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.8M electric cord 5.Water tank capacity:460ml 6.Steam rate ' },
       specs: '1.Ceramic soleplate steam iron\n2.Dry/spray/steam/variable steam powerful burst of steam\n3.Self-cleaning function\n4.With\n1.8M electric cord\n5.Water tank capacity:460ml\n6.Steam rate :30/min\n7.Shot of steam:0.75ml/shot\n8.Spray:0.65ml/shot\n9.Power:2200W\n10.Size of sole plate\n25.5*13CM\n11.Color box size:31.8*13.2*16.5CM\n12.Out Ctn size:69.5*33.5*36CM\n13.GW/NW: 15/14KG',
-      pcs_per_ctn: '10', nw_gw: '15/14KG', ctn_size: '69.5*33.5*36CM', cbm: '0.084', note: 'BS+2 RMB'
+      pcs_per_ctn: '10', nw_gw: '15/14KG', ctn_size: '69.5*33.5*36CM', cbm: '0.084', note: ''
     },
     {
       id: 'p029-mx-7006', item_no: 'MX-7006', category: 'garment', subcategory: 'Electric Irons', image: 'vacuum-mx200.svg',
@@ -269,7 +269,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7006', en:'Steam Iron MX-7006', ar:'Steam Iron MX-7006', fa:'Steam Iron MX-7006', fr:'Steam Iron MX-7006', es:'Steam Iron MX-7006' },
       desc: { zh:'型号 MX-7006。详细规格、包装与认证资料请询价获取。', en:'Cordless Steam iron 1.Function:Dry/Spray/Steam/Vertical steam/Self clean/Burst ofsteam/Non-stickor ceramic soleplate 2.Power:2200W 3.Soleplate size:220*117mm 4.Unit size:275*121*14', ar:'Cordless Steam iron 1.Function:Dry/Spray/Steam/Vertical steam/Self clean/Burst ofsteam/Non-stickor ceramic soleplate 2.Power:2200W 3.Soleplate size:220*117mm 4.Unit size:275*121*14', fa:'Cordless Steam iron 1.Function:Dry/Spray/Steam/Vertical steam/Self clean/Burst ofsteam/Non-stickor ceramic soleplate 2.Power:2200W 3.Soleplate size:220*117mm 4.Unit size:275*121*14', fr:'Cordless Steam iron 1.Function:Dry/Spray/Steam/Vertical steam/Self clean/Burst ofsteam/Non-stickor ceramic soleplate 2.Power:2200W 3.Soleplate size:220*117mm 4.Unit size:275*121*14', es:'Cordless Steam iron 1.Function:Dry/Spray/Steam/Vertical steam/Self clean/Burst ofsteam/Non-stickor ceramic soleplate 2.Power:2200W 3.Soleplate size:220*117mm 4.Unit size:275*121*14' },
       specs: 'Cordless Steam iron\n1.Function:Dry/Spray/Steam/Vertical steam/Self clean/Burst ofsteam/Non-stickor ceramic soleplate\n2.Power:2200W\n3.Soleplate size:220*117mm\n4.Unit size:275*121*141mm\n5.Gift box size:325*149*176mm\n6.Carton size:770*340*372mm\n7.N.W/G.W.:13.8/14.75KGS\n8.Watertank capacity:250mL',
-      pcs_per_ctn: '10', nw_gw: '13.8/14.75KG', ctn_size: '77*34*37.2CM', cbm: '0.097', note: 'BS+2 RMB'
+      pcs_per_ctn: '10', nw_gw: '13.8/14.75KG', ctn_size: '77*34*37.2CM', cbm: '0.097', note: ''
     },
     {
       id: 'p030-mx-7008', item_no: 'MX-7008', category: 'garment', subcategory: 'Electric Irons', image: 'iron-mx240.svg',
@@ -277,7 +277,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7008', en:'Steam Iron MX-7008', ar:'Steam Iron MX-7008', fa:'Steam Iron MX-7008', fr:'Steam Iron MX-7008', es:'Steam Iron MX-7008' },
       desc: { zh:'型号 MX-7008。详细规格、包装与认证资料请询价获取。', en:'1.Dry/Steam/Spray/Vertical steam/Burst of Steam/Self cleaning 2.Optional soleplate:Stainless steel/Ceramic coating 3.Power:1200-2600W 4.Sole plate size:231*117mm 5.Unit size:290*12', ar:'1.Dry/Steam/Spray/Vertical steam/Burst of Steam/Self cleaning 2.Optional soleplate:Stainless steel/Ceramic coating 3.Power:1200-2600W 4.Sole plate size:231*117mm 5.Unit size:290*12', fa:'1.Dry/Steam/Spray/Vertical steam/Burst of Steam/Self cleaning 2.Optional soleplate:Stainless steel/Ceramic coating 3.Power:1200-2600W 4.Sole plate size:231*117mm 5.Unit size:290*12', fr:'1.Dry/Steam/Spray/Vertical steam/Burst of Steam/Self cleaning 2.Optional soleplate:Stainless steel/Ceramic coating 3.Power:1200-2600W 4.Sole plate size:231*117mm 5.Unit size:290*12', es:'1.Dry/Steam/Spray/Vertical steam/Burst of Steam/Self cleaning 2.Optional soleplate:Stainless steel/Ceramic coating 3.Power:1200-2600W 4.Sole plate size:231*117mm 5.Unit size:290*12' },
       specs: '1.Dry/Steam/Spray/Vertical steam/Burst of Steam/Self cleaning\n2.Optional soleplate:Stainless steel/Ceramic coating\n3.Power:1200-2600W\n4.Sole plate size:231*117mm\n5.Unit size:290*120*133mm\n6.Gift box size:295*120*162mm\n7.Carton size:640*305*340mm\n8.N.W/G.W.:11.5/12.4KGS\n9.Watertank capacity:380mL',
-      pcs_per_ctn: '10', nw_gw: '11.5/12.4KG', ctn_size: '64*30.5*34CM', cbm: '0.066', note: 'BS+2 RMB'
+      pcs_per_ctn: '10', nw_gw: '11.5/12.4KG', ctn_size: '64*30.5*34CM', cbm: '0.066', note: ''
     },
     {
       id: 'p031-mx-7009', item_no: 'MX-7009', category: 'garment', subcategory: 'Electric Irons', image: 'vacuum-mx200.svg',
@@ -285,7 +285,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7009', en:'Steam Iron MX-7009', ar:'Steam Iron MX-7009', fa:'Steam Iron MX-7009', fr:'Steam Iron MX-7009', es:'Steam Iron MX-7009' },
       desc: { zh:'型号 MX-7009。详细规格、包装与认证资料请询价获取。', en:'1.Dry/Steam/Spray/Vertical steam/Burst of steam/Self clean 2.LED indicator light 3.Special double knob for temperature and steam control 4.Water tank capacity:230ML 5.Power:2200-26', ar:'1.Dry/Steam/Spray/Vertical steam/Burst of steam/Self clean 2.LED indicator light 3.Special double knob for temperature and steam control 4.Water tank capacity:230ML 5.Power:2200-26', fa:'1.Dry/Steam/Spray/Vertical steam/Burst of steam/Self clean 2.LED indicator light 3.Special double knob for temperature and steam control 4.Water tank capacity:230ML 5.Power:2200-26', fr:'1.Dry/Steam/Spray/Vertical steam/Burst of steam/Self clean 2.LED indicator light 3.Special double knob for temperature and steam control 4.Water tank capacity:230ML 5.Power:2200-26', es:'1.Dry/Steam/Spray/Vertical steam/Burst of steam/Self clean 2.LED indicator light 3.Special double knob for temperature and steam control 4.Water tank capacity:230ML 5.Power:2200-26' },
       specs: '1.Dry/Steam/Spray/Vertical steam/Burst of steam/Self clean\n2.LED indicator light\n3.Special double knob for temperature and steam control\n4.Water tank capacity:230ML\n5.Power:2200-2600W\n6.Unit size:280*115*145mm\n7.Gift box size:305*122*152mm\n8.Carton size:640*315*320mm\n9.N.W/G.W:11.5/12.2KGS\n10.20GP:4304PCS 40GP:8920PCS 40HQ:10456PCS',
-      pcs_per_ctn: '10', nw_gw: '11.5/12.2KG', ctn_size: '64*31.5*32CM', cbm: '0.065', note: 'BS+2 RMB'
+      pcs_per_ctn: '10', nw_gw: '11.5/12.2KG', ctn_size: '64*31.5*32CM', cbm: '0.065', note: ''
     },
     {
       id: 'p032-mx-7007', item_no: 'MX-7007', category: 'garment', subcategory: 'Electric Irons', image: 'iron-mx240.svg',
@@ -301,7 +301,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7002', en:'Steam Iron MX-7002', ar:'Steam Iron MX-7002', fa:'Steam Iron MX-7002', fr:'Steam Iron MX-7002', es:'Steam Iron MX-7002' },
       desc: { zh:'型号 MX-7002。详细规格、包装与认证资料请询价获取。', en:'1.Dry/Spray/steam/burst steam/self-clean 2.Ajustable tempreture 3.220-240V/50Hz,2200W 4.Water tank capacity: 300ml 5.Steam rate: 20+/-5 g/min 6.power cord：2*0.75*1.4m 7.Soleplate s', ar:'1.Dry/Spray/steam/burst steam/self-clean 2.Ajustable tempreture 3.220-240V/50Hz,2200W 4.Water tank capacity: 300ml 5.Steam rate: 20+/-5 g/min 6.power cord：2*0.75*1.4m 7.Soleplate s', fa:'1.Dry/Spray/steam/burst steam/self-clean 2.Ajustable tempreture 3.220-240V/50Hz,2200W 4.Water tank capacity: 300ml 5.Steam rate: 20+/-5 g/min 6.power cord：2*0.75*1.4m 7.Soleplate s', fr:'1.Dry/Spray/steam/burst steam/self-clean 2.Ajustable tempreture 3.220-240V/50Hz,2200W 4.Water tank capacity: 300ml 5.Steam rate: 20+/-5 g/min 6.power cord：2*0.75*1.4m 7.Soleplate s', es:'1.Dry/Spray/steam/burst steam/self-clean 2.Ajustable tempreture 3.220-240V/50Hz,2200W 4.Water tank capacity: 300ml 5.Steam rate: 20+/-5 g/min 6.power cord：2*0.75*1.4m 7.Soleplate s' },
       specs: '1.Dry/Spray/steam/burst steam/self-clean\n2.Ajustable tempreture\n3.220-240V/50Hz,2200W\n4.Water tank capacity: 300ml\n5.Steam rate: 20+/-5 g/min\n6.power cord：2*0.75*1.4m\n7.Soleplate size:\n22.6*12CM\n8.Color box size:29.5*12.3*16CM\n9.Carton size:63.5*31*34CM\n10.GW/NW: 11/10.5KG',
-      pcs_per_ctn: '10', nw_gw: '11/10.5KG', ctn_size: '63.5*31*34CM', cbm: '0.067', note: 'BS+2 RMB'
+      pcs_per_ctn: '10', nw_gw: '11/10.5KG', ctn_size: '63.5*31*34CM', cbm: '0.067', note: ''
     },
     {
       id: 'p034-mx-7005', item_no: 'MX-7005', category: 'garment', subcategory: 'Electric Irons', image: 'iron-mx240.svg',
@@ -309,7 +309,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7005', en:'Steam Iron MX-7005', ar:'Steam Iron MX-7005', fa:'Steam Iron MX-7005', fr:'Steam Iron MX-7005', es:'Steam Iron MX-7005' },
       desc: { zh:'型号 MX-7005。详细规格、包装与认证资料请询价获取。', en:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.5M electric cord 5.Water tank capacity:380ml 6.Steam rate ', ar:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.5M electric cord 5.Water tank capacity:380ml 6.Steam rate ', fa:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.5M electric cord 5.Water tank capacity:380ml 6.Steam rate ', fr:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.5M electric cord 5.Water tank capacity:380ml 6.Steam rate ', es:'1.Ceramic soleplate steam iron 2.Dry/spray/steam/variable steam powerful burst of steam 3.Self-cleaning function 4.With 1.5M electric cord 5.Water tank capacity:380ml 6.Steam rate ' },
       specs: '1.Ceramic soleplate steam iron\n2.Dry/spray/steam/variable steam powerful burst of steam\n3.Self-cleaning function\n4.With\n1.5M electric cord\n5.Water tank capacity:380ml\n6.Steam rate :30/min\n7.Shot of steam:0.75ml/shot\n8.Spray:0.65ml/shot',
-      pcs_per_ctn: '10', nw_gw: '14/12KG', ctn_size: '69.5*32.5*35CM', cbm: '0.08', note: 'BS+2 RMB'
+      pcs_per_ctn: '10', nw_gw: '14/12KG', ctn_size: '69.5*32.5*35CM', cbm: '0.08', note: ''
     },
     {
       id: 'p035-mx-7023', item_no: 'MX-7023', category: 'garment', subcategory: 'Electric Irons', image: 'vacuum-mx200.svg',
@@ -317,7 +317,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7023', en:'Steam Iron MX-7023', ar:'Steam Iron MX-7023', fa:'Steam Iron MX-7023', fr:'Steam Iron MX-7023', es:'Steam Iron MX-7023' },
       desc: { zh:'型号 MX-7023。详细规格、包装与认证资料请询价获取。', en:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out', ar:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out', fa:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out', fr:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out', es:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out' },
       specs: '1.Easy temperature set tings\n2.Interchangeable coro\n3.Golden teflonn coating\n4.Power supply:220-240V,50-60Hz, 1200w\n5.Soleplate size:25x12CM\n6.Color box size:27.3*12.3*13.5CM\n7.Out ctn size:63*28.3*28.5CM\n8.GW/NW:\n21.5/20KG',
-      pcs_per_ctn: '10', nw_gw: '21.5/20KG', ctn_size: '63*28.3*28.5CM', cbm: '0.05', note: 'BS+2 RMB'
+      pcs_per_ctn: '10', nw_gw: '21.5/20KG', ctn_size: '63*28.3*28.5CM', cbm: '0.05', note: ''
     },
     {
       id: 'p036-mx-7027', item_no: 'MX-7027', category: 'garment', subcategory: 'Electric Irons', image: 'iron-mx240.svg',
@@ -325,7 +325,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7027', en:'Steam Iron MX-7027', ar:'Steam Iron MX-7027', fa:'Steam Iron MX-7027', fr:'Steam Iron MX-7027', es:'Steam Iron MX-7027' },
       desc: { zh:'型号 MX-7027。详细规格、包装与认证资料请询价获取。', en:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out', ar:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out', fa:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out', fr:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out', es:'1.Easy temperature set tings 2.Interchangeable coro 3.Golden teflonn coating 4.Power supply:220-240V,50-60Hz, 1200w 5.Soleplate size:25x12CM 6.Color box size:27.3*12.3*13.5CM 7.Out' },
       specs: '1.Easy temperature set tings\n2.Interchangeable coro\n3.Golden teflonn coating\n4.Power supply:220-240V,50-60Hz, 1200w\n5.Soleplate size:25x12CM\n6.Color box size:27.3*12.3*13.5CM\n7.Out ctn size:63*28.3*28.5CM\n8.GW/NW:\n21.5/20KG',
-      pcs_per_ctn: '10', nw_gw: '21.5/20KG', ctn_size: '63*28.3*28.5CM', cbm: '0.05', note: 'BS+2 RMB'
+      pcs_per_ctn: '10', nw_gw: '21.5/20KG', ctn_size: '63*28.3*28.5CM', cbm: '0.05', note: ''
     },
     {
       id: 'p037-mx-7003', item_no: 'MX-7003', category: 'garment', subcategory: 'Electric Irons', image: 'vacuum-mx200.svg',
@@ -349,7 +349,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7004', en:'Steam Iron MX-7004', ar:'Steam Iron MX-7004', fa:'Steam Iron MX-7004', fr:'Steam Iron MX-7004', es:'Steam Iron MX-7004' },
       desc: { zh:'型号 MX-7004。详细规格、包装与认证资料请询价获取。', en:'1.Color screen display 2.Functions: dry ironing, steam, continuous steam, adjustable steam(six-speed steam) 3.Perfect size for travel friendly steam function 4.Water tank capacity:', ar:'1.Color screen display 2.Functions: dry ironing, steam, continuous steam, adjustable steam(six-speed steam) 3.Perfect size for travel friendly steam function 4.Water tank capacity:', fa:'1.Color screen display 2.Functions: dry ironing, steam, continuous steam, adjustable steam(six-speed steam) 3.Perfect size for travel friendly steam function 4.Water tank capacity:', fr:'1.Color screen display 2.Functions: dry ironing, steam, continuous steam, adjustable steam(six-speed steam) 3.Perfect size for travel friendly steam function 4.Water tank capacity:', es:'1.Color screen display 2.Functions: dry ironing, steam, continuous steam, adjustable steam(six-speed steam) 3.Perfect size for travel friendly steam function 4.Water tank capacity:' },
       specs: '1.Color screen display\n2.Functions: dry ironing, steam, continuous steam, adjustable steam(six-speed steam)\n3.Perfect size for travel friendly steam function\n4.Water tank capacity: 170ML\n5.Soleplate size:18*7CM\n6.Base plate:Rose gold ceramic base plate\n7.Product color: milky white + rose gold plating,\n8.Power cord:3*0.75*1.6m\n9.Color box size:28.5*16.8*10.3CM\n10.Out ctn size:58*34.6*43.7CM\n11.GW/NW:\n14.5/11.6KG',
-      pcs_per_ctn: '16', nw_gw: '14.5/11.6KG', ctn_size: '58*34.6*43.7CM', cbm: '0.09', note: 'BS+2 RMB'
+      pcs_per_ctn: '16', nw_gw: '14.5/11.6KG', ctn_size: '58*34.6*43.7CM', cbm: '0.09', note: ''
     },
     {
       id: 'p040-mx-7012', item_no: 'MX-7012', category: 'garment', subcategory: 'Electric Irons', image: 'iron-mx240.svg',
@@ -357,7 +357,7 @@ window.SITE = {
       name: { zh:'蒸汽电熨斗 MX-7012', en:'Steam Iron MX-7012', ar:'Steam Iron MX-7012', fa:'Steam Iron MX-7012', fr:'Steam Iron MX-7012', es:'Steam Iron MX-7012' },
       desc: { zh:'型号 MX-7012。详细规格、包装与认证资料请询价获取。', en:'1.LED control, three levels of steam adjustable 2.Perfect size for travel friendly steam function 3.Base plate: Dyson red ceramic plate 4.Product color: gray + Dyson red plating 5.', ar:'1.LED control, three levels of steam adjustable 2.Perfect size for travel friendly steam function 3.Base plate: Dyson red ceramic plate 4.Product color: gray + Dyson red plating 5.', fa:'1.LED control, three levels of steam adjustable 2.Perfect size for travel friendly steam function 3.Base plate: Dyson red ceramic plate 4.Product color: gray + Dyson red plating 5.', fr:'1.LED control, three levels of steam adjustable 2.Perfect size for travel friendly steam function 3.Base plate: Dyson red ceramic plate 4.Product color: gray + Dyson red plating 5.', es:'1.LED control, three levels of steam adjustable 2.Perfect size for travel friendly steam function 3.Base plate: Dyson red ceramic plate 4.Product color: gray + Dyson red plating 5.' },
       specs: '1.LED control, three levels of steam adjustable\n2.Perfect size for travel friendly steam function\n3.Base plate: Dyson red ceramic plate\n4.Product color: gray + Dyson red plating\n5.Water tank capacity: 160ML\n6.The color box logo with UV.\n7.Soleplate size:18*7CM\n8.Power cord:3*0.75*1.6m\n9.Color box size:20.7*11.7*15.9CM\n10.Out ctn size:61.5*43.2*34.1CM\n11.GW/NW:\n19.5/17.5KG',
-      pcs_per_ctn: '20', nw_gw: '19.5/17.5KG', ctn_size: '61.5*43.2*34.1CM', cbm: '0.1 BS+2 RMB', note: '=DISPIMG("ID_09AC962979DC437F8FC713B4BBC9DCF0",1)'
+      pcs_per_ctn: '20', nw_gw: '19.5/17.5KG', ctn_size: '61.5*43.2*34.1CM', cbm: '0.1', note: ''
     },
     {
       id: 'p041-szj-8027', item_no: 'SZJ-8027', category: 'garment', subcategory: 'Electric Irons', image: 'vacuum-mx200.svg',
@@ -372,24 +372,24 @@ window.SITE = {
       badge: null,
       name: { zh:'电烤箱 MX-27005-35', en:'Electric Oven MX-27005-35', ar:'Electric Oven MX-27005-35', fa:'Electric Oven MX-27005-35', fr:'Electric Oven MX-27005-35', es:'Electric Oven MX-27005-35' },
       desc: { zh:'型号 MX-27005-35。详细规格、包装与认证资料请询价获取。', en:'1.Product size:525*405*330mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25', ar:'1.Product size:525*405*330mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25', fa:'1.Product size:525*405*330mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25', fr:'1.Product size:525*405*330mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25', es:'1.Product size:525*405*330mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25' },
-      specs: '1.Product size:525*405*330mm\n2.Transparent tempered glass\n3.Four 201 stainless steel heating tubes\n4.3*0.75mm all-copper power cable with UK standard fuse plug\n5.60-minute timer,250°adjustable temperature control,function selection\n6.Accessories:furnace lamp+hot air+pizza tray+wire rack*2+rrotating spit+enamel tray\n7.Out size:579*409*396mm',
-      pcs_per_ctn: '1', nw_gw: '35LITER', ctn_size: '57.9*40.9*39.6CM', cbm: '0.094', note: ''
+      specs: 'Capacity: 35L\n1.Product size:525*405*330mm\n2.Transparent tempered glass\n3.Four 201 stainless steel heating tubes\n4.3*0.75mm all-copper power cable with UK standard fuse plug\n5.60-minute timer,250°adjustable temperature control,function selection\n6.Accessories:furnace lamp+hot air+pizza tray+wire rack*2+rrotating spit+enamel tray\n7.Out size:579*409*396mm',
+      pcs_per_ctn: '1', nw_gw: '', ctn_size: '57.9*40.9*39.6CM', cbm: '0.094', note: ''
     },
     {
       id: 'p043-mx-27006-45', item_no: 'MX-27006-45', category: 'cooking', subcategory: 'Electric Oven', image: 'sandwich-mx100.svg',
       badge: null,
       name: { zh:'电烤箱 MX-27006-45', en:'Electric Oven MX-27006-45', ar:'Electric Oven MX-27006-45', fa:'Electric Oven MX-27006-45', fr:'Electric Oven MX-27006-45', es:'Electric Oven MX-27006-45' },
       desc: { zh:'型号 MX-27006-45。详细规格、包装与认证资料请询价获取。', en:'1.Product size：555*400*357mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25', ar:'1.Product size：555*400*357mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25', fa:'1.Product size：555*400*357mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25', fr:'1.Product size：555*400*357mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25', es:'1.Product size：555*400*357mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,25' },
-      specs: '1.Product size：555*400*357mm\n2.Transparent tempered glass\n3.Four 201 stainless steel heating tubes\n4.3*0.75mm all-copper power cable with UK standard fuse plug\n5.60-minute timer,250°adjustable temperature control,function selection\n6.Accessories:furnace lamp+hot air+pizza tray+wire rack*2+rrotating spit+enamel tray\n7.Out size:590*430*400mm',
-      pcs_per_ctn: '1', nw_gw: '45LITER', ctn_size: '59*43*40CM', cbm: '0.1', note: ''
+      specs: 'Capacity: 45L\n1.Product size：555*400*357mm\n2.Transparent tempered glass\n3.Four 201 stainless steel heating tubes\n4.3*0.75mm all-copper power cable with UK standard fuse plug\n5.60-minute timer,250°adjustable temperature control,function selection\n6.Accessories:furnace lamp+hot air+pizza tray+wire rack*2+rrotating spit+enamel tray\n7.Out size:590*430*400mm',
+      pcs_per_ctn: '1', nw_gw: '', ctn_size: '59*43*40CM', cbm: '0.1', note: ''
     },
     {
       id: 'p044-mx-27001-60', item_no: 'MX-27001-60', category: 'cooking', subcategory: 'Electric Oven', image: 'sandwich-mx100.svg',
       badge: null,
       name: { zh:'电烤箱 MX-27001-60', en:'Electric Oven MX-27001-60', ar:'Electric Oven MX-27001-60', fa:'Electric Oven MX-27001-60', fr:'Electric Oven MX-27001-60', es:'Electric Oven MX-27001-60' },
       desc: { zh:'型号 MX-27001-60。详细规格、包装与认证资料请询价获取。', en:'1.Product size610*400*390mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,250', ar:'1.Product size610*400*390mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,250', fa:'1.Product size610*400*390mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,250', fr:'1.Product size610*400*390mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,250', es:'1.Product size610*400*390mm 2.Transparent tempered glass 3.Four 201 stainless steel heating tubes 4.3*0.75mm all-copper power cable with UK standard fuse plug 5.60-minute timer,250' },
-      specs: '1.Product size610*400*390mm\n2.Transparent tempered glass\n3.Four 201 stainless steel heating tubes\n4.3*0.75mm all-copper power cable with UK standard fuse plug\n5.60-minute timer,250°adjustable temperature control,function selection\n6.Accessories:furnace lamp+hot air+pizza tray+wire rack*2+rrotating spit+enamel tray\n7.Out size:650*465*430mm',
-      pcs_per_ctn: '1', nw_gw: '60LITER', ctn_size: '65*46.5*43CM', cbm: '0.13', note: ''
+      specs: 'Capacity: 60L\n1.Product size610*400*390mm\n2.Transparent tempered glass\n3.Four 201 stainless steel heating tubes\n4.3*0.75mm all-copper power cable with UK standard fuse plug\n5.60-minute timer,250°adjustable temperature control,function selection\n6.Accessories:furnace lamp+hot air+pizza tray+wire rack*2+rrotating spit+enamel tray\n7.Out size:650*465*430mm',
+      pcs_per_ctn: '1', nw_gw: '', ctn_size: '65*46.5*43CM', cbm: '0.13', note: ''
     },
     {
       id: 'p045-r-0002', item_no: 'R.0002', category: 'cooking', subcategory: 'Ice Makers', image: 'humidifier-mx400.svg',
@@ -411,97 +411,97 @@ window.SITE = {
       id: 'p047-100a', item_no: '100A', category: 'foodprep', subcategory: 'Powder Crusher', image: 'juicer-mx330.svg',
       badge: null,
       name: { zh:'粉碎机 100A', en:'Powder Crusher 100A', ar:'Powder Crusher 100A', fa:'Powder Crusher 100A', fr:'Powder Crusher 100A', es:'Powder Crusher 100A' },
-      desc: { zh:'型号 100A。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中+塑底铜 电机:+4元 铝底座:+2.5元 铝中盖:+2元 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum): +¥4.00 Aluminum base: +¥2.50 Aluminum middle cover: ', ar:'铝电机+塑中+塑底铜 电机:+4元 铝底座:+2.5元 铝中盖:+2元 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum): +¥4.00 Aluminum base: +¥2.50 Aluminum middle cover: ', fa:'铝电机+塑中+塑底铜 电机:+4元 铝底座:+2.5元 铝中盖:+2元 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum): +¥4.00 Aluminum base: +¥2.50 Aluminum middle cover: ', fr:'铝电机+塑中+塑底铜 电机:+4元 铝底座:+2.5元 铝中盖:+2元 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum): +¥4.00 Aluminum base: +¥2.50 Aluminum middle cover: ', es:'铝电机+塑中+塑底铜 电机:+4元 铝底座:+2.5元 铝中盖:+2元 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum): +¥4.00 Aluminum base: +¥2.50 Aluminum middle cover: ' },
-      specs: '铝电机+塑中+塑底铜 电机:+4元 铝底座:+2.5元 铝中盖:+2元 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum): +¥4.00 Aluminum base: +¥2.50 Aluminum middle cover: +¥2.00',
-      pcs_per_ctn: '8', nw_gw: 'Capacity:150 Motor: Copper Power:700w voltage:220V  50-60Hz COPPER MOTOR', ctn_size: '60*30*36.5CM', cbm: '0.657', note: ''
+      desc: { zh:'型号 100A。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中+塑底铜 电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum) Aluminum base Aluminum middle cover: ', ar:'铝电机+塑中+塑底铜 电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum) Aluminum base Aluminum middle cover: ', fa:'铝电机+塑中+塑底铜 电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum) Aluminum base Aluminum middle cover: ', fr:'铝电机+塑中+塑底铜 电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum) Aluminum base Aluminum middle cover: ', es:'铝电机+塑中+塑底铜 电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum) Aluminum base Aluminum middle cover: ' },
+      specs: 'Capacity:150 Motor: Copper Power:700w voltage:220V  50-60Hz COPPER MOTOR\n铝电机+塑中+塑底铜 电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base with copper insert Motor (aluminum) Aluminum base Aluminum middle cover',
+      pcs_per_ctn: '8', nw_gw: '', ctn_size: '60*30*36.5CM', cbm: '0.657', note: ''
     },
     {
       id: 'p048-200a', item_no: '200A', category: 'foodprep', subcategory: 'Powder Crusher', image: 'blender-mx808.svg',
       badge: null,
       name: { zh:'粉碎机 200A', en:'Powder Crusher 200A', ar:'Powder Crusher 200A', fa:'Powder Crusher 200A', fr:'Powder Crusher 200A', es:'Powder Crusher 200A' },
-      desc: { zh:'型号 200A。详细规格、包装与认证资料请询价获取。', en:'铜电机+塑中+塑底 铝底座:+3元 铝中盖:+2元 Copper motor + plastic middle housing + plastic base Aluminum base: +¥3.00 Aluminum middle cover: +¥2.00', ar:'铜电机+塑中+塑底 铝底座:+3元 铝中盖:+2元 Copper motor + plastic middle housing + plastic base Aluminum base: +¥3.00 Aluminum middle cover: +¥2.00', fa:'铜电机+塑中+塑底 铝底座:+3元 铝中盖:+2元 Copper motor + plastic middle housing + plastic base Aluminum base: +¥3.00 Aluminum middle cover: +¥2.00', fr:'铜电机+塑中+塑底 铝底座:+3元 铝中盖:+2元 Copper motor + plastic middle housing + plastic base Aluminum base: +¥3.00 Aluminum middle cover: +¥2.00', es:'铜电机+塑中+塑底 铝底座:+3元 铝中盖:+2元 Copper motor + plastic middle housing + plastic base Aluminum base: +¥3.00 Aluminum middle cover: +¥2.00' },
-      specs: '铜电机+塑中+塑底 铝底座:+3元 铝中盖:+2元 Copper motor + plastic middle housing + plastic base Aluminum base: +¥3.00 Aluminum middle cover: +¥2.00',
-      pcs_per_ctn: '8', nw_gw: 'Capacity:200G Motor: Copper Power:1200w voltage:220V  50-60Hz COPPER MOTOR', ctn_size: '64*32*36.5CM', cbm: '0.0748', note: ''
+      desc: { zh:'型号 200A。详细规格、包装与认证资料请询价获取。', en:'铜电机+塑中+塑底 铝底座 铝中盖 Copper motor + plastic middle housing + plastic base Aluminum base Aluminum middle cover', ar:'铜电机+塑中+塑底 铝底座 铝中盖 Copper motor + plastic middle housing + plastic base Aluminum base Aluminum middle cover', fa:'铜电机+塑中+塑底 铝底座 铝中盖 Copper motor + plastic middle housing + plastic base Aluminum base Aluminum middle cover', fr:'铜电机+塑中+塑底 铝底座 铝中盖 Copper motor + plastic middle housing + plastic base Aluminum base Aluminum middle cover', es:'铜电机+塑中+塑底 铝底座 铝中盖 Copper motor + plastic middle housing + plastic base Aluminum base Aluminum middle cover' },
+      specs: 'Capacity:200G Motor: Copper Power:1200w voltage:220V  50-60Hz COPPER MOTOR\n铜电机+塑中+塑底 铝底座 铝中盖 Copper motor + plastic middle housing + plastic base Aluminum base Aluminum middle cover',
+      pcs_per_ctn: '8', nw_gw: '', ctn_size: '64*32*36.5CM', cbm: '0.0748', note: ''
     },
     {
       id: 'p049-250a', item_no: '250A', category: 'foodprep', subcategory: 'Powder Crusher', image: 'coffee-mx12.svg',
       badge: null,
       name: { zh:'粉碎机 250A', en:'Powder Crusher 250A', ar:'Powder Crusher 250A', fa:'Powder Crusher 250A', fr:'Powder Crusher 250A', es:'Powder Crusher 250A' },
-      desc: { zh:'型号 250A。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中+塑底 铜电机:+7 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥7.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', ar:'铝电机+塑中+塑底 铜电机:+7 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥7.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', fa:'铝电机+塑中+塑底 铜电机:+7 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥7.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', fr:'铝电机+塑中+塑底 铜电机:+7 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥7.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', es:'铝电机+塑中+塑底 铜电机:+7 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥7.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00' },
-      specs: '铝电机+塑中+塑底 铜电机:+7 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥7.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00',
-      pcs_per_ctn: '8', nw_gw: 'Capacity:300G Motor: Copper Power:1400w voltage:220V  50-60Hz COPPER MOTOR', ctn_size: '83*41.5*42CM', cbm: '0.145', note: ''
+      desc: { zh:'型号 250A。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover', ar:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover', fa:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover', fr:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover', es:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover' },
+      specs: 'Capacity:300G Motor: Copper Power:1400w voltage:220V  50-60Hz COPPER MOTOR\n铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover',
+      pcs_per_ctn: '8', nw_gw: '', ctn_size: '83*41.5*42CM', cbm: '0.145', note: ''
     },
     {
       id: 'p050-400a', item_no: '400A', category: 'foodprep', subcategory: 'Powder Crusher', image: 'blender-mx808.svg',
       badge: null,
       name: { zh:'粉碎机 400A', en:'Powder Crusher 400A', ar:'Powder Crusher 400A', fa:'Powder Crusher 400A', fr:'Powder Crusher 400A', es:'Powder Crusher 400A' },
-      desc: { zh:'型号 400A。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中+塑底 铜电机:+5元 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥5.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', ar:'铝电机+塑中+塑底 铜电机:+5元 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥5.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', fa:'铝电机+塑中+塑底 铜电机:+5元 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥5.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', fr:'铝电机+塑中+塑底 铜电机:+5元 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥5.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', es:'铝电机+塑中+塑底 铜电机:+5元 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥5.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00' },
-      specs: '铝电机+塑中+塑底 铜电机:+5元 铝底座:+4.5元 铝中盖:+4元 Aluminum motor + plastic middle housing + plastic base Copper motor: +¥5.00 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00',
-      pcs_per_ctn: '8', nw_gw: 'Capacity:400G Motor: Copper Power:1600w voltage:220V  50-60Hz COPPER MOTOR', ctn_size: '83*41.5*42CM', cbm: '0.145', note: ''
+      desc: { zh:'型号 400A。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover', ar:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover', fa:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover', fr:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover', es:'铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover' },
+      specs: 'Capacity:400G Motor: Copper Power:1600w voltage:220V  50-60Hz COPPER MOTOR\n铝电机+塑中+塑底 铜电机 铝底座 铝中盖 Aluminum motor + plastic middle housing + plastic base Copper motor Aluminum base Aluminum middle cover',
+      pcs_per_ctn: '8', nw_gw: '', ctn_size: '83*41.5*42CM', cbm: '0.145', note: ''
     },
     {
       id: 'p051-800a', item_no: '800A', category: 'foodprep', subcategory: 'Powder Crusher', image: 'juicer-mx330.svg',
       badge: null,
       name: { zh:'粉碎机 800A', en:'Powder Crusher 800A', ar:'Powder Crusher 800A', fa:'Powder Crusher 800A', fr:'Powder Crusher 800A', es:'Powder Crusher 800A' },
-      desc: { zh:'型号 800A。详细规格、包装与认证资料请询价获取。', en:'铝底座:+4.5元 铝中盖:+4元 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', ar:'铝底座:+4.5元 铝中盖:+4元 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', fa:'铝底座:+4.5元 铝中盖:+4元 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', fr:'铝底座:+4.5元 铝中盖:+4元 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00', es:'铝底座:+4.5元 铝中盖:+4元 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00' },
-      specs: '铝底座:+4.5元 铝中盖:+4元 Aluminum base: +¥4.50 Aluminum middle cover: +¥4.00',
-      pcs_per_ctn: '8', nw_gw: 'Capacity:800G Motor: Copper Power:1600w voltage:220V  50-60Hz COPPER MOTOR', ctn_size: '83*41.5*42CM', cbm: '0.145', note: ''
+      desc: { zh:'型号 800A。详细规格、包装与认证资料请询价获取。', en:'铝底座 铝中盖 Aluminum base Aluminum middle cover', ar:'铝底座 铝中盖 Aluminum base Aluminum middle cover', fa:'铝底座 铝中盖 Aluminum base Aluminum middle cover', fr:'铝底座 铝中盖 Aluminum base Aluminum middle cover', es:'铝底座 铝中盖 Aluminum base Aluminum middle cover' },
+      specs: 'Capacity:800G Motor: Copper Power:1600w voltage:220V  50-60Hz COPPER MOTOR\n铝底座 铝中盖 Aluminum base Aluminum middle cover',
+      pcs_per_ctn: '8', nw_gw: '', ctn_size: '83*41.5*42CM', cbm: '0.145', note: ''
     },
     {
       id: 'p052-250y', item_no: '250Y型', category: 'foodprep', subcategory: 'Powder Crusher', image: 'chopper-mx140.svg',
       badge: { zh:'新品', en:'NEW' },
       name: { zh:'粉碎机 250Y型', en:'Powder Crusher 250Y型', ar:'Powder Crusher 250Y型', fa:'Powder Crusher 250Y型', fr:'Powder Crusher 250Y型', es:'Powder Crusher 250Y型' },
-      desc: { zh:'型号 250Y型。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中盖 铜电机:+14元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥14.00 Aluminum middle cover: +¥4.00', ar:'铝电机+塑中盖 铜电机:+14元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥14.00 Aluminum middle cover: +¥4.00', fa:'铝电机+塑中盖 铜电机:+14元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥14.00 Aluminum middle cover: +¥4.00', fr:'铝电机+塑中盖 铜电机:+14元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥14.00 Aluminum middle cover: +¥4.00', es:'铝电机+塑中盖 铜电机:+14元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥14.00 Aluminum middle cover: +¥4.00' },
-      specs: '铝电机+塑中盖 铜电机:+14元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥14.00 Aluminum middle cover: +¥4.00',
-      pcs_per_ctn: '6', nw_gw: 'Capacity:300G Motor: Copper Power:1400w voltage:220V  50-60Hz COPPER MOTOR', ctn_size: '70.5*47*43CM', cbm: '0.143', note: ''
+      desc: { zh:'型号 250Y型。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover', ar:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover', fa:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover', fr:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover', es:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover' },
+      specs: 'Capacity:300G Motor: Copper Power:1400w voltage:220V  50-60Hz COPPER MOTOR\n铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover',
+      pcs_per_ctn: '6', nw_gw: '', ctn_size: '70.5*47*43CM', cbm: '0.143', note: ''
     },
     {
       id: 'p053-400y', item_no: '400Y型', category: 'foodprep', subcategory: 'Powder Crusher', image: 'coffee-mx12.svg',
       badge: null,
       name: { zh:'粉碎机 400Y型', en:'Powder Crusher 400Y型', ar:'Powder Crusher 400Y型', fa:'Powder Crusher 400Y型', fr:'Powder Crusher 400Y型', es:'Powder Crusher 400Y型' },
-      desc: { zh:'型号 400Y型。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中盖 铜电机:+9元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥9.00 Aluminum middle cover: +¥4.00', ar:'铝电机+塑中盖 铜电机:+9元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥9.00 Aluminum middle cover: +¥4.00', fa:'铝电机+塑中盖 铜电机:+9元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥9.00 Aluminum middle cover: +¥4.00', fr:'铝电机+塑中盖 铜电机:+9元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥9.00 Aluminum middle cover: +¥4.00', es:'铝电机+塑中盖 铜电机:+9元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥9.00 Aluminum middle cover: +¥4.00' },
-      specs: '铝电机+塑中盖 铜电机:+9元 铝中盖:+4元 Aluminum motor + plastic middle cover Copper motor: +¥9.00 Aluminum middle cover: +¥4.00',
-      pcs_per_ctn: '6', nw_gw: 'Capacity:500G Motor: Copper Power:1600w voltage:220V 50-60Hz COPPER MOTOR', ctn_size: '70.5*47*43CM', cbm: '0.143', note: ''
+      desc: { zh:'型号 400Y型。详细规格、包装与认证资料请询价获取。', en:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover', ar:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover', fa:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover', fr:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover', es:'铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover' },
+      specs: 'Capacity:500G Motor: Copper Power:1600w voltage:220V 50-60Hz COPPER MOTOR\n铝电机+塑中盖 铜电机 铝中盖 Aluminum motor + plastic middle cover Copper motor Aluminum middle cover',
+      pcs_per_ctn: '6', nw_gw: '', ctn_size: '70.5*47*43CM', cbm: '0.143', note: ''
     },
     {
       id: 'p054-800y', item_no: '800Y型', category: 'foodprep', subcategory: 'Powder Crusher', image: 'blender-mx808.svg',
       badge: null,
       name: { zh:'粉碎机 800Y型', en:'Powder Crusher 800Y型', ar:'Powder Crusher 800Y型', fa:'Powder Crusher 800Y型', fr:'Powder Crusher 800Y型', es:'Powder Crusher 800Y型' },
-      desc: { zh:'型号 800Y型。详细规格、包装与认证资料请询价获取。', en:'电机40h、铝中盖 铜电机50h:+17元 标准电机:+81元 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H: +¥17.00 Standard motor: +¥81.00 All with aluminum middle cover', ar:'电机40h、铝中盖 铜电机50h:+17元 标准电机:+81元 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H: +¥17.00 Standard motor: +¥81.00 All with aluminum middle cover', fa:'电机40h、铝中盖 铜电机50h:+17元 标准电机:+81元 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H: +¥17.00 Standard motor: +¥81.00 All with aluminum middle cover', fr:'电机40h、铝中盖 铜电机50h:+17元 标准电机:+81元 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H: +¥17.00 Standard motor: +¥81.00 All with aluminum middle cover', es:'电机40h、铝中盖 铜电机50h:+17元 标准电机:+81元 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H: +¥17.00 Standard motor: +¥81.00 All with aluminum middle cover' },
-      specs: '电机40h、铝中盖 铜电机50h:+17元 标准电机:+81元 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H: +¥17.00 Standard motor: +¥81.00 All with aluminum middle cover',
-      pcs_per_ctn: '6', nw_gw: 'Capacity:800G Motor: Copper Power:1600w voltage:220V  50-60Hz COPPER MOTOR', ctn_size: '70.5*47*43CM', cbm: '0.143', note: ''
+      desc: { zh:'型号 800Y型。详细规格、包装与认证资料请询价获取。', en:'电机40h、铝中盖 铜电机50h 标准电机 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H Standard motor All with aluminum middle cover', ar:'电机40h、铝中盖 铜电机50h 标准电机 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H Standard motor All with aluminum middle cover', fa:'电机40h、铝中盖 铜电机50h 标准电机 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H Standard motor All with aluminum middle cover', fr:'电机40h、铝中盖 铜电机50h 标准电机 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H Standard motor All with aluminum middle cover', es:'电机40h、铝中盖 铜电机50h 标准电机 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H Standard motor All with aluminum middle cover' },
+      specs: 'Capacity:800G Motor: Copper Power:1600w voltage:220V  50-60Hz COPPER MOTOR\n电机40h、铝中盖 铜电机50h 标准电机 均为铝中盖 Motor 40H + Aluminum middle cover Copper motor 50H Standard motor All with aluminum middle cover',
+      pcs_per_ctn: '6', nw_gw: '', ctn_size: '70.5*47*43CM', cbm: '0.143', note: ''
     },
     {
       id: 'p055-1000y', item_no: '1000Y型', category: 'foodprep', subcategory: 'Powder Crusher', image: 'juicer-mx330.svg',
       badge: null,
       name: { zh:'粉碎机 1000Y型', en:'Powder Crusher 1000Y型', ar:'Powder Crusher 1000Y型', fa:'Powder Crusher 1000Y型', fr:'Powder Crusher 1000Y型', es:'Powder Crusher 1000Y型' },
-      desc: { zh:'型号 1000Y型。详细规格、包装与认证资料请询价获取。', en:'基础款 标准款:+23元 Base version Standard version: +¥23.00', ar:'基础款 标准款:+23元 Base version Standard version: +¥23.00', fa:'基础款 标准款:+23元 Base version Standard version: +¥23.00', fr:'基础款 标准款:+23元 Base version Standard version: +¥23.00', es:'基础款 标准款:+23元 Base version Standard version: +¥23.00' },
-      specs: '基础款 标准款:+23元 Base version Standard version: +¥23.00',
-      pcs_per_ctn: '4', nw_gw: 'Capacity:1500G Motor: Copper Power:2800w voltage:220V  50-60Hz COPPER MOTOR', ctn_size: '51*50*41CM', cbm: '0.1045', note: ''
+      desc: { zh:'型号 1000Y型。详细规格、包装与认证资料请询价获取。', en:'基础款 标准款 Base version Standard version', ar:'基础款 标准款 Base version Standard version', fa:'基础款 标准款 Base version Standard version', fr:'基础款 标准款 Base version Standard version', es:'基础款 标准款 Base version Standard version' },
+      specs: 'Capacity:1500G Motor: Copper Power:2800w voltage:220V  50-60Hz COPPER MOTOR\n基础款 标准款 Base version Standard version',
+      pcs_per_ctn: '4', nw_gw: '', ctn_size: '51*50*41CM', cbm: '0.1045', note: ''
     },
     {
       id: 'p056-2000y', item_no: '2000Y型', category: 'foodprep', subcategory: 'Powder Crusher', image: 'chopper-mx150.svg',
       badge: null,
       name: { zh:'粉碎机 2000Y型', en:'Powder Crusher 2000Y型', ar:'Powder Crusher 2000Y型', fa:'Powder Crusher 2000Y型', fr:'Powder Crusher 2000Y型', es:'Powder Crusher 2000Y型' },
-      desc: { zh:'型号 2000Y型。详细规格、包装与认证资料请询价获取。', en:'基础款 标准款:+35元 Base version Standard version: +¥35.00', ar:'基础款 标准款:+35元 Base version Standard version: +¥35.00', fa:'基础款 标准款:+35元 Base version Standard version: +¥35.00', fr:'基础款 标准款:+35元 Base version Standard version: +¥35.00', es:'基础款 标准款:+35元 Base version Standard version: +¥35.00' },
-      specs: '基础款 标准款:+35元 Base version Standard version: +¥35.00',
-      pcs_per_ctn: '4', nw_gw: 'Capacity:2500G Motor: Copper Power:3500w voltage:220V 50-60Hz COPPER MOTOR', ctn_size: '51*50*41CM', cbm: '0.1045', note: ''
+      desc: { zh:'型号 2000Y型。详细规格、包装与认证资料请询价获取。', en:'基础款 标准款 Base version Standard version', ar:'基础款 标准款 Base version Standard version', fa:'基础款 标准款 Base version Standard version', fr:'基础款 标准款 Base version Standard version', es:'基础款 标准款 Base version Standard version' },
+      specs: 'Capacity:2500G Motor: Copper Power:3500w voltage:220V 50-60Hz COPPER MOTOR\n基础款 标准款 Base version Standard version',
+      pcs_per_ctn: '4', nw_gw: '', ctn_size: '51*50*41CM', cbm: '0.1045', note: ''
     },
     {
       id: 'p057-3000y', item_no: '3000Y型', category: 'foodprep', subcategory: 'Powder Crusher', image: 'coffee-mx12.svg',
       badge: null,
       name: { zh:'粉碎机 3000Y型', en:'Powder Crusher 3000Y型', ar:'Powder Crusher 3000Y型', fa:'Powder Crusher 3000Y型', fr:'Powder Crusher 3000Y型', es:'Powder Crusher 3000Y型' },
       desc: { zh:'型号 3000Y型。详细规格、包装与认证资料请询价获取。', en:'Model 3000Y型. Full specifications available on request.', ar:'Model 3000Y型. Full specifications available on request.', fa:'Model 3000Y型. Full specifications available on request.', fr:'Model 3000Y型. Full specifications available on request.', es:'Model 3000Y型. Full specifications available on request.' },
-      specs: '',
-      pcs_per_ctn: '2', nw_gw: 'Capacity:3500G Motor: Copper Power:3800w voltage:220V 50-60Hz COPPER MOTOR', ctn_size: '54.5*31*46CM', cbm: '0.078', note: ''
+      specs: 'Capacity:3500G Motor: Copper Power:3800w voltage:220V 50-60Hz COPPER MOTOR',
+      pcs_per_ctn: '2', nw_gw: '', ctn_size: '54.5*31*46CM', cbm: '0.078', note: ''
     },
     {
       id: 'p058-4000y', item_no: '4000Y型', category: 'foodprep', subcategory: 'Powder Crusher', image: 'blender-mx808.svg',
       badge: null,
       name: { zh:'粉碎机 4000Y型', en:'Powder Crusher 4000Y型', ar:'Powder Crusher 4000Y型', fa:'Powder Crusher 4000Y型', fr:'Powder Crusher 4000Y型', es:'Powder Crusher 4000Y型' },
       desc: { zh:'型号 4000Y型。详细规格、包装与认证资料请询价获取。', en:'Model 4000Y型. Full specifications available on request.', ar:'Model 4000Y型. Full specifications available on request.', fa:'Model 4000Y型. Full specifications available on request.', fr:'Model 4000Y型. Full specifications available on request.', es:'Model 4000Y型. Full specifications available on request.' },
-      specs: '',
-      pcs_per_ctn: '2', nw_gw: 'Capacity:4500G Motor: Copper Power:4500w voltage:220V 50-60Hz COPPER MOTOR', ctn_size: '69*34*53CM', cbm: '0.125', note: ''
+      specs: 'Capacity:4500G Motor: Copper Power:4500w voltage:220V 50-60Hz COPPER MOTOR',
+      pcs_per_ctn: '2', nw_gw: '', ctn_size: '69*34*53CM', cbm: '0.125', note: ''
     },
     {
       id: 'p059-mx-6030', item_no: 'MX-6030', category: 'foodprep', subcategory: 'Blenders', image: 'juicer-mx330.svg',
@@ -509,7 +509,7 @@ window.SITE = {
       name: { zh:'搅拌机 MX-6030', en:'Blender MX-6030', ar:'Blender MX-6030', fa:'Blender MX-6030', fr:'Blender MX-6030', es:'Blender MX-6030' },
       desc: { zh:'型号 MX-6030。详细规格、包装与认证资料请询价获取。', en:'1.3 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，PC meat grinder cup:300ml ,AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decora', ar:'1.3 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，PC meat grinder cup:300ml ,AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decora', fa:'1.3 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，PC meat grinder cup:300ml ,AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decora', fr:'1.3 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，PC meat grinder cup:300ml ,AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decora', es:'1.3 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，PC meat grinder cup:300ml ,AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decora' },
       specs: '1.3 in 1 Multi-function ,600W Power\n2.PC mixing cup:1800ml，PC meat grinder cup:300ml ,AS ground bean cup:150ml\n3.7625 motor with fan & overheat protection\n4. Stainless steel decorative rings\n5.Speed setting:Pulse-Off-1-2\n6.Lid with refilling opening\n7.Rotary switch,easy to control\n8.Detachable 6pcs blade,easy to clean\n9.Built-in safety protection system\n10.Anti-slip feet,more steady operation\n11.bearing,CE,GS,ROHS certification\n12.color box size:19*19*42CM\n13.OUT CTN size:79*40*44CM\n14.GW/NW:\n18.5/17KG',
-      pcs_per_ctn: '8', nw_gw: '18.5/17KG', ctn_size: '79*40*44CM', cbm: '0.139', note: 'BS+2 RMB'
+      pcs_per_ctn: '8', nw_gw: '18.5/17KG', ctn_size: '79*40*44CM', cbm: '0.139', note: ''
     },
     {
       id: 'p060-mx-6002', item_no: 'MX-6002', category: 'foodprep', subcategory: 'Blenders', image: 'blender-mx808.svg',
@@ -517,7 +517,7 @@ window.SITE = {
       name: { zh:'搅拌机 MX-6002', en:'Blender MX-6002', ar:'Blender MX-6002', fa:'Blender MX-6002', fr:'Blender MX-6002', es:'Blender MX-6002' },
       desc: { zh:'型号 MX-6002。详细规格、包装与认证资料请询价获取。', en:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:', ar:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:', fa:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:', fr:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:', es:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:' },
       specs: '1.2 in 1 Multi-function ,600W Power\n2.PC mixing cup:1800ml，AS ground bean cup:150ml\n3.7625 motor with fan & overheat protection\n4. Stainless steel decorative rings\n5.Speed setting:Pulse-Off-1-2\n6.Lid with refilling opening\n7.Rotary switch,easy to control\n8.Detachable 6pcs blade,easy to clean\n9.Built-in safety protection system\n10.Anti-slip feet,more steady operation\n11.bearing,CE,GS,ROHS certification\n12.color box size:19*19*42CM\n13.OUT CTN size:79*40*44CM\n14.GW/NW:\n18.5/17KG',
-      pcs_per_ctn: '8', nw_gw: '18.5/17KG', ctn_size: '79*40*44CM', cbm: '0.139', note: 'BS+2 RMB'
+      pcs_per_ctn: '8', nw_gw: '18.5/17KG', ctn_size: '79*40*44CM', cbm: '0.139', note: ''
     },
     {
       id: 'p061-mx-6025', item_no: 'MX-6025', category: 'foodprep', subcategory: 'Blenders', image: 'coffee-mx12.svg',
@@ -525,7 +525,7 @@ window.SITE = {
       name: { zh:'搅拌机 MX-6025', en:'Blender MX-6025', ar:'Blender MX-6025', fa:'Blender MX-6025', fr:'Blender MX-6025', es:'Blender MX-6025' },
       desc: { zh:'型号 MX-6025。详细规格、包装与认证资料请询价获取。', en:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:', ar:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:', fa:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:', fr:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:', es:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4. Stainless steel decorative rings 5.Speed setting:' },
       specs: '1.2 in 1 Multi-function ,600W Power\n2.PC mixing cup:1800ml，AS ground bean cup:150ml\n3.7625 motor with fan & overheat protection\n4. Stainless steel decorative rings\n5.Speed setting:Pulse-Off-1-2\n6.Lid with refilling opening\n7.Rotary switch,easy to control\n8.Detachable 6pcs blade,easy to clean\n9.Built-in safety protection system\n10.Anti-slip feet,more steady operation\n11.bearing,CE,GS,ROHS certification\n12.color box size:19*19*42CM\n13.OUT CTN size:79*40*44CM\n14.GW/NW:\n18.5/17KG',
-      pcs_per_ctn: '8', nw_gw: '18.5/17KG', ctn_size: '79*40*44CM', cbm: '0.139', note: 'BS+2 RMB'
+      pcs_per_ctn: '8', nw_gw: '18.5/17KG', ctn_size: '79*40*44CM', cbm: '0.139', note: ''
     },
     {
       id: 'p062-mx-6016', item_no: 'MX-6016', category: 'foodprep', subcategory: 'Blenders', image: 'blender-mx808.svg',
@@ -533,7 +533,7 @@ window.SITE = {
       name: { zh:'搅拌机 MX-6016', en:'Blender MX-6016', ar:'Blender MX-6016', fa:'Blender MX-6016', fr:'Blender MX-6016', es:'Blender MX-6016' },
       desc: { zh:'型号 MX-6016。详细规格、包装与认证资料请询价获取。', en:'1.New design 2.Gold or red spray optional 3.Motor temperature protector 4.S/S blade for blending ,mixing 1L plastic jar 5.Two speeds 6.220-240V 50/60Hz 300W 7.Color box:24x14x22CM ', ar:'1.New design 2.Gold or red spray optional 3.Motor temperature protector 4.S/S blade for blending ,mixing 1L plastic jar 5.Two speeds 6.220-240V 50/60Hz 300W 7.Color box:24x14x22CM ', fa:'1.New design 2.Gold or red spray optional 3.Motor temperature protector 4.S/S blade for blending ,mixing 1L plastic jar 5.Two speeds 6.220-240V 50/60Hz 300W 7.Color box:24x14x22CM ', fr:'1.New design 2.Gold or red spray optional 3.Motor temperature protector 4.S/S blade for blending ,mixing 1L plastic jar 5.Two speeds 6.220-240V 50/60Hz 300W 7.Color box:24x14x22CM ', es:'1.New design 2.Gold or red spray optional 3.Motor temperature protector 4.S/S blade for blending ,mixing 1L plastic jar 5.Two speeds 6.220-240V 50/60Hz 300W 7.Color box:24x14x22CM ' },
       specs: '1.New design\n2.Gold or red spray optional\n3.Motor temperature protector\n4.S/S blade for blending ,mixing 1L plastic jar\n5.Two speeds\n6.220-240V 50/60Hz 300W\n7.Color box:24x14x22CM\n10.OUT CTN size:57.5*49.5*45.5CM\n11.GW/NW:\n18.5/16.2KG',
-      pcs_per_ctn: '16', nw_gw: '18.5/16.2KG', ctn_size: '57.5*49.5*45.5CM', cbm: '0.13', note: 'BS+2 RMB'
+      pcs_per_ctn: '16', nw_gw: '18.5/16.2KG', ctn_size: '57.5*49.5*45.5CM', cbm: '0.13', note: ''
     },
     {
       id: 'p063-mx-6006', item_no: 'MX-6006', category: 'foodprep', subcategory: 'Blenders', image: 'juicer-mx330.svg',
@@ -541,7 +541,7 @@ window.SITE = {
       name: { zh:'搅拌机 MX-6006', en:'Blender MX-6006', ar:'Blender MX-6006', fa:'Blender MX-6006', fr:'Blender MX-6006', es:'Blender MX-6006' },
       desc: { zh:'型号 MX-6006。详细规格、包装与认证资料请询价获取。', en:'1.0.6L,AS plastic cup 2.POWER:300W 3.5425 copper motor, all copper wire, 4.bearing,CE,LVD,ROHS certification 5.color box size:13*13*31CM 6.OUT CTN size:54*54*32.5CM 7.GW/NW: 17/16K', ar:'1.0.6L,AS plastic cup 2.POWER:300W 3.5425 copper motor, all copper wire, 4.bearing,CE,LVD,ROHS certification 5.color box size:13*13*31CM 6.OUT CTN size:54*54*32.5CM 7.GW/NW: 17/16K', fa:'1.0.6L,AS plastic cup 2.POWER:300W 3.5425 copper motor, all copper wire, 4.bearing,CE,LVD,ROHS certification 5.color box size:13*13*31CM 6.OUT CTN size:54*54*32.5CM 7.GW/NW: 17/16K', fr:'1.0.6L,AS plastic cup 2.POWER:300W 3.5425 copper motor, all copper wire, 4.bearing,CE,LVD,ROHS certification 5.color box size:13*13*31CM 6.OUT CTN size:54*54*32.5CM 7.GW/NW: 17/16K', es:'1.0.6L,AS plastic cup 2.POWER:300W 3.5425 copper motor, all copper wire, 4.bearing,CE,LVD,ROHS certification 5.color box size:13*13*31CM 6.OUT CTN size:54*54*32.5CM 7.GW/NW: 17/16K' },
       specs: '1.0.6L,AS plastic cup\n2.POWER:300W\n3.5425 copper motor,  all copper wire,\n4.bearing,CE,LVD,ROHS certification\n5.color box size:13*13*31CM\n6.OUT CTN size:54*54*32.5CM\n7.GW/NW: 17/16KG',
-      pcs_per_ctn: '16', nw_gw: '17/16KG', ctn_size: '54*54*32.5CM', cbm: '0.095', note: 'BS+2 RMB'
+      pcs_per_ctn: '16', nw_gw: '17/16KG', ctn_size: '54*54*32.5CM', cbm: '0.095', note: ''
     },
     {
       id: 'p064-mx-6010', item_no: 'MX-6010', category: 'foodprep', subcategory: 'Blenders', image: 'chopper-mx140.svg',
@@ -557,7 +557,7 @@ window.SITE = {
       name: { zh:'搅拌机 MX-6013 BLACK', en:'Blender MX-6013 BLACK', ar:'Blender MX-6013 BLACK', fa:'Blender MX-6013 BLACK', fr:'Blender MX-6013 BLACK', es:'Blender MX-6013 BLACK' },
       desc: { zh:'型号 MX-6013 BLACK。详细规格、包装与认证资料请询价获取。', en:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4.Stainless steel decorative rings 5.Speed setting:P', ar:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4.Stainless steel decorative rings 5.Speed setting:P', fa:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4.Stainless steel decorative rings 5.Speed setting:P', fr:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4.Stainless steel decorative rings 5.Speed setting:P', es:'1.2 in 1 Multi-function ,600W Power 2.PC mixing cup:1800ml，AS ground bean cup:150ml 3.7625 motor with fan & overheat protection 4.Stainless steel decorative rings 5.Speed setting:P' },
       specs: '1.2 in 1 Multi-function ,600W Power\n2.PC mixing cup:1800ml，AS ground bean cup:150ml\n3.7625 motor with fan & overheat protection\n4.Stainless steel decorative rings\n5.Speed setting:Pulse-Off-1-2\n6.Lid with refilling opening\n7.Rotary switch,easy to control\n8.Detachable 6pcs blade,easy to clean\n9.Built-in safety protection system\n10.Anti-slip feet,more steady operation\n11.bearing,CE,GS,ROHS certification\n12.color box size:19*19*42CM\n13.OUT CTN size:79*40*44CM\n14.GW/NW:\n18.5/17KG',
-      pcs_per_ctn: '8', nw_gw: '18.5/17KG', ctn_size: '79*40*44CM', cbm: '0.134 BS+2 RMB', note: '=DISPIMG("ID_41F1E1C1596B453A8B7D618BD01B872A",1)'
+      pcs_per_ctn: '8', nw_gw: '18.5/17KG', ctn_size: '79*40*44CM', cbm: '0.134', note: ''
     },
     {
       id: 'p066-mx-6032-black', item_no: 'MX-6032 BLACK', category: 'foodprep', subcategory: 'Blenders', image: 'blender-mx808.svg',
@@ -885,7 +885,7 @@ window.SITE = {
       name: { zh:'搅拌机 SA-22082', en:'Blender SA-22082', ar:'Blender SA-22082', fa:'Blender SA-22082', fr:'Blender SA-22082', es:'Blender SA-22082' },
       desc: { zh:'型号 SA-22082。详细规格、包装与认证资料请询价获取。', en:'Model SA-22082. Full specifications available on request.', ar:'Model SA-22082. Full specifications available on request.', fa:'Model SA-22082. Full specifications available on request.', fr:'Model SA-22082. Full specifications available on request.', es:'Model SA-22082. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '8', nw_gw: '14.8KG', ctn_size: '68*31.5*57CM', cbm: '0.13', note: 'MOQ:1200'
+      pcs_per_ctn: '8', nw_gw: '14.8KG', ctn_size: '68*31.5*57CM', cbm: '0.13', note: '1200'
     },
     {
       id: 'p107-sa-22080', item_no: 'SA-22080', category: 'foodprep', subcategory: 'Blenders', image: 'juicer-mx330.svg',
@@ -893,7 +893,7 @@ window.SITE = {
       name: { zh:'搅拌机 SA-22080', en:'Blender SA-22080', ar:'Blender SA-22080', fa:'Blender SA-22080', fr:'Blender SA-22080', es:'Blender SA-22080' },
       desc: { zh:'型号 SA-22080。详细规格、包装与认证资料请询价获取。', en:'Model SA-22080. Full specifications available on request.', ar:'Model SA-22080. Full specifications available on request.', fa:'Model SA-22080. Full specifications available on request.', fr:'Model SA-22080. Full specifications available on request.', es:'Model SA-22080. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '10', nw_gw: '13.6KG', ctn_size: '79*27*50CM', cbm: '0.11', note: 'MOQ:1200'
+      pcs_per_ctn: '10', nw_gw: '13.6KG', ctn_size: '79*27*50CM', cbm: '0.11', note: '1200'
     },
     {
       id: 'p108-mx-21001', item_no: 'MX-21001', category: 'foodprep', subcategory: 'Juicers', image: 'juicer-mx330.svg',
@@ -901,7 +901,7 @@ window.SITE = {
       name: { zh:'榨汁机 MX-21001', en:'Juicer MX-21001', ar:'Juicer MX-21001', fa:'Juicer MX-21001', fr:'Juicer MX-21001', es:'Juicer MX-21001' },
       desc: { zh:'型号 MX-21001。详细规格、包装与认证资料请询价获取。', en:'1.Power: 600W，Motor: Model 7625, copper-wound rotor with thermostat 2.Rear fan blade, speed 18500 RPM 3.Power Cord: VDE two-pin round plug, copper-clad aluminum wire + 6 copper str', ar:'1.Power: 600W，Motor: Model 7625, copper-wound rotor with thermostat 2.Rear fan blade, speed 18500 RPM 3.Power Cord: VDE two-pin round plug, copper-clad aluminum wire + 6 copper str', fa:'1.Power: 600W，Motor: Model 7625, copper-wound rotor with thermostat 2.Rear fan blade, speed 18500 RPM 3.Power Cord: VDE two-pin round plug, copper-clad aluminum wire + 6 copper str', fr:'1.Power: 600W，Motor: Model 7625, copper-wound rotor with thermostat 2.Rear fan blade, speed 18500 RPM 3.Power Cord: VDE two-pin round plug, copper-clad aluminum wire + 6 copper str', es:'1.Power: 600W，Motor: Model 7625, copper-wound rotor with thermostat 2.Rear fan blade, speed 18500 RPM 3.Power Cord: VDE two-pin round plug, copper-clad aluminum wire + 6 copper str' },
       specs: '1.Power: 600W，Motor: Model 7625, copper-wound rotor with thermostat\n2.Rear fan blade, speed 18500 RPM\n3.Power Cord: VDE two-pin round plug, copper-clad aluminum wire + 6 copper strands,\n0.5mm², exposed length\n0.9 meters\n4.Speed Settings: P, O, 1, 2\n5.430# Food-grade Juicing Strainer Basket\n6.800ml Juice Cup Capacity, 2000ml Integrated Pulp Container\n7.Full Stainless Steel Brushed Body\n8.75mm Large Feed Chute\n9.Fully Automatic 45° Tilted Spout\n10.Visual Transparent Lid, process is clear at a glance\n11.Blending Cup Capacity: PC Plastic Cup, 1800ml\n12.Meat Grinding Cup: PC',
-      pcs_per_ctn: '4', nw_gw: '17/16KG', ctn_size: '94.3*46*41.5CM', cbm: '0.18', note: 'BS+2 RMB'
+      pcs_per_ctn: '4', nw_gw: '17/16KG', ctn_size: '94.3*46*41.5CM', cbm: '0.18', note: ''
     },
     {
       id: 'p109-mx-2101', item_no: 'MX-2101', category: 'foodprep', subcategory: 'Juicers', image: 'juicer-mx330.svg',
@@ -909,7 +909,7 @@ window.SITE = {
       name: { zh:'榨汁机 MX-2101', en:'Juicer MX-2101', ar:'Juicer MX-2101', fa:'Juicer MX-2101', fr:'Juicer MX-2101', es:'Juicer MX-2101' },
       desc: { zh:'型号 MX-2101。详细规格、包装与认证资料请询价获取。', en:'1.220-240V~ 50/60Hz 2.Power: 300W 3.On/Off/Reverse Button with LED 4.Speed:50-60RPM 5.141mm Feeding Chute 6.600ml Juice Cup,500ml Pulp Cup,1Brush 7.Color box:35x21.5x47CM 8.OUT CTN', ar:'1.220-240V~ 50/60Hz 2.Power: 300W 3.On/Off/Reverse Button with LED 4.Speed:50-60RPM 5.141mm Feeding Chute 6.600ml Juice Cup,500ml Pulp Cup,1Brush 7.Color box:35x21.5x47CM 8.OUT CTN', fa:'1.220-240V~ 50/60Hz 2.Power: 300W 3.On/Off/Reverse Button with LED 4.Speed:50-60RPM 5.141mm Feeding Chute 6.600ml Juice Cup,500ml Pulp Cup,1Brush 7.Color box:35x21.5x47CM 8.OUT CTN', fr:'1.220-240V~ 50/60Hz 2.Power: 300W 3.On/Off/Reverse Button with LED 4.Speed:50-60RPM 5.141mm Feeding Chute 6.600ml Juice Cup,500ml Pulp Cup,1Brush 7.Color box:35x21.5x47CM 8.OUT CTN', es:'1.220-240V~ 50/60Hz 2.Power: 300W 3.On/Off/Reverse Button with LED 4.Speed:50-60RPM 5.141mm Feeding Chute 6.600ml Juice Cup,500ml Pulp Cup,1Brush 7.Color box:35x21.5x47CM 8.OUT CTN' },
       specs: '1.220-240V~ 50/60Hz\n2.Power: 300W\n3.On/Off/Reverse Button with LED\n4.Speed:50-60RPM\n5.141mm Feeding Chute\n6.600ml Juice Cup,500ml Pulp Cup,1Brush\n7.Color box:35x21.5x47CM\n8.OUT CTN size:44.5X36.5X48.5CM\n9.GW/NW:\n10.4/9.4KG',
-      pcs_per_ctn: '2', nw_gw: '10.4/9.4KG', ctn_size: '44.5*36.5*48.5CM', cbm: '0.078', note: 'BS+2 RMB'
+      pcs_per_ctn: '2', nw_gw: '10.4/9.4KG', ctn_size: '44.5*36.5*48.5CM', cbm: '0.078', note: ''
     },
     {
       id: 'p110-mx-2002', item_no: 'MX-2002', category: 'foodprep', subcategory: 'Juicers', image: 'juicer-mx330.svg',
@@ -1029,7 +1029,7 @@ window.SITE = {
       name: { zh:'电饭锅 MX-18301-6', en:'Electric Cooker MX-18301-6', ar:'Electric Cooker MX-18301-6', fa:'Electric Cooker MX-18301-6', fr:'Electric Cooker MX-18301-6', es:'Electric Cooker MX-18301-6' },
       desc: { zh:'型号 MX-18301-6。详细规格、包装与认证资料请询价获取。', en:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', ar:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', fa:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', fr:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', es:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac' },
       specs: '1.6-liter electric pressure cooker, 1000W power.\n2.Color Touch Screen, One-Key Start, Easy Operation\n3.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating\n4.Cast aluminum heating plate\n5.Steel lid thickness\n0.8mm, weight 490g\n6.410 stainless steel body, thickness\n0.28mm\n7.Working pressure: 0-70 kPa\n8.Ten safety protections\n9. British Standard (BS) plug with fuse,10.3*0.75*1m pure copper power cord\n11.Five-layer color box, five-layer outer carton, 4 units per carton\n12.Standard accessories: rice paddle, mea',
-      pcs_per_ctn: '4', nw_gw: '25.3/22KG', ctn_size: '64*32*75.5CM', cbm: '0.155', note: 'BS+2 RMB'
+      pcs_per_ctn: '4', nw_gw: '25.3/22KG', ctn_size: '64*32*75.5CM', cbm: '0.155', note: ''
     },
     {
       id: 'p125-mx-18302-8', item_no: 'MX-18302-8', category: 'cooking', subcategory: 'Electric Cookers', image: 'sandwich-mx100.svg',
@@ -1037,7 +1037,7 @@ window.SITE = {
       name: { zh:'电饭锅 MX-18302-8', en:'Electric Cooker MX-18302-8', ar:'Electric Cooker MX-18302-8', fa:'Electric Cooker MX-18302-8', fr:'Electric Cooker MX-18302-8', es:'Electric Cooker MX-18302-8' },
       desc: { zh:'型号 MX-18302-8。详细规格、包装与认证资料请询价获取。', en:'1.8-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', ar:'1.8-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', fa:'1.8-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', fr:'1.8-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', es:'1.8-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac' },
       specs: '1.8-liter electric pressure cooker, 1000W power.\n2.Color Touch Screen, One-Key Start, Easy Operation\n3.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating\n4.Cast aluminum heating plate\n5.Steel lid thickness\n0.8mm, weight 490g\n6.410 stainless steel body, thickness\n0.28mm\n7.Working pressure: 0-70 kPa\n8.Ten safety protections\n9. British Standard (BS) plug with fuse,\n10.3*0.75*1m pure copper power cord\n11.Five-layer color box, five-layer outer carton, 4 units per carton\n12.Standard accessories: rice paddle, measu',
-      pcs_per_ctn: '2', nw_gw: '15.3/12KG', ctn_size: '72*36.5*43.5CM', cbm: '0.11', note: 'BS+2 RMB'
+      pcs_per_ctn: '2', nw_gw: '15.3/12KG', ctn_size: '72*36.5*43.5CM', cbm: '0.11', note: ''
     },
     {
       id: 'p126-mx-18303-6', item_no: 'MX-18303-6', category: 'cooking', subcategory: 'Electric Cookers', image: 'sandwich-mx100.svg',
@@ -1045,7 +1045,7 @@ window.SITE = {
       name: { zh:'电饭锅 MX-18303-6', en:'Electric Cooker MX-18303-6', ar:'Electric Cooker MX-18303-6', fa:'Electric Cooker MX-18303-6', fr:'Electric Cooker MX-18303-6', es:'Electric Cooker MX-18303-6' },
       desc: { zh:'型号 MX-18303-6。详细规格、包装与认证资料请询价获取。', en:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', ar:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', fa:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', fr:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac', es:'1.6-liter electric pressure cooker, 1000W power. 2.Color Touch Screen, One-Key Start, Easy Operation 3.Double-spray aluminum inner pot, double-layer high-temperature resistant blac' },
       specs: '1.6-liter electric pressure cooker, 1000W power.\n2.Color Touch Screen, One-Key Start, Easy Operation\n3.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating\n4.Cast aluminum heating plate\n5.Steel lid thickness\n0.8mm, weight 490g\n6.410 stainless steel body, thickness\n0.28mm\n7.Working pressure: 0-70 kPa\n8.Ten safety protections\n9. British Standard (BS) plug with fuse,\n10.3*0.75*1m pure copper power cord\n11.Five-layer color box, five-layer outer carton, 4 units per carton\n12.Standard accessories: rice paddle, measuring cup\n13.C',
-      pcs_per_ctn: '4', nw_gw: '25.3/22KG', ctn_size: '64*32*73.5CM', cbm: '0.15', note: 'BS+2 RMB'
+      pcs_per_ctn: '4', nw_gw: '25.3/22KG', ctn_size: '64*32*73.5CM', cbm: '0.15', note: ''
     },
     {
       id: 'p127-mx-18304-6', item_no: 'MX-18304-6', category: 'cooking', subcategory: 'Electric Cookers', image: 'sandwich-mx100.svg',
@@ -1053,7 +1053,7 @@ window.SITE = {
       name: { zh:'电饭锅 MX-18304-6', en:'Electric Cooker MX-18304-6', ar:'Electric Cooker MX-18304-6', fa:'Electric Cooker MX-18304-6', fr:'Electric Cooker MX-18304-6', es:'Electric Cooker MX-18304-6' },
       desc: { zh:'型号 MX-18304-6。详细规格、包装与认证资料请询价获取。', en:'1.6-liter electric pressure cooker, 1000W power. 2.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating 3.Cast aluminum heating plate 4.', ar:'1.6-liter electric pressure cooker, 1000W power. 2.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating 3.Cast aluminum heating plate 4.', fa:'1.6-liter electric pressure cooker, 1000W power. 2.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating 3.Cast aluminum heating plate 4.', fr:'1.6-liter electric pressure cooker, 1000W power. 2.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating 3.Cast aluminum heating plate 4.', es:'1.6-liter electric pressure cooker, 1000W power. 2.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating 3.Cast aluminum heating plate 4.' },
       specs: '1.6-liter electric pressure cooker, 1000W power.\n2.Double-spray aluminum inner pot, double-layer high-temperature resistant black water-oil coating\n3.Cast aluminum heating plate\n4.Steel lid thickness\n0.8mm, weight 490g\n5. 410 stainless steel body, thickness\n0.28mm\n6.Working pressure: 0-70 kPa\n7.Ten safety protections\n8. British Standard (BS) plug with fuse,\n9.3*0.75*1m pure copper power cord\n10. Five-layer color box, five-layer outer carton, 4 units per carton\n11.Standard accessories: rice paddle, measuring cup\n12.Color box size:31x31x35.5CM\n13.Out CTN size:64*32*',
-      pcs_per_ctn: '4', nw_gw: '25.3/22KG', ctn_size: '64*32*73.5CM', cbm: '0.15', note: 'BS+2 RMB'
+      pcs_per_ctn: '4', nw_gw: '25.3/22KG', ctn_size: '64*32*73.5CM', cbm: '0.15', note: ''
     },
     {
       id: 'p128-sa-21391', item_no: 'SA-21391', category: 'cooking', subcategory: 'Electric Cookers', image: 'sandwich-mx100.svg',
@@ -1061,7 +1061,7 @@ window.SITE = {
       name: { zh:'电饭锅 SA-21391', en:'Electric Cooker SA-21391', ar:'Electric Cooker SA-21391', fa:'Electric Cooker SA-21391', fr:'Electric Cooker SA-21391', es:'Electric Cooker SA-21391' },
       desc: { zh:'型号 SA-21391。详细规格、包装与认证资料请询价获取。', en:'Model SA-21391. Full specifications available on request.', ar:'Model SA-21391. Full specifications available on request.', fa:'Model SA-21391. Full specifications available on request.', fr:'Model SA-21391. Full specifications available on request.', es:'Model SA-21391. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '4', nw_gw: '20KG', ctn_size: '64*32*75.5CM', cbm: '0.15', note: 'MOQ:600'
+      pcs_per_ctn: '4', nw_gw: '20KG', ctn_size: '64*32*75.5CM', cbm: '0.15', note: '600'
     },
     {
       id: 'p129-sa-21020', item_no: 'SA-21020', category: 'cooking', subcategory: 'Electric Cookers', image: 'sandwich-mx100.svg',
@@ -1069,7 +1069,7 @@ window.SITE = {
       name: { zh:'电饭锅 SA-21020', en:'Electric Cooker SA-21020', ar:'Electric Cooker SA-21020', fa:'Electric Cooker SA-21020', fr:'Electric Cooker SA-21020', es:'Electric Cooker SA-21020' },
       desc: { zh:'型号 SA-21020。详细规格、包装与认证资料请询价获取。', en:'Model SA-21020. Full specifications available on request.', ar:'Model SA-21020. Full specifications available on request.', fa:'Model SA-21020. Full specifications available on request.', fr:'Model SA-21020. Full specifications available on request.', es:'Model SA-21020. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '4', nw_gw: '20KG', ctn_size: '64*32*75.5CM', cbm: '0.15', note: 'MOQ:600'
+      pcs_per_ctn: '4', nw_gw: '20KG', ctn_size: '64*32*75.5CM', cbm: '0.15', note: '600'
     },
     {
       id: 'p130-27007', item_no: '27007', category: 'cooking', subcategory: 'Electric Cookers', image: 'sandwich-mx100.svg',
@@ -1189,7 +1189,7 @@ window.SITE = {
       name: { zh:'手持搅拌机 MX-9012', en:'Hand Mixer MX-9012', ar:'Hand Mixer MX-9012', fa:'Hand Mixer MX-9012', fr:'Hand Mixer MX-9012', es:'Hand Mixer MX-9012' },
       desc: { zh:'型号 MX-9012。详细规格、包装与认证资料请询价获取。', en:'1.Stainless steel body.ABS plastic parts, the cover and handle cover are plated with silver 2.5520 copper-clad aluminum aluminum bracket small gear motor 3.Black VDE plug,2*0.5* 1.', ar:'1.Stainless steel body.ABS plastic parts, the cover and handle cover are plated with silver 2.5520 copper-clad aluminum aluminum bracket small gear motor 3.Black VDE plug,2*0.5* 1.', fa:'1.Stainless steel body.ABS plastic parts, the cover and handle cover are plated with silver 2.5520 copper-clad aluminum aluminum bracket small gear motor 3.Black VDE plug,2*0.5* 1.', fr:'1.Stainless steel body.ABS plastic parts, the cover and handle cover are plated with silver 2.5520 copper-clad aluminum aluminum bracket small gear motor 3.Black VDE plug,2*0.5* 1.', es:'1.Stainless steel body.ABS plastic parts, the cover and handle cover are plated with silver 2.5520 copper-clad aluminum aluminum bracket small gear motor 3.Black VDE plug,2*0.5* 1.' },
       specs: '1.Stainless steel body.ABS plastic parts, the cover and handle cover are plated with silver\n2.5520 copper-clad aluminum aluminum bracket small gear motor\n3.Black VDE plug,2*0.5*\n1. 1m copper -clad aluminum power cord.\n3.Two 180mm egg sticks,Two180mm flour sticks.\n4.0.5 gear speed adjustment + one-click acceleration;\n7.Color box size:20*9.5*17CM\n8.OUT CTN size:\n61.5*39.5*36CM\n9.GW/NW:\n23.7/22.2KG',
-      pcs_per_ctn: '24', nw_gw: '23.7/22.2KG', ctn_size: '61.5*39.5*36CM', cbm: '0.087', note: '=DISPIMG("ID_7C14B3DD66494B79AD4934EAA4F6B9C6",1)'
+      pcs_per_ctn: '24', nw_gw: '23.7/22.2KG', ctn_size: '61.5*39.5*36CM', cbm: '0.087', note: ''
     },
     {
       id: 'p145-mx-9005', item_no: 'MX-9005', category: 'foodprep', subcategory: 'Hand Mixers', image: 'blender-mx808.svg',
@@ -1229,7 +1229,7 @@ window.SITE = {
       name: { zh:'早餐机 MX-20001', en:'Breakfast Maker MX-20001', ar:'Breakfast Maker MX-20001', fa:'Breakfast Maker MX-20001', fr:'Breakfast Maker MX-20001', es:'Breakfast Maker MX-20001' },
       desc: { zh:'型号 MX-20001。详细规格、包装与认证资料请询价获取。', en:'1.220-240V 50/60Hz 1200W 2. Max Temperature:240C 3.The baking tray is 29cm wide and 4cm deep with a maximum capacity of 2400ml. 4.It can bake up to 600g of coffee beans at a time 5', ar:'1.220-240V 50/60Hz 1200W 2. Max Temperature:240C 3.The baking tray is 29cm wide and 4cm deep with a maximum capacity of 2400ml. 4.It can bake up to 600g of coffee beans at a time 5', fa:'1.220-240V 50/60Hz 1200W 2. Max Temperature:240C 3.The baking tray is 29cm wide and 4cm deep with a maximum capacity of 2400ml. 4.It can bake up to 600g of coffee beans at a time 5', fr:'1.220-240V 50/60Hz 1200W 2. Max Temperature:240C 3.The baking tray is 29cm wide and 4cm deep with a maximum capacity of 2400ml. 4.It can bake up to 600g of coffee beans at a time 5', es:'1.220-240V 50/60Hz 1200W 2. Max Temperature:240C 3.The baking tray is 29cm wide and 4cm deep with a maximum capacity of 2400ml. 4.It can bake up to 600g of coffee beans at a time 5' },
       specs: '1.220-240V 50/60Hz 1200W\n2. Max Temperature:240C\n3.The baking tray is 29cm wide and 4cm deep with a maximum capacity of 2400ml.\n4.It can bake up to 600g of coffee beans at a time\n5.Temperature Adjustable Switch Non-Stick Coating Sureface Full Glass Lid Comfortable lifting Handles Energy saver and easy to clean\n6.Color box:345x155x345mm\n7.OUT CTN size:790x360x360mm\n8.GW/NW:\n12.3/11.2KG',
-      pcs_per_ctn: '5', nw_gw: '12.3/11.2KG', ctn_size: '79*36*36CM', cbm: '0.1', note: 'BS+2 RMB'
+      pcs_per_ctn: '5', nw_gw: '12.3/11.2KG', ctn_size: '79*36*36CM', cbm: '0.1', note: ''
     },
     {
       id: 'p150-mx-5008', item_no: 'MX-5008', category: 'cooking', subcategory: 'Breakfast Machines', image: 'sandwich-mx100.svg',
@@ -1397,7 +1397,7 @@ window.SITE = {
       name: { zh:'早餐机 MX-5002', en:'Breakfast Maker MX-5002', ar:'Breakfast Maker MX-5002', fa:'Breakfast Maker MX-5002', fr:'Breakfast Maker MX-5002', es:'Breakfast Maker MX-5002' },
       desc: { zh:'型号 MX-5002。详细规格、包装与认证资料请询价获取。', en:'1.6pcs arepa maker 2.Stainless steel decoration on top housing 3.Non-stick coatde cook plate 4.Cool touch handle 5.Indicator light for power on and off 6.Thermostat automatically c', ar:'1.6pcs arepa maker 2.Stainless steel decoration on top housing 3.Non-stick coatde cook plate 4.Cool touch handle 5.Indicator light for power on and off 6.Thermostat automatically c', fa:'1.6pcs arepa maker 2.Stainless steel decoration on top housing 3.Non-stick coatde cook plate 4.Cool touch handle 5.Indicator light for power on and off 6.Thermostat automatically c', fr:'1.6pcs arepa maker 2.Stainless steel decoration on top housing 3.Non-stick coatde cook plate 4.Cool touch handle 5.Indicator light for power on and off 6.Thermostat automatically c', es:'1.6pcs arepa maker 2.Stainless steel decoration on top housing 3.Non-stick coatde cook plate 4.Cool touch handle 5.Indicator light for power on and off 6.Thermostat automatically c' },
       specs: '1.6pcs arepa maker\n2.Stainless steel decoration on top housing\n3.Non-stick coatde cook plate\n4.Cool touch handle\n5.Indicator light for power on and off\n6.Thermostat automatically control\n7.Fuse for overheat protection\n8.220-240V 50/60HZ 1400W\n9.Plate size:\n28.3*25.4CM,diameter:9cm\n10.Color box size:\n30.9*12.7*37.9CM\n11.Out ctn size:63.2*39.5*39.9CM\n12.GW/NW:\n14.8/14KG',
-      pcs_per_ctn: '6', nw_gw: '14.8/14KG', ctn_size: '63.2*39.5*39.9CM', cbm: '0.1', note: '=DISPIMG("ID_8E5BC63E0EFB44849465D25B06EC57B1",1)'
+      pcs_per_ctn: '6', nw_gw: '14.8/14KG', ctn_size: '63.2*39.5*39.9CM', cbm: '0.1', note: ''
     },
     {
       id: 'p171-mx-5011', item_no: 'MX-5011', category: 'cooking', subcategory: 'Breakfast Machines', image: 'sandwich-mx100.svg',
@@ -1589,7 +1589,7 @@ window.SITE = {
       name: { zh:'早餐机 901', en:'Breakfast Maker 901', ar:'Breakfast Maker 901', fa:'Breakfast Maker 901', fr:'Breakfast Maker 901', es:'Breakfast Maker 901' },
       desc: { zh:'型号 901。详细规格、包装与认证资料请询价获取。', en:'Model 901. Full specifications available on request.', ar:'Model 901. Full specifications available on request.', fa:'Model 901. Full specifications available on request.', fr:'Model 901. Full specifications available on request.', es:'Model 901. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '4', nw_gw: '10.5/11.5KG', ctn_size: '62.5*37*40CM', cbm: '0.1', note: 'MOQ:500 PCS'
+      pcs_per_ctn: '4', nw_gw: '10.5/11.5KG', ctn_size: '62.5*37*40CM', cbm: '0.1', note: '500 PCS'
     },
     {
       id: 'p195-902', item_no: '902', category: 'cooking', subcategory: 'Breakfast Machines', image: 'sandwich-mx100.svg',
@@ -1597,7 +1597,7 @@ window.SITE = {
       name: { zh:'早餐机 902', en:'Breakfast Maker 902', ar:'Breakfast Maker 902', fa:'Breakfast Maker 902', fr:'Breakfast Maker 902', es:'Breakfast Maker 902' },
       desc: { zh:'型号 902。详细规格、包装与认证资料请询价获取。', en:'Model 902. Full specifications available on request.', ar:'Model 902. Full specifications available on request.', fa:'Model 902. Full specifications available on request.', fr:'Model 902. Full specifications available on request.', es:'Model 902. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '4', nw_gw: '11/12KG', ctn_size: '62.5*44.5*40CM', cbm: '0.12', note: 'MOQ:500 PCS'
+      pcs_per_ctn: '4', nw_gw: '11/12KG', ctn_size: '62.5*44.5*40CM', cbm: '0.12', note: '500 PCS'
     },
     {
       id: 'p196-903', item_no: '903', category: 'cooking', subcategory: 'Breakfast Machines', image: 'coffee-mx12.svg',
@@ -1605,7 +1605,7 @@ window.SITE = {
       name: { zh:'早餐机 903', en:'Breakfast Maker 903', ar:'Breakfast Maker 903', fa:'Breakfast Maker 903', fr:'Breakfast Maker 903', es:'Breakfast Maker 903' },
       desc: { zh:'型号 903。详细规格、包装与认证资料请询价获取。', en:'Model 903. Full specifications available on request.', ar:'Model 903. Full specifications available on request.', fa:'Model 903. Full specifications available on request.', fr:'Model 903. Full specifications available on request.', es:'Model 903. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '8', nw_gw: '16.5/17.5KG', ctn_size: '53*27*52CM', cbm: '0.08', note: 'MOQ:500 PCS'
+      pcs_per_ctn: '8', nw_gw: '16.5/17.5KG', ctn_size: '53*27*52CM', cbm: '0.08', note: '500 PCS'
     },
     {
       id: 'p197-889', item_no: '889', category: 'cooking', subcategory: 'Breakfast Machines', image: 'breakfast-mx200.svg',
@@ -1613,7 +1613,7 @@ window.SITE = {
       name: { zh:'早餐机 889', en:'Breakfast Maker 889', ar:'Breakfast Maker 889', fa:'Breakfast Maker 889', fr:'Breakfast Maker 889', es:'Breakfast Maker 889' },
       desc: { zh:'型号 889。详细规格、包装与认证资料请询价获取。', en:'Model 889. Full specifications available on request.', ar:'Model 889. Full specifications available on request.', fa:'Model 889. Full specifications available on request.', fr:'Model 889. Full specifications available on request.', es:'Model 889. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '12', nw_gw: '14/17KG', ctn_size: '62*26.5*51.5CM', cbm: '0.09', note: 'MOQ:500 PCS'
+      pcs_per_ctn: '12', nw_gw: '14/17KG', ctn_size: '62*26.5*51.5CM', cbm: '0.09', note: '500 PCS'
     },
     {
       id: 'p198-mx-17042', item_no: 'MX-17042', category: 'cooking', subcategory: 'Breakfast Machines', image: 'sandwich-mx100.svg',
@@ -1645,7 +1645,7 @@ window.SITE = {
       name: { zh:'电炉 SA-24084', en:'Electric Hot Plate SA-24084', ar:'Electric Hot Plate SA-24084', fa:'Electric Hot Plate SA-24084', fr:'Electric Hot Plate SA-24084', es:'Electric Hot Plate SA-24084' },
       desc: { zh:'型号 SA-24084。详细规格、包装与认证资料请询价获取。', en:'Model SA-24084. Full specifications available on request.', ar:'Model SA-24084. Full specifications available on request.', fa:'Model SA-24084. Full specifications available on request.', fr:'Model SA-24084. Full specifications available on request.', es:'Model SA-24084. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '8', nw_gw: '22/20KG', ctn_size: '72*35.5*47.5CM', cbm: '0.121', note: 'MOQ:5'
+      pcs_per_ctn: '8', nw_gw: '22/20KG', ctn_size: '72*35.5*47.5CM', cbm: '0.121', note: '5'
     },
     {
       id: 'p202-sa-24080', item_no: 'SA-24080', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
@@ -1653,7 +1653,7 @@ window.SITE = {
       name: { zh:'电炉 SA-24080', en:'Electric Hot Plate SA-24080', ar:'Electric Hot Plate SA-24080', fa:'Electric Hot Plate SA-24080', fr:'Electric Hot Plate SA-24080', es:'Electric Hot Plate SA-24080' },
       desc: { zh:'型号 SA-24080。详细规格、包装与认证资料请询价获取。', en:'Model SA-24080. Full specifications available on request.', ar:'Model SA-24080. Full specifications available on request.', fa:'Model SA-24080. Full specifications available on request.', fr:'Model SA-24080. Full specifications available on request.', es:'Model SA-24080. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '3', nw_gw: '21KG', ctn_size: '76.5*33*48CM', cbm: '0.12', note: 'MOQ:5'
+      pcs_per_ctn: '3', nw_gw: '21KG', ctn_size: '76.5*33*48CM', cbm: '0.12', note: '5'
     },
     {
       id: 'p203-sa-24087', item_no: 'SA-24087', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
@@ -1661,7 +1661,7 @@ window.SITE = {
       name: { zh:'电炉 SA-24087', en:'Electric Hot Plate SA-24087', ar:'Electric Hot Plate SA-24087', fa:'Electric Hot Plate SA-24087', fr:'Electric Hot Plate SA-24087', es:'Electric Hot Plate SA-24087' },
       desc: { zh:'型号 SA-24087。详细规格、包装与认证资料请询价获取。', en:'Model SA-24087. Full specifications available on request.', ar:'Model SA-24087. Full specifications available on request.', fa:'Model SA-24087. Full specifications available on request.', fr:'Model SA-24087. Full specifications available on request.', es:'Model SA-24087. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '8', nw_gw: '22/20KG', ctn_size: '72*35.5*47.5CM', cbm: '0.121', note: 'MOQ:5'
+      pcs_per_ctn: '8', nw_gw: '22/20KG', ctn_size: '72*35.5*47.5CM', cbm: '0.121', note: '5'
     },
     {
       id: 'p204-sa-24801', item_no: 'SA-24801', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
@@ -1669,7 +1669,7 @@ window.SITE = {
       name: { zh:'电炉 SA-24801', en:'Electric Hot Plate SA-24801', ar:'Electric Hot Plate SA-24801', fa:'Electric Hot Plate SA-24801', fr:'Electric Hot Plate SA-24801', es:'Electric Hot Plate SA-24801' },
       desc: { zh:'型号 SA-24801。详细规格、包装与认证资料请询价获取。', en:'Model SA-24801. Full specifications available on request.', ar:'Model SA-24801. Full specifications available on request.', fa:'Model SA-24801. Full specifications available on request.', fr:'Model SA-24801. Full specifications available on request.', es:'Model SA-24801. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '6', nw_gw: '23.6/21.6KG', ctn_size: '62.3*37*46CM', cbm: '0.106', note: 'MOQ:5'
+      pcs_per_ctn: '6', nw_gw: '23.6/21.6KG', ctn_size: '62.3*37*46CM', cbm: '0.106', note: '5'
     },
     {
       id: 'p205-sa-24802', item_no: 'SA-24802', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
@@ -1677,7 +1677,7 @@ window.SITE = {
       name: { zh:'电炉 SA-24802', en:'Electric Hot Plate SA-24802', ar:'Electric Hot Plate SA-24802', fa:'Electric Hot Plate SA-24802', fr:'Electric Hot Plate SA-24802', es:'Electric Hot Plate SA-24802' },
       desc: { zh:'型号 SA-24802。详细规格、包装与认证资料请询价获取。', en:'Model SA-24802. Full specifications available on request.', ar:'Model SA-24802. Full specifications available on request.', fa:'Model SA-24802. Full specifications available on request.', fr:'Model SA-24802. Full specifications available on request.', es:'Model SA-24802. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '6', nw_gw: '23.6/21.6KG', ctn_size: '62.3*37*46CM', cbm: '0.106', note: 'MOQ:5'
+      pcs_per_ctn: '6', nw_gw: '23.6/21.6KG', ctn_size: '62.3*37*46CM', cbm: '0.106', note: '5'
     },
     {
       id: 'p206-smw001s-220v', item_no: 'SMW001S 220V', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
@@ -1691,112 +1691,112 @@ window.SITE = {
       id: 'p207-6004', item_no: '6004', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: null,
       name: { zh:'电炉 6004', en:'Electric Hot Plate 6004', ar:'Electric Hot Plate 6004', fa:'Electric Hot Plate 6004', fr:'Electric Hot Plate 6004', es:'Electric Hot Plate 6004' },
-      desc: { zh:'型号 6004。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_4AA10284C8F94E86A9264B47EA1C3314",1)', ar:'=DISPIMG("ID_4AA10284C8F94E86A9264B47EA1C3314",1)', fa:'=DISPIMG("ID_4AA10284C8F94E86A9264B47EA1C3314",1)', fr:'=DISPIMG("ID_4AA10284C8F94E86A9264B47EA1C3314",1)', es:'=DISPIMG("ID_4AA10284C8F94E86A9264B47EA1C3314",1)' },
-      specs: '=DISPIMG("ID_4AA10284C8F94E86A9264B47EA1C3314",1)',
+      desc: { zh:'型号 6004。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '4', nw_gw: '16.2/18.05KG', ctn_size: '51*35*51.5CM', cbm: '0.092', note: ''
     },
     {
       id: 'p208-6003', item_no: '6003', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: null,
       name: { zh:'电炉 6003', en:'Electric Hot Plate 6003', ar:'Electric Hot Plate 6003', fa:'Electric Hot Plate 6003', fr:'Electric Hot Plate 6003', es:'Electric Hot Plate 6003' },
-      desc: { zh:'型号 6003。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)', ar:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)', fa:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)', fr:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)', es:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)' },
-      specs: '=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)',
+      desc: { zh:'型号 6003。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '8', nw_gw: '21.2/24.2KG', ctn_size: '61.5*34.5*61CM', cbm: '0.13', note: ''
     },
     {
       id: 'p209-6023b', item_no: '6023B', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: null,
       name: { zh:'电炉 6023B', en:'Electric Hot Plate 6023B', ar:'Electric Hot Plate 6023B', fa:'Electric Hot Plate 6023B', fr:'Electric Hot Plate 6023B', es:'Electric Hot Plate 6023B' },
-      desc: { zh:'型号 6023B。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_589CEB7BDAC943A5A7E7ED0ED6CE9652",1)', ar:'=DISPIMG("ID_589CEB7BDAC943A5A7E7ED0ED6CE9652",1)', fa:'=DISPIMG("ID_589CEB7BDAC943A5A7E7ED0ED6CE9652",1)', fr:'=DISPIMG("ID_589CEB7BDAC943A5A7E7ED0ED6CE9652",1)', es:'=DISPIMG("ID_589CEB7BDAC943A5A7E7ED0ED6CE9652",1)' },
-      specs: '=DISPIMG("ID_589CEB7BDAC943A5A7E7ED0ED6CE9652",1)',
+      desc: { zh:'型号 6023B。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '4', nw_gw: '16.5/19KG', ctn_size: '56*40.5*61.5CM', cbm: '0.14', note: ''
     },
     {
       id: 'p210-6002b', item_no: '6002B', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 6002B', en:'Electric Hot Plate 6002B', ar:'Electric Hot Plate 6002B', fa:'Electric Hot Plate 6002B', fr:'Electric Hot Plate 6002B', es:'Electric Hot Plate 6002B' },
-      desc: { zh:'型号 6002B。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_CED660F29C804CB6BF33F4A6EF62140B",1)', ar:'=DISPIMG("ID_CED660F29C804CB6BF33F4A6EF62140B",1)', fa:'=DISPIMG("ID_CED660F29C804CB6BF33F4A6EF62140B",1)', fr:'=DISPIMG("ID_CED660F29C804CB6BF33F4A6EF62140B",1)', es:'=DISPIMG("ID_CED660F29C804CB6BF33F4A6EF62140B",1)' },
-      specs: '=DISPIMG("ID_CED660F29C804CB6BF33F4A6EF62140B",1)',
+      desc: { zh:'型号 6002B。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '8', nw_gw: '19.2/23.75KG', ctn_size: '61.5*34.5*61CM', cbm: '0.13', note: 'Stock'
     },
     {
       id: 'p211-6002lb', item_no: '6002LB', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 6002LB', en:'Electric Hot Plate 6002LB', ar:'Electric Hot Plate 6002LB', fa:'Electric Hot Plate 6002LB', fr:'Electric Hot Plate 6002LB', es:'Electric Hot Plate 6002LB' },
-      desc: { zh:'型号 6002LB。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_97F37DC59FD8467B938A2B8C9CB00D15",1)', ar:'=DISPIMG("ID_97F37DC59FD8467B938A2B8C9CB00D15",1)', fa:'=DISPIMG("ID_97F37DC59FD8467B938A2B8C9CB00D15",1)', fr:'=DISPIMG("ID_97F37DC59FD8467B938A2B8C9CB00D15",1)', es:'=DISPIMG("ID_97F37DC59FD8467B938A2B8C9CB00D15",1)' },
-      specs: '=DISPIMG("ID_97F37DC59FD8467B938A2B8C9CB00D15",1)',
+      desc: { zh:'型号 6002LB。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '8', nw_gw: '12.8/17.1KG', ctn_size: '55*35*53CM', cbm: '0.11', note: 'Stock'
     },
     {
       id: 'p212-6003', item_no: '6003', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 6003', en:'Electric Hot Plate 6003', ar:'Electric Hot Plate 6003', fa:'Electric Hot Plate 6003', fr:'Electric Hot Plate 6003', es:'Electric Hot Plate 6003' },
-      desc: { zh:'型号 6003。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)', ar:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)', fa:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)', fr:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)', es:'=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)' },
-      specs: '=DISPIMG("ID_5518E6D60E4744399AC9AE4380AA7FAB",1)',
+      desc: { zh:'型号 6003。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '8', nw_gw: '21.2/24.2KG', ctn_size: '61.5*34.5*61CM', cbm: '0.13', note: 'Stock'
     },
     {
       id: 'p213-5701', item_no: '5701', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 5701', en:'Electric Hot Plate 5701', ar:'Electric Hot Plate 5701', fa:'Electric Hot Plate 5701', fr:'Electric Hot Plate 5701', es:'Electric Hot Plate 5701' },
-      desc: { zh:'型号 5701。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_093E1044B29D4E3A937C1566C6C9D059",1)', ar:'=DISPIMG("ID_093E1044B29D4E3A937C1566C6C9D059",1)', fa:'=DISPIMG("ID_093E1044B29D4E3A937C1566C6C9D059",1)', fr:'=DISPIMG("ID_093E1044B29D4E3A937C1566C6C9D059",1)', es:'=DISPIMG("ID_093E1044B29D4E3A937C1566C6C9D059",1)' },
-      specs: '=DISPIMG("ID_093E1044B29D4E3A937C1566C6C9D059",1)',
+      desc: { zh:'型号 5701。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '16', nw_gw: '10.5/11.5KG', ctn_size: '48*26*45CM', cbm: '0.06', note: 'Stock'
     },
     {
       id: 'p214-5702', item_no: '5702', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 5702', en:'Electric Hot Plate 5702', ar:'Electric Hot Plate 5702', fa:'Electric Hot Plate 5702', fr:'Electric Hot Plate 5702', es:'Electric Hot Plate 5702' },
-      desc: { zh:'型号 5702。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_5DB6A6E0290940A394A733A1B33B4935",1)', ar:'=DISPIMG("ID_5DB6A6E0290940A394A733A1B33B4935",1)', fa:'=DISPIMG("ID_5DB6A6E0290940A394A733A1B33B4935",1)', fr:'=DISPIMG("ID_5DB6A6E0290940A394A733A1B33B4935",1)', es:'=DISPIMG("ID_5DB6A6E0290940A394A733A1B33B4935",1)' },
-      specs: '=DISPIMG("ID_5DB6A6E0290940A394A733A1B33B4935",1)',
+      desc: { zh:'型号 5702。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '12', nw_gw: '14/15KG', ctn_size: '45.5*26*50CM', cbm: '0.06', note: 'Stock'
     },
     {
       id: 'p215-5703', item_no: '5703', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 5703', en:'Electric Hot Plate 5703', ar:'Electric Hot Plate 5703', fa:'Electric Hot Plate 5703', fr:'Electric Hot Plate 5703', es:'Electric Hot Plate 5703' },
-      desc: { zh:'型号 5703。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_F35A147DC3D741209034C1F2F694BEE9",1)', ar:'=DISPIMG("ID_F35A147DC3D741209034C1F2F694BEE9",1)', fa:'=DISPIMG("ID_F35A147DC3D741209034C1F2F694BEE9",1)', fr:'=DISPIMG("ID_F35A147DC3D741209034C1F2F694BEE9",1)', es:'=DISPIMG("ID_F35A147DC3D741209034C1F2F694BEE9",1)' },
-      specs: '=DISPIMG("ID_F35A147DC3D741209034C1F2F694BEE9",1)',
+      desc: { zh:'型号 5703。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '8', nw_gw: '10/11.2KG', ctn_size: '52*25.5*44.5CM', cbm: '0.06', note: 'Stock'
     },
     {
       id: 'p216-6032', item_no: '6032', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 6032', en:'Electric Hot Plate 6032', ar:'Electric Hot Plate 6032', fa:'Electric Hot Plate 6032', fr:'Electric Hot Plate 6032', es:'Electric Hot Plate 6032' },
-      desc: { zh:'型号 6032。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_F2ABEEB492964630932B5F816FDECCDD",1)', ar:'=DISPIMG("ID_F2ABEEB492964630932B5F816FDECCDD",1)', fa:'=DISPIMG("ID_F2ABEEB492964630932B5F816FDECCDD",1)', fr:'=DISPIMG("ID_F2ABEEB492964630932B5F816FDECCDD",1)', es:'=DISPIMG("ID_F2ABEEB492964630932B5F816FDECCDD",1)' },
-      specs: '=DISPIMG("ID_F2ABEEB492964630932B5F816FDECCDD",1)',
+      desc: { zh:'型号 6032。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '8', nw_gw: '15.70/18.40KG', ctn_size: '62*32.5*49CM', cbm: '0.1', note: 'Stock'
     },
     {
       id: 'p217-shp-5814', item_no: 'SHP-5814', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 SHP-5814', en:'Electric Hot Plate SHP-5814', ar:'Electric Hot Plate SHP-5814', fa:'Electric Hot Plate SHP-5814', fr:'Electric Hot Plate SHP-5814', es:'Electric Hot Plate SHP-5814' },
-      desc: { zh:'型号 SHP-5814。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_6E7C5CE4D94D4D0688C0C7D38DF64F2E",1)', ar:'=DISPIMG("ID_6E7C5CE4D94D4D0688C0C7D38DF64F2E",1)', fa:'=DISPIMG("ID_6E7C5CE4D94D4D0688C0C7D38DF64F2E",1)', fr:'=DISPIMG("ID_6E7C5CE4D94D4D0688C0C7D38DF64F2E",1)', es:'=DISPIMG("ID_6E7C5CE4D94D4D0688C0C7D38DF64F2E",1)' },
-      specs: '=DISPIMG("ID_6E7C5CE4D94D4D0688C0C7D38DF64F2E",1)',
+      desc: { zh:'型号 SHP-5814。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '6', nw_gw: '15.8/16.4KG', ctn_size: '47*27*48.5CM', cbm: '0.062', note: 'Stock'
     },
     {
       id: 'p218-shp-5816', item_no: 'SHP-5816', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 SHP-5816', en:'Electric Hot Plate SHP-5816', ar:'Electric Hot Plate SHP-5816', fa:'Electric Hot Plate SHP-5816', fr:'Electric Hot Plate SHP-5816', es:'Electric Hot Plate SHP-5816' },
-      desc: { zh:'型号 SHP-5816。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_23F4B742313941ACA0120DAA474281C7",1)', ar:'=DISPIMG("ID_23F4B742313941ACA0120DAA474281C7",1)', fa:'=DISPIMG("ID_23F4B742313941ACA0120DAA474281C7",1)', fr:'=DISPIMG("ID_23F4B742313941ACA0120DAA474281C7",1)', es:'=DISPIMG("ID_23F4B742313941ACA0120DAA474281C7",1)' },
-      specs: '=DISPIMG("ID_23F4B742313941ACA0120DAA474281C7",1)',
+      desc: { zh:'型号 SHP-5816。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '6', nw_gw: '16/18.24KG', ctn_size: '48*27*48CM', cbm: '0.063', note: 'Stock'
     },
     {
       id: 'p219-5704', item_no: '5704', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 5704', en:'Electric Hot Plate 5704', ar:'Electric Hot Plate 5704', fa:'Electric Hot Plate 5704', fr:'Electric Hot Plate 5704', es:'Electric Hot Plate 5704' },
-      desc: { zh:'型号 5704。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_D302B180532F447C96DC4B533E34545F",1)', ar:'=DISPIMG("ID_D302B180532F447C96DC4B533E34545F",1)', fa:'=DISPIMG("ID_D302B180532F447C96DC4B533E34545F",1)', fr:'=DISPIMG("ID_D302B180532F447C96DC4B533E34545F",1)', es:'=DISPIMG("ID_D302B180532F447C96DC4B533E34545F",1)' },
-      specs: '=DISPIMG("ID_D302B180532F447C96DC4B533E34545F",1)',
+      desc: { zh:'型号 5704。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '6', nw_gw: '14.2/15.2KG', ctn_size: '45.5*26.5*47.5CM', cbm: '0.06', note: 'Stock'
     },
     {
       id: 'p220-8026p', item_no: '8026P', category: 'cooking', subcategory: 'Stoves & Hot Plates', image: 'sandwich-mx100.svg',
       badge: { zh:'现货', en:'IN STOCK' },
       name: { zh:'电炉 8026P', en:'Electric Hot Plate 8026P', ar:'Electric Hot Plate 8026P', fa:'Electric Hot Plate 8026P', fr:'Electric Hot Plate 8026P', es:'Electric Hot Plate 8026P' },
-      desc: { zh:'型号 8026P。详细规格、包装与认证资料请询价获取。', en:'=DISPIMG("ID_07FCDFDF427D48E58BEA93B3B3B765F8",1)', ar:'=DISPIMG("ID_07FCDFDF427D48E58BEA93B3B3B765F8",1)', fa:'=DISPIMG("ID_07FCDFDF427D48E58BEA93B3B3B765F8",1)', fr:'=DISPIMG("ID_07FCDFDF427D48E58BEA93B3B3B765F8",1)', es:'=DISPIMG("ID_07FCDFDF427D48E58BEA93B3B3B765F8",1)' },
-      specs: '=DISPIMG("ID_07FCDFDF427D48E58BEA93B3B3B765F8",1)',
+      desc: { zh:'型号 8026P。详细规格、包装与认证资料请询价获取。', en:'Contact us for full specifications, packing and certification details.', ar:'تواصل معنا للحصول على المواصفات الكاملة وتفاصيل التعبئة والشهادات.', fa:'برای مشخصات کامل، بسته‌بندی و گواهینامه‌ها با ما تماس بگیرید.', fr:'Contactez-nous pour les spécifications complètes, l’emballage et les certifications.', es:'Contáctenos para obtener especificaciones completas, embalaje y certificaciones.' },
+      specs: '',
       pcs_per_ctn: '1', nw_gw: '8.05KG/8.95KG', ctn_size: '53.3*36.5*35CM', cbm: '0.07', note: 'Stock'
     },
     {
@@ -1805,7 +1805,7 @@ window.SITE = {
       name: { zh:'商用开水桶 8L', en:'8L Hot Water Boiler', ar:'8L Hot Water Boiler', fa:'8L Hot Water Boiler', fr:'8L Hot Water Boiler', es:'8L Hot Water Boiler' },
       desc: { zh:'型号 8L。详细规格、包装与认证资料请询价获取。', en:'8L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 8L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner diam', ar:'8L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 8L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner diam', fa:'8L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 8L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner diam', fr:'8L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 8L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner diam', es:'8L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 8L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner diam' },
       specs: '8L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 8L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter:\n25.5cm Inner diameter:\n20.5cm Inner height:\n27.5cm Outer height (with lid): 41cm',
-      pcs_per_ctn: '4', nw_gw: '10KG', ctn_size: '50*50*45.5CM', cbm: '0.11', note: 'MOQ:5'
+      pcs_per_ctn: '4', nw_gw: '10KG', ctn_size: '50*50*45.5CM', cbm: '0.11', note: '5'
     },
     {
       id: 'p222-10l', item_no: '10L', category: 'kettle', subcategory: 'Floral Tea Barrels', image: 'kettle-mx17.svg',
@@ -1813,7 +1813,7 @@ window.SITE = {
       name: { zh:'商用开水桶 10L', en:'10L Hot Water Boiler', ar:'10L Hot Water Boiler', fa:'10L Hot Water Boiler', fr:'10L Hot Water Boiler', es:'10L Hot Water Boiler' },
       desc: { zh:'型号 10L。详细规格、包装与认证资料请询价获取。', en:'10L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 10L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner di', ar:'10L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 10L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner di', fa:'10L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 10L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner di', fr:'10L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 10L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner di', es:'10L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 10L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 25.5cm Inner di' },
       specs: '10L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 10L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter:\n25.5cm Inner diameter:\n20.5cm Inner height: 33cm Outer height (with lid):\n45.5cm',
-      pcs_per_ctn: '4', nw_gw: '11KG', ctn_size: '50*50*50.5CM', cbm: '0.12', note: 'MOQ:5'
+      pcs_per_ctn: '4', nw_gw: '11KG', ctn_size: '50*50*50.5CM', cbm: '0.12', note: '5'
     },
     {
       id: 'p223-12l', item_no: '12L', category: 'kettle', subcategory: 'Floral Tea Barrels', image: 'humidifier-mx400.svg',
@@ -1821,7 +1821,7 @@ window.SITE = {
       name: { zh:'商用开水桶 12L', en:'Hot Water Boiler 12L', ar:'Hot Water Boiler 12L', fa:'Hot Water Boiler 12L', fr:'Hot Water Boiler 12L', es:'Hot Water Boiler 12L' },
       desc: { zh:'型号 12L。详细规格、包装与认证资料请询价获取。', en:'12L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 12L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam', ar:'12L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 12L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam', fa:'12L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 12L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam', fr:'12L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 12L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam', es:'12L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 12L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam' },
       specs: '12L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 12L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diameter: 27cm Inner height:\n29.5cm Outer height (with lid):\n45.5cm',
-      pcs_per_ctn: '4', nw_gw: '14KG', ctn_size: '63*62*48.5CM', cbm: '0.18', note: 'MOQ:5'
+      pcs_per_ctn: '4', nw_gw: '14KG', ctn_size: '63*62*48.5CM', cbm: '0.18', note: '5'
     },
     {
       id: 'p224-15l', item_no: '15L', category: 'kettle', subcategory: 'Floral Tea Barrels', image: 'kettle-mx17.svg',
@@ -1829,7 +1829,7 @@ window.SITE = {
       name: { zh:'商用开水桶 15L', en:'Hot Water Boiler 15L', ar:'Hot Water Boiler 15L', fa:'Hot Water Boiler 15L', fr:'Hot Water Boiler 15L', es:'Hot Water Boiler 15L' },
       desc: { zh:'型号 15L。详细规格、包装与认证资料请询价获取。', en:'15L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 15L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam', ar:'15L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 15L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam', fa:'15L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 15L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam', fr:'15L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 15L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam', es:'15L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 15L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diam' },
       specs: '15L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 15L Power: 1500W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 34cm Inner diameter: 27cm Inner height: 33cm Outer height (with lid):\n47.5cm',
-      pcs_per_ctn: '4', nw_gw: '14.7KG', ctn_size: '63*62*52CM', cbm: '0.2', note: 'MOQ:5'
+      pcs_per_ctn: '4', nw_gw: '14.7KG', ctn_size: '63*62*52CM', cbm: '0.2', note: '5'
     },
     {
       id: 'p225-30l', item_no: '30L', category: 'kettle', subcategory: 'Floral Tea Barrels', image: 'humidifier-mx400.svg',
@@ -1837,7 +1837,7 @@ window.SITE = {
       name: { zh:'商用开水桶 30L', en:'Hot Water Boiler 30L', ar:'Hot Water Boiler 30L', fa:'Hot Water Boiler 30L', fr:'Hot Water Boiler 30L', es:'Hot Water Boiler 30L' },
       desc: { zh:'型号 30L。详细规格、包装与认证资料请询价获取。', en:'30L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 30L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam', ar:'30L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 30L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam', fa:'30L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 30L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam', fr:'30L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 30L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam', es:'30L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 30L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam' },
       specs: '30L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 30L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diameter: 31cm Inner height:\n32.5cm Outer height (with lid): 48cm',
-      pcs_per_ctn: '4', nw_gw: '19.2KG', ctn_size: '74*72*53.5CM', cbm: '0.28', note: 'MOQ:5'
+      pcs_per_ctn: '4', nw_gw: '19.2KG', ctn_size: '74*72*53.5CM', cbm: '0.28', note: '5'
     },
     {
       id: 'p226-40l', item_no: '40L', category: 'kettle', subcategory: 'Floral Tea Barrels', image: 'kettle-mx17.svg',
@@ -1845,7 +1845,7 @@ window.SITE = {
       name: { zh:'商用开水桶 40L', en:'Hot Water Boiler 40L', ar:'Hot Water Boiler 40L', fa:'Hot Water Boiler 40L', fr:'Hot Water Boiler 40L', es:'Hot Water Boiler 40L' },
       desc: { zh:'型号 40L。详细规格、包装与认证资料请询价获取。', en:'40L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 40L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam', ar:'40L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 40L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam', fa:'40L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 40L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam', fr:'40L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 40L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam', es:'40L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 40L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diam' },
       specs: '40L Commercial Hot Water Boiler Material: 304 stainless steel heating plate Capacity: 40L Power: 1800W Voltage: 220V Temperature adjustable: 30~120℃ Outer diameter: 39cm Inner diameter: 31cm Inner height:\n40.5cm Outer height (with lid): 58cm',
-      pcs_per_ctn: '4', nw_gw: '21.3KG', ctn_size: '74*72*63CM', cbm: '0.33', note: 'MOQ:5'
+      pcs_per_ctn: '4', nw_gw: '21.3KG', ctn_size: '74*72*63CM', cbm: '0.33', note: '5'
     },
     {
       id: 'p227-mx-11005', item_no: 'MX-11005', category: 'foodprep', subcategory: 'Meat Grinders', image: 'chopper-mx150.svg',
@@ -1861,7 +1861,7 @@ window.SITE = {
       name: { zh:'绞肉机 8型', en:'Meat Grinder 8型', ar:'Meat Grinder 8型', fa:'Meat Grinder 8型', fr:'Meat Grinder 8型', es:'Meat Grinder 8型' },
       desc: { zh:'型号 8型。详细规格、包装与认证资料请询价获取。', en:'Model 8 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mot', ar:'Model 8 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mot', fa:'Model 8 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mot', fr:'Model 8 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mot', es:'Model 8 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mot' },
       specs: 'Model 8 Extra-Large Lacquered Housing Bench Meat Mincer  (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz     Motor power: 650W Rotary speed: 190 RPM     Production capacity: 70KG/H Waterproof grade: IPX1 External dimension: 340×210×370mm Packing dimension: 370×240×400mm',
-      pcs_per_ctn: '1', nw_gw: '12.26/11.2KG', ctn_size: '37*24*40CM', cbm: '0.03', note: 'MOQ:10'
+      pcs_per_ctn: '1', nw_gw: '12.26/11.2KG', ctn_size: '37*24*40CM', cbm: '0.03', note: '10'
     },
     {
       id: 'p229-12', item_no: '12型', category: 'foodprep', subcategory: 'Meat Grinders', image: 'chopper-mx150.svg',
@@ -1869,7 +1869,7 @@ window.SITE = {
       name: { zh:'绞肉机 12型', en:'Meat Grinder 12型', ar:'Meat Grinder 12型', fa:'Meat Grinder 12型', fr:'Meat Grinder 12型', es:'Meat Grinder 12型' },
       desc: { zh:'型号 12型。详细规格、包装与认证资料请询价获取。', en:'Model 12 Extra-Large Lacquered Housing Bench Meat Mincer (Aluminum Tee / Iron Tee / Stainless Steel Tee) Material: Lacquered housing, aluminum tee / iron tee / stainless steel tee ', ar:'Model 12 Extra-Large Lacquered Housing Bench Meat Mincer (Aluminum Tee / Iron Tee / Stainless Steel Tee) Material: Lacquered housing, aluminum tee / iron tee / stainless steel tee ', fa:'Model 12 Extra-Large Lacquered Housing Bench Meat Mincer (Aluminum Tee / Iron Tee / Stainless Steel Tee) Material: Lacquered housing, aluminum tee / iron tee / stainless steel tee ', fr:'Model 12 Extra-Large Lacquered Housing Bench Meat Mincer (Aluminum Tee / Iron Tee / Stainless Steel Tee) Material: Lacquered housing, aluminum tee / iron tee / stainless steel tee ', es:'Model 12 Extra-Large Lacquered Housing Bench Meat Mincer (Aluminum Tee / Iron Tee / Stainless Steel Tee) Material: Lacquered housing, aluminum tee / iron tee / stainless steel tee ' },
       specs: 'Model 12 Extra-Large Lacquered Housing Bench Meat Mincer (Aluminum Tee / Iron Tee / Stainless Steel Tee) Material: Lacquered housing, aluminum tee / iron tee / stainless steel tee optional Voltage: 220V/50Hz     Motor power: 900W Rotary speed: 200 RPM     Production capacity: 170KG/H Waterproof grade: IPX1 External dimension: 419×286×466mm Packing dimension: 450×330×450mm',
-      pcs_per_ctn: '1', nw_gw: '17.56/16.5KG', ctn_size: '45*33*45CM', cbm: '0.06', note: 'MOQ:10'
+      pcs_per_ctn: '1', nw_gw: '17.56/16.5KG', ctn_size: '45*33*45CM', cbm: '0.06', note: '10'
     },
     {
       id: 'p230-22', item_no: '22型', category: 'foodprep', subcategory: 'Meat Grinders', image: 'chopper-mx150.svg',
@@ -1877,7 +1877,7 @@ window.SITE = {
       name: { zh:'绞肉机 22型', en:'Meat Grinder 22型', ar:'Meat Grinder 22型', fa:'Meat Grinder 22型', fr:'Meat Grinder 22型', es:'Meat Grinder 22型' },
       desc: { zh:'型号 22型。详细规格、包装与认证资料请询价获取。', en:'Model 22 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mo', ar:'Model 22 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mo', fa:'Model 22 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mo', fr:'Model 22 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mo', es:'Model 22 Extra-Large Lacquered Housing Bench Meat Mincer (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz Mo' },
       specs: 'Model 22 Extra-Large Lacquered Housing Bench Meat Mincer  (Iron Tee / Stainless Steel Tee) Material: Lacquered housing, iron tee / stainless steel tee optional Voltage: 220V/50Hz     Motor power: 1200W Rotary speed: 210 RPM     Production capacity: 240KG/H Waterproof grade: IPX1 External dimension: 450×330×485mm Packing dimension: 520×340×525mm',
-      pcs_per_ctn: '1', nw_gw: '22.3/21KG', ctn_size: '52*34*52.5CM', cbm: '0.09', note: 'MOQ:10'
+      pcs_per_ctn: '1', nw_gw: '22.3/21KG', ctn_size: '52*34*52.5CM', cbm: '0.09', note: '10'
     },
     {
       id: 'p231-sa-24020', item_no: 'SA-24020', category: 'comfort', subcategory: 'Heaters', image: 'humidifier-mx400.svg',
@@ -1885,7 +1885,7 @@ window.SITE = {
       name: { zh:'取暖器 SA-24020', en:'Heater SA-24020', ar:'Heater SA-24020', fa:'Heater SA-24020', fr:'Heater SA-24020', es:'Heater SA-24020' },
       desc: { zh:'型号 SA-24020。详细规格、包装与认证资料请询价获取。', en:'Model SA-24020. Full specifications available on request.', ar:'Model SA-24020. Full specifications available on request.', fa:'Model SA-24020. Full specifications available on request.', fr:'Model SA-24020. Full specifications available on request.', es:'Model SA-24020. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '8', nw_gw: '17/15KG', ctn_size: '61*54*41CM', cbm: '0.135', note: 'MOQ:5'
+      pcs_per_ctn: '8', nw_gw: '17/15KG', ctn_size: '61*54*41CM', cbm: '0.135', note: '5'
     },
     {
       id: 'p232-sa-24030', item_no: 'SA-24030', category: 'comfort', subcategory: 'Heaters', image: 'humidifier-mx400.svg',
@@ -1893,7 +1893,7 @@ window.SITE = {
       name: { zh:'取暖器 SA-24030', en:'Heater SA-24030', ar:'Heater SA-24030', fa:'Heater SA-24030', fr:'Heater SA-24030', es:'Heater SA-24030' },
       desc: { zh:'型号 SA-24030。详细规格、包装与认证资料请询价获取。', en:'Model SA-24030. Full specifications available on request.', ar:'Model SA-24030. Full specifications available on request.', fa:'Model SA-24030. Full specifications available on request.', fr:'Model SA-24030. Full specifications available on request.', es:'Model SA-24030. Full specifications available on request.' },
       specs: '',
-      pcs_per_ctn: '8', nw_gw: '17/15KG', ctn_size: '61*54*41CM', cbm: '0.135', note: 'MOQ:5'
+      pcs_per_ctn: '8', nw_gw: '17/15KG', ctn_size: '61*54*41CM', cbm: '0.135', note: '5'
     },
     {
       id: 'p233-ys-81', item_no: 'YS-81', category: 'otherkitchen', subcategory: 'Other Kitchenwares', image: 'vacuum-mx200.svg',
@@ -2058,11 +2058,11 @@ window.I18N = {
     'home.prodTitle': '精选产品', 'home.prodSub': '中高端定位，支持贴牌与包装定制', 'home.aboutTitle': '关于 MIXDOR',
     'home.aboutText': 'MIXDOR 面向进口商、分销商与贴牌客户，提供覆盖厨房、衣物护理、个护等品类的 200+ 款小家电，并支持 OEM / ODM 合作。',
     'home.valueTitle': '为什么选择 MIXDOR', 'home.ctaBanner': '需要产品目录或报价？', 'home.ctaBannerBtn': '发送消息',
-    'cat.title': '产品目录', 'cat.sub': '249 款型号：搜索、筛选并加入询价单', 'cat.search': '输入型号或产品名称搜索…', 'cat.count': '款产品', 'cat.empty': '没有找到匹配的产品',
+    'cat.title': '产品目录', 'cat.sub': '200+ 款型号：搜索、筛选并加入询价单', 'cat.search': '输入型号或产品名称搜索…', 'cat.count': '款产品', 'cat.empty': '没有找到匹配的产品',
     'prod.overview': '产品概述', 'prod.specs': '规格参数', 'prod.desc': '产品描述', 'prod.inquire': '咨询此产品',
     'prod.notFound': '未找到该产品', 'prod.backHome': '返回首页', 'prod.note': '更多规格、认证与包装细节，请联系我们获取完整资料。',
     'about.title': '关于 MIXDOR', 'about.sub': 'YOUR FAMILY’S BEST CHOICE', 'about.story1': 'MIXDOR 是专注中高端小家电的品牌，产品涵盖破壁机、榨汁机、空气炸锅、电熨斗、电水壶以及多种早餐机。',
-    'about.story2': '我们依托义乌源头工厂的成熟供应链，坚持稳定品质与合理定价，为全球 100+ 国家和地区的家庭与合作伙伴提供产品。',
+    'about.story2': '我们依托义乌源头工厂的成熟供应链，坚持稳定品质与合理定价，为全球家庭与合作伙伴提供产品。',
     'about.valueTitle': '我们的优势', 'about.factoryTitle': '源头工厂 · 稳定交付',
     'contact.title': '联系我们', 'contact.sub': '告诉我们您的需求，我们会在 24 小时内回复',
     'contact.formTitle': '发送询盘', 'contact.name': '姓名 *', 'contact.email': '邮箱 *', 'contact.product': '意向产品',
@@ -2087,11 +2087,11 @@ window.I18N = {
     'home.prodTitle': 'Featured Products', 'home.prodSub': 'Premium positioning with private label support', 'home.aboutTitle': 'About MIXDOR',
     'home.aboutText': 'MIXDOR serves importers, distributors and private-label buyers with 200+ small home appliances across kitchen, garment-care and personal-care categories, with OEM / ODM support.',
     'home.valueTitle': 'Why Choose MIXDOR', 'home.ctaBanner': 'Need a catalog or quotation?', 'home.ctaBannerBtn': 'Send a Message',
-    'cat.title': 'Product Catalog', 'cat.sub': '249 models — search, filter and build an inquiry list', 'cat.search': 'Search by model or product name…', 'cat.count': 'products', 'cat.empty': 'No products found',
+    'cat.title': 'Product Catalog', 'cat.sub': '200+ models — search, filter and build an inquiry list', 'cat.search': 'Search by model or product name…', 'cat.count': 'products', 'cat.empty': 'No products found',
     'prod.overview': 'Product Overview', 'prod.specs': 'Specifications', 'prod.desc': 'Description', 'prod.inquire': 'Inquire About This Product',
     'prod.notFound': 'Product not found', 'prod.backHome': 'Back to home', 'prod.note': 'For full specifications, certificates and packaging details, please contact us.',
     'about.title': 'About MIXDOR', 'about.sub': 'YOUR FAMILY’S BEST CHOICE', 'about.story1': 'MIXDOR is a premium small home appliance brand covering blenders, juicers, air fryers, steam irons, electric kettles and a wide range of breakfast makers.',
-    'about.story2': 'Backed by a source factory in Yiwu, we insist on stable quality and fair pricing, serving families and partners in more than 120 markets.',
+    'about.story2': 'Backed by a source factory in Yiwu, we insist on stable quality and fair pricing, serving families and partners worldwide.',
     'about.valueTitle': 'Our Strengths', 'about.factoryTitle': 'Source Factory · Reliable Delivery',
     'contact.title': 'Contact Us', 'contact.sub': 'Tell us your requirement — we reply within 24 hours',
     'contact.formTitle': 'Send an Inquiry', 'contact.name': 'Your Name *', 'contact.email': 'Email *', 'contact.product': 'Product of Interest',
@@ -2120,7 +2120,7 @@ window.I18N = {
     'prod.overview': 'نظرة عامة', 'prod.specs': 'المواصفات', 'prod.desc': 'الوصف', 'prod.inquire': 'استفسر عن هذا المنتج',
     'prod.notFound': 'المنتج غير موجود', 'prod.backHome': 'العودة للرئيسية', 'prod.note': 'للحصول على المواصفات والشهادات الكاملة، يرجى التواصل معنا.',
     'about.title': 'عن MIXDOR', 'about.sub': 'الخيار الأفضل لعائلتك', 'about.story1': 'MIXDOR علامة تجارية للأجهزة المنزلية الصغيرة الفاخرة تشمل الخلاطات والعصارات والقلايات الهوائية والمكاوي والغلايات وأجهزة الإفطار.',
-    'about.story2': 'مدعومون بمصنع في ييوو، نلتزم بالجودة الثابتة والأسعار العادلة ونخدم عائلات وشركاء في أكثر من 120 سوقاً.',
+    'about.story2': 'مدعومون بمصنع في ييوو، نلتزم بالجودة الثابتة والأسعار العادلة ونخدم عائلات وشركاء حول العالم.',
     'about.valueTitle': 'ميزاتنا', 'about.factoryTitle': 'مصنع مباشر · تسليم موثوق',
     'contact.title': 'اتصل بنا', 'contact.sub': 'أخبرنا باحتياجاتك — نرد خلال 24 ساعة',
     'contact.formTitle': 'أرسل استفساراً', 'contact.name': 'الاسم *', 'contact.email': 'البريد الإلكتروني *', 'contact.product': 'المنتج المطلوب',
@@ -2149,7 +2149,7 @@ window.I18N = {
     'prod.overview': 'نمای کلی', 'prod.specs': 'مشخصات فنی', 'prod.desc': 'توضیحات', 'prod.inquire': 'استعلام این محصول',
     'prod.notFound': 'محصول یافت نشد', 'prod.backHome': 'بازگشت به خانه', 'prod.note': 'برای مشخصات و گواهینامه های کامل با ما تماس بگیرید.',
     'about.title': 'درباره MIXDOR', 'about.sub': 'بهترین انتخاب خانواده شما', 'about.story1': 'MIXDOR برند لوازم خانگی کوچک ممتاز شامل مخلوط کن، آب میوه گیر، سرخ کن هوایی، اتو، چای ساز و انواع دستگاه صبحانه است.',
-    'about.story2': 'با تکیه بر کارخانه ای در ییوو، بر کیفیت پایدار و قیمت مناسب تاکید داریم و بیش از ۱۲۰ بازار را پوشش می دهیم.',
+    'about.story2': 'با تکیه بر کارخانه ای در ییوو، بر کیفیت پایدار و قیمت مناسب تاکید داریم و به خانواده‌ها و شرکا در سراسر جهان خدمت می‌دهیم.',
     'about.valueTitle': 'مزایای ما', 'about.factoryTitle': 'کارخانه منبع · تحویل مطمئن',
     'contact.title': 'تماس با ما', 'contact.sub': 'نیاز خود را بگویید — ظرف ۲۴ ساعت پاسخ می دهیم',
     'contact.formTitle': 'ارسال استعلام', 'contact.name': 'نام *', 'contact.email': 'ایمیل *', 'contact.product': 'محصول مورد نظر',
@@ -2178,7 +2178,7 @@ window.I18N = {
     'prod.overview': 'Présentation', 'prod.specs': 'Caractéristiques', 'prod.desc': 'Description', 'prod.inquire': 'Demander ce produit',
     'prod.notFound': 'Produit introuvable', 'prod.backHome': 'Retour à l’accueil', 'prod.note': 'Pour les caractéristiques et certificats complets, contactez-nous.',
     'about.title': 'À propos de MIXDOR', 'about.sub': 'LE MEILLEUR CHOIX DE VOTRE FAMILLE', 'about.story1': 'MIXDOR est une marque de petit électroménager haut de gamme : blenders, presse-agrumes, friteuses sans huile, fers à repasser, bouilloires et appareils petit-déjeuner.',
-    'about.story2': 'Appuyés par une usine à Yiwu, nous garantissons une qualité stable et des prix justes dans plus de 120 marchés.',
+    'about.story2': 'Appuyés par une usine à Yiwu, nous garantissons une qualité stable et des prix justes dans le monde entier.',
     'about.valueTitle': 'Nos atouts', 'about.factoryTitle': 'Usine directe · Livraison fiable',
     'contact.title': 'Contactez-nous', 'contact.sub': 'Dites-nous votre besoin — réponse sous 24 heures',
     'contact.formTitle': 'Envoyer une demande', 'contact.name': 'Nom *', 'contact.email': 'E-mail *', 'contact.product': 'Produit souhaité',
@@ -2207,7 +2207,7 @@ window.I18N = {
     'prod.overview': 'Descripción general', 'prod.specs': 'Especificaciones', 'prod.desc': 'Descripción', 'prod.inquire': 'Consultar este producto',
     'prod.notFound': 'Producto no encontrado', 'prod.backHome': 'Volver al inicio', 'prod.note': 'Para fichas técnicas y certificados completos, contáctenos.',
     'about.title': 'Sobre MIXDOR', 'about.sub': 'LA MEJOR ELECCIÓN DE SU FAMILIA', 'about.story1': 'MIXDOR es una marca de electrodomésticos premium: licuadoras, exprimidores, freidoras de aire, planchas, hervidores y máquinas de desayuno.',
-    'about.story2': 'Respaldados por una fábrica en Yiwu, apostamos por calidad estable y precios justos en más de 120 mercados.',
+    'about.story2': 'Respaldados por una fábrica en Yiwu, apostamos por calidad estable y precios justos en todo el mundo.',
     'about.valueTitle': 'Nuestras ventajas', 'about.factoryTitle': 'Fábrica directa · Entrega fiable',
     'contact.title': 'Contáctanos', 'contact.sub': 'Cuéntenos su necesidad — respondemos en 24 horas',
     'contact.formTitle': 'Enviar consulta', 'contact.name': 'Nombre *', 'contact.email': 'Correo *', 'contact.product': 'Producto de interés',
