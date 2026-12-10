@@ -260,14 +260,21 @@
 
   function featuredProducts() {
     var products = SITE.products || [];
-    var chosen = [];
+    // Representative products all use MIXDOR-header artwork. Air fryers, heating,
+    // other kitchen and personal care currently have no MIXDOR-header image, so
+    // the eight slots use two each from the four categories that do.
+    var featuredIds = [
+      'p059-mx-6030', 'p015-mx-13001', 'p028-mx-7011', 'p124-mx-18301-6',
+      'p108-mx-21001', 'p016-mx-13005', 'p035-mx-7023', 'p151-mx-5009-m3'
+    ];
+    var chosen = featuredIds.map(function (id) {
+      return products.filter(function (p) { return p.id === id; })[0];
+    }).filter(Boolean);
+    if (chosen.length) return chosen;
     (SITE.categories || []).forEach(function (cat) {
       var inCat = products.filter(function (p) { return p.category === cat.key; });
       var pick = inCat.filter(function (p) { return p.badge; })[0] || inCat[0];
       if (pick) chosen.push(pick);
-    });
-    products.forEach(function (p) {
-      if (chosen.length < 8 && chosen.indexOf(p) < 0 && p.badge) chosen.push(p);
     });
     return chosen.slice(0, 8);
   }
