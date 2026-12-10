@@ -24,6 +24,93 @@
   function $$(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
   function page() { return document.body.getAttribute('data-page') || 'home'; }
   function waLink(text) { return 'https://wa.me/' + (SITE.contact.whatsapp || '') + '?text=' + encodeURIComponent(text); }
+  var inquiryIds = [];
+  try { inquiryIds = JSON.parse(localStorage.getItem('mixdor-inquiry') || '[]'); } catch (e) { inquiryIds = []; }
+  if (!Array.isArray(inquiryIds)) inquiryIds = [];
+  function saveInquiry() { localStorage.setItem('mixdor-inquiry', JSON.stringify(inquiryIds)); }
+  function inquiryProducts() {
+    return inquiryIds.map(function (id) {
+      return (SITE.products || []).filter(function (p) { return p.id === id; })[0];
+    }).filter(Boolean);
+  }
+  function inquiryMessage() {
+    var lines = inquiryProducts().map(function (p, i) {
+      return (i + 1) + '. ' + p.item_no + ' - ' + tr(p.name) + (p.pcs_per_ctn ? ' (' + p.pcs_per_ctn + ' pcs/ctn)' : '');
+    });
+    return 'Hello MIXDOR, please send me quotations, MOQ and full specifications for these models:\n\n' + lines.join('\n') + '\n\nQuantity: ___\nDestination: ___\nOEM/private label: ___';
+  }
+  function renderInquiryUI() {
+    var drawer = $('#inquiryDrawer');
+    if (!drawer) {
+      var wrap = document.createElement('div');
+      wrap.innerHTML =
+        '<div class="inquiry-backdrop" id="inquiryBackdrop" hidden></div>' +
+        '<aside class="inquiry-drawer" id="inquiryDrawer" aria-hidden="true" aria-label="Inquiry list">' +
+        '<div class="inquiry-head"><strong id="inquiryTitle"></strong><button type="button" class="inquiry-close" id="inquiryClose" aria-label="Close">×</button></div>' +
+        '<div class="inquiry-items" id="inquiryItems"></div>' +
+        '<div class="inquiry-foot"><button type="button" class="btn btn-outline" id="inquiryClear"></button>' +
+        '<a class="btn btn-primary" id="inquirySend" target="_blank" rel="noopener"></a></div></aside>' +
+        '<nav class="mobile-action-bar" id="mobileActionBar" aria-label="Quick actions">' +
+        '<a href="categories.html" id="mobileCatalog"></a>' +
+        '<button type="button" id="mobileInquiry"></button>' +
+        '<a id="mobileWa" target="_blank" rel="noopener"></a></nav>';
+      while (wrap.firstChild) document.body.appendChild(wrap.firstChild);
+      drawer = $('#inquiryDrawer');
+      $('#inquiryClose').addEventListener('click', closeInquiry);
+      $('#inquiryBackdrop').addEventListener('click', closeInquiry);
+      $('#mobileInquiry').addEventListener('click', openInquiry);
+      $('#inquiryClear').addEventListener('click', function () { inquiryIds = []; saveInquiry(); renderAll(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeInquiry(); });
+    }
+    var items = inquiryProducts();
+    $('#inquiryTitle').textContent = t('common.inquiryList') + ' (' + items.length + ')';
+    $('#inquiryClear').textContent = t('common.clear');
+    var send = $('#inquirySend');
+    send.textContent = t('common.sendInquiry');
+    send.href = items.length ? waLink(inquiryMessage()) : '#';
+    send.classList.toggle('disabled', !items.length);
+    send.setAttribute('aria-disabled', items.length ? 'false' : 'true');
+    $('#inquiryItems').innerHTML = items.length ? items.map(function (p) {
+      return '<div class="inquiry-item"><img src="assets/images/' + esc(productImage(p)) + '" alt="" width="64" height="48" loading="lazy" />' +
+        '<span><strong>' + esc(p.item_no) + '</strong><small>' + esc(tr(p.name)) + '</small></span>' +
+        '<button type="button" data-inquiry-remove="' + esc(p.id) + '" aria-label="Remove">×</button></div>';
+    }).join('') : '<p class="inquiry-empty">' + esc(t('common.emptyInquiry')) + '</p>';
+    $$('[data-inquiry-remove]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        inquiryIds = inquiryIds.filter(function (id) { return id !== b.getAttribute('data-inquiry-remove'); });
+        saveInquiry(); renderAll(); openInquiry();
+      });
+    });
+    $('#mobileCatalog').textContent = t('common.catalog');
+    $('#mobileInquiry').innerHTML = esc(t('common.inquiryList')) + ' <span class="inquiry-count">' + items.length + '</span>';
+    var mobileWa = $('#mobileWa');
+    mobileWa.textContent = t('common.whatsappQuote');
+    mobileWa.href = waLink('Hello MIXDOR, I would like to request your catalog and a wholesale quotation.');
+    var heroWa = $('#heroWaBtn');
+    if (heroWa) heroWa.href = waLink('Hello MIXDOR, I would like a wholesale quotation. Please send your catalog, MOQ and OEM/private-label details.');
+  }
+  function openInquiry() {
+    renderInquiryUI();
+    $('#inquiryDrawer').classList.add('open');
+    $('#inquiryDrawer').setAttribute('aria-hidden', 'false');
+    $('#inquiryBackdrop').hidden = false;
+    document.body.classList.add('inquiry-open');
+  }
+  function closeInquiry() {
+    var drawer = $('#inquiryDrawer'); if (!drawer) return;
+    drawer.classList.remove('open');
+    drawer.setAttribute('aria-hidden', 'true');
+    $('#inquiryBackdrop').hidden = true;
+    document.body.classList.remove('inquiry-open');
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('[data-inquiry-toggle]') : null;
+    if (!btn) return;
+    var id = btn.getAttribute('data-inquiry-toggle');
+    if (inquiryIds.indexOf(id) >= 0) inquiryIds = inquiryIds.filter(function (x) { return x !== id; });
+    else inquiryIds.push(id);
+    saveInquiry(); renderAll();
+  });
 
   var ICONS = {
     blender: '<path d="M6 3v7a3 3 0 0 0 6 0V3M9 3v18M17 3c-1.7 1.5-2.5 3.5-2.5 6.5h5C19.5 6.5 18.7 4.5 17 3ZM17 10v11"/>',
@@ -207,7 +294,8 @@
     var wa = waLink('Hello MIXDOR, I am interested in ' + p.item_no + ' (' + nm + '). Please send me the quotation, MOQ and full specifications.');
     var chips = '';
     if (p.pcs_per_ctn) chips += '<span>' + esc(p.pcs_per_ctn) + ' ' + esc(t('common.pcs')) + '</span>';
-    if (p.note) chips += '<span>' + esc(p.note) + '</span>';
+    if (p.note) chips += '<span>MOQ: ' + esc(p.note) + '</span>';
+    if (p.cbm) chips += '<span>CBM: ' + esc(p.cbm) + '</span>';
     return '<article class="product-card reveal" data-id="' + esc(p.id) + '">' +
       '<a class="product-media" href="' + link + '" aria-label="' + esc(nm) + '">' +
       (b ? '<span class="product-badge">' + esc(b) + '</span>' : '') +
@@ -217,18 +305,24 @@
       (chips ? '<div class="product-chips">' + chips + '</div>' : '') +
       '<div class="product-bottom">' +
       '<a class="product-link" href="' + link + '">' + esc(t('common.view')) + ' →</a>' +
+      '<button type="button" class="product-add' + (inquiryIds.indexOf(p.id) >= 0 ? ' added' : '') + '" data-inquiry-toggle="' + esc(p.id) + '" aria-pressed="' + (inquiryIds.indexOf(p.id) >= 0) + '">' + esc(inquiryIds.indexOf(p.id) >= 0 ? t('common.added') : t('common.addInquiry')) + '</button>' +
       '<a class="product-wa" href="' + wa + '" target="_blank" rel="noopener">' + esc(t('common.inquire')) + '</a>' +
       '</div></div></article>';
   }
 
   var activeCat = 'all';
+  var activeSub = 'all';
+  var sortMode = 'featured';
+  var onlyHot = false;
   var query = '';
   var visibleLimit = 24;
   var catalogInitialized = false;
   var catalogBound = false;
   function filteredProducts() {
-    return (SITE.products || []).filter(function (p) {
+    var list = (SITE.products || []).filter(function (p) {
       if (activeCat !== 'all' && p.category !== activeCat) return false;
+      if (activeSub !== 'all' && p.subcategory !== activeSub) return false;
+      if (onlyHot && !p.badge) return false;
       if (!query) return true;
       var cat = (SITE.categories || []).filter(function (c) { return c.key === p.category; })[0];
       var haystack = [
@@ -239,12 +333,18 @@
       ].join(' ').toLowerCase();
       return haystack.indexOf(query) >= 0;
     });
+    if (sortMode === 'hot') list.sort(function (a, b) { return (b.badge ? 1 : 0) - (a.badge ? 1 : 0); });
+    if (sortMode === 'model') list.sort(function (a, b) { return String(a.item_no).localeCompare(String(b.item_no)); });
+    return list;
   }
   function syncCatalogUrl() {
     if (!window.history || !history.replaceState) return;
     var params = new URLSearchParams();
     if (activeCat !== 'all') params.set('cat', activeCat);
     if (query) params.set('q', query);
+    if (activeSub !== 'all') params.set('sub', activeSub);
+    if (sortMode !== 'featured') params.set('sort', sortMode);
+    if (onlyHot) params.set('hot', '1');
     history.replaceState(null, '', 'categories.html' + (params.toString() ? '?' + params.toString() : ''));
   }
   function renderCatalog() {
@@ -266,6 +366,9 @@
       var params = new URLSearchParams(location.search);
       activeCat = params.get('cat') || 'all';
       query = (params.get('q') || '').trim().toLowerCase();
+      activeSub = params.get('sub') || 'all';
+      sortMode = params.get('sort') || 'featured';
+      onlyHot = params.get('hot') === '1';
       catalogInitialized = true;
     }
     var tabs = $('#filterTabs');
@@ -278,11 +381,32 @@
       $$('.filter-tab').forEach(function (b) {
         b.addEventListener('click', function () {
           activeCat = b.getAttribute('data-cat');
+          activeSub = 'all';
           visibleLimit = 24;
           syncCatalogUrl();
           renderCategoriesPage();
         });
       });
+    }
+    var tools = $('#catalogTools');
+    if (tools) {
+      var subs = [];
+      (SITE.products || []).forEach(function (p) {
+        if ((activeCat === 'all' || p.category === activeCat) && p.subcategory && subs.indexOf(p.subcategory) < 0) subs.push(p.subcategory);
+      });
+      subs.sort();
+      if (activeSub !== 'all' && subs.indexOf(activeSub) < 0) activeSub = 'all';
+      tools.innerHTML =
+        '<label><span>' + esc(t('cat.subcategory')) + '</span><select id="subFilter"><option value="all">' + esc(t('cat.allSub')) + '</option>' +
+        subs.map(function (sub) { return '<option value="' + esc(sub) + '"' + (sub === activeSub ? ' selected' : '') + '>' + esc(sub) + '</option>'; }).join('') + '</select></label>' +
+        '<label><span>' + esc(t('cat.sort')) + '</span><select id="sortFilter">' +
+        [['featured', t('cat.sortFeatured')], ['hot', t('cat.sortHot')], ['model', t('cat.sortModel')]].map(function (o) {
+          return '<option value="' + o[0] + '"' + (o[0] === sortMode ? ' selected' : '') + '>' + esc(o[1]) + '</option>';
+        }).join('') + '</select></label>' +
+        '<label class="hot-toggle"><input type="checkbox" id="hotFilter"' + (onlyHot ? ' checked' : '') + ' /> <span>' + esc(t('cat.onlyHot')) + '</span></label>';
+      $('#subFilter').addEventListener('change', function () { activeSub = this.value; visibleLimit = 24; syncCatalogUrl(); renderCategoriesPage(); });
+      $('#sortFilter').addEventListener('change', function () { sortMode = this.value; visibleLimit = 24; syncCatalogUrl(); renderCatalog(); });
+      $('#hotFilter').addEventListener('change', function () { onlyHot = this.checked; visibleLimit = 24; syncCatalogUrl(); renderCatalog(); });
     }
     var search = $('#searchInput');
     if (search) {
@@ -380,7 +504,8 @@
         return '<div><small>' + esc(item[0]) + '</small><strong>' + esc(item[1]) + '</strong></div>';
       }).join('') + '</div>' +
       '<div class="detail-actions"><a class="btn btn-primary btn-lg" href="' + wa + '" target="_blank" rel="noopener">' + esc(t('common.inquireWa')) + '</a>' +
-      '<a class="btn btn-outline btn-lg" href="contact.html?product=' + encodeURIComponent(nm + ' ' + p.item_no) + '">' + esc(t('prod.inquire')) + '</a></div>' +
+      '<a class="btn btn-outline btn-lg" href="contact.html?product=' + encodeURIComponent(nm + ' ' + p.item_no) + '">' + esc(t('prod.inquire')) + '</a>' +
+      '<button type="button" class="btn btn-outline btn-lg detail-add' + (inquiryIds.indexOf(p.id) >= 0 ? ' added' : '') + '" data-inquiry-toggle="' + esc(p.id) + '">' + esc(inquiryIds.indexOf(p.id) >= 0 ? t('common.added') : t('common.addInquiry')) + '</button></div>' +
       '<p class="detail-note">' + esc(t('prod.note')) + '</p></div>' +
       '<div class="detail-section"><h2>' + esc(t('prod.specs')) + '</h2>' +
       '<table class="spec-table"><tbody>' + specRows(p) + '</tbody></table></div>';
@@ -527,6 +652,7 @@
     renderLangMenu();
     renderContactInfo();
     renderFooterNav();
+    renderInquiryUI();
     markActiveNav();
     if (page() === 'home') renderHome();
     if (page() === 'categories') renderCategoriesPage();

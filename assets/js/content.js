@@ -23,10 +23,10 @@ window.SITE = {
   formEndpoint: '',
   formEmail: 'tianjialong0116@gmail.com',
   stats: [
-    { value: '200+', label: { zh: '款在售产品', en: 'Products available', ar: 'منتج متاح', fa: 'محصول موجود', fr: 'Produits disponibles', es: 'Productos disponibles' } },
-    { value: '10+', label: { zh: '年制造经验', en: 'Years of experience', ar: 'سنة خبرة', fa: 'سال تجربه', fr: 'Ans d’expérience', es: 'Años de experiencia' } },
-    { value: '100+', label: { zh: '出口国家地区', en: 'Export markets', ar: 'سوق تصدير', fa: 'بازار صادراتی', fr: 'Marchés d’export', es: 'Mercados de exportación' } },
-    { value: 'OEM', label: { zh: '贴牌定制支持', en: '& ODM support', ar: 'ودعم OEM', fa: 'و پشتیبانی OEM', fr: '& support OEM', es: 'y soporte OEM' } }
+    { value: '249', label: { zh: '款产品型号', en: 'Product models', ar: 'موديل منتج', fa: 'مدل محصول', fr: 'Modèles de produits', es: 'Modelos de productos' } },
+    { value: '8', label: { zh: '大产品品类', en: 'Product categories', ar: 'فئات منتجات', fa: 'دسته محصول', fr: 'Catégories', es: 'Categorías' } },
+    { value: 'OEM', label: { zh: '贴牌定制', en: 'Private label', ar: 'علامة خاصة', fa: 'برند خصوصی', fr: 'Marque privée', es: 'Marca privada' } },
+    { value: 'ODM', label: { zh: '产品开发支持', en: 'Product development', ar: 'تطوير المنتجات', fa: 'توسعه محصول', fr: 'Développement produit', es: 'Desarrollo de productos' } }
   ],
   categories: [
     { key: 'airfryer', icon: 'airfryer', name: { zh:'空气炸锅', en:'Air Fryers', ar:'قلايات هوائية', fa:'سرخ کن هوایی', fr:'Friteuses sans huile', es:'Freidoras de aire' } },
@@ -2036,7 +2036,7 @@ window.SITE = {
 { icon: 'quality', title: { zh: '中高端品质', en: 'Premium Quality', ar: 'جودة ممتازة', fa: 'کیفیت ممتاز', fr: 'Qualité premium', es: 'Calidad premium' }, desc: { zh: '严格来料与成品检验，稳定耐用。', en: 'Strict incoming and final inspection for lasting reliability.' } },
     { icon: 'factory', title: { zh: '源头工厂', en: 'Source Factory', ar: 'مصنع مباشر', fa: 'کارخانه منبع', fr: 'Usine directe', es: 'Fábrica directa' }, desc: { zh: '义乌自有产线，工厂直供价格。', en: 'Own production lines in Yiwu with factory-direct pricing.' } },
     { icon: 'custom', title: { zh: 'OEM / ODM', en: 'OEM / ODM', ar: 'OEM / ODM', fa: 'OEM / ODM', fr: 'OEM / ODM', es: 'OEM / ODM' }, desc: { zh: '支持 logo、颜色、包装与开模定制。', en: 'Custom logo, color, packaging and tooling supported.' } },
-    { icon: 'shipping', title: { zh: '全球交付', en: 'Global Delivery', ar: 'توصيل عالمي', fa: 'ارسال جهانی', fr: 'Livraison mondiale', es: 'Entrega global' }, desc: { zh: '覆盖 100+ 国家和地区的出口经验。', en: 'Export experience covering 100+ markets.' } }
+    { icon: 'shipping', title: { zh: '全球交付', en: 'Global Delivery', ar: 'توصيل عالمي', fa: 'ارسال جهانی', fr: 'Livraison mondiale', es: 'Entrega global' }, desc: { zh: '提供装箱、CBM 与出口包装信息，方便核算运输。', en: 'Packing, CBM and export-carton details for freight planning.' } }
   ]
 };
 
@@ -2047,18 +2047,18 @@ window.SITE = {
 window.I18N = {
   zh: {
     'common.packing': '装箱数', 'common.pcs': '台/箱', 'common.carton': '外箱尺寸', 'common.cbm': '体积(CBM)', 'common.inquireWa': 'WhatsApp 询价', 'common.inquire': '询价',
-    'top.notice': 'MIXDOR · 200+ 款小家电 · 支持 OEM / ODM · 全球发货',
+    'top.notice': 'MIXDOR · 249 款型号 · 批发 · OEM / ODM · 中国义乌',
     'nav.home': '首页', 'nav.products': '产品', 'nav.categories': '分类', 'nav.about': '关于我们', 'nav.contact': '联系我们', 'nav.quote': '立即询价',
     'lang.label': '语言', 'common.search': '搜索产品', 'common.all': '全部', 'common.view': '查看详情', 'common.inquire': '立即询价',
     'common.price': '参考价', 'common.moq': '起订量', 'common.specs': '规格', 'common.model': '型号', 'common.related': '相关产品', 'common.back': '返回列表',
     'common.unit': '/ 台', 'common.priceNote': '价格与详细资料请询价获取',
-    'home.badge': 'MIXDOR · 中高端小家电', 'home.title1': '为每一个家庭', 'home.title2': '打造更好的小家电',
-    'home.sub': '来自义乌源头工厂的 MIXDOR 品牌小家电。破壁机、榨汁机、空气炸锅、电熨斗、电水壶与早餐机等 200+ 款产品，中高端品质，工厂直供。',
-    'home.cta1': '浏览产品', 'home.cta2': '联系我们', 'home.catTitle': '按品类探索', 'home.catSub': '覆盖厨房、清洁与家居护理的多种小家电',
+    'home.badge': '批发 · OEM / ODM · 贴牌定制', 'home.title1': '小家电批发', 'home.title2': '与贴牌定制',
+    'home.sub': '面向进口商、分销商与贴牌客户的 249 款 MIXDOR 小家电，涵盖空气炸锅、搅拌机、电水壶、衣物护理、早餐机等品类。',
+    'home.cta1': '查看产品目录', 'home.cta2': 'WhatsApp 获取报价', 'home.catTitle': '按品类探索', 'home.catSub': '覆盖厨房、清洁与家居护理的多种小家电',
     'home.prodTitle': '精选产品', 'home.prodSub': '中高端定位，支持贴牌与包装定制', 'home.aboutTitle': '关于 MIXDOR',
-    'home.aboutText': 'MIXDOR 专注中高端小家电研发与制造，依托义乌成熟供应链，为全球家庭提供可靠、耐用、有设计感的产品。',
+    'home.aboutText': 'MIXDOR 面向进口商、分销商与贴牌客户，提供覆盖厨房、衣物护理、个护等品类的 249 款小家电，并支持 OEM / ODM 合作。',
     'home.valueTitle': '为什么选择 MIXDOR', 'home.ctaBanner': '需要产品目录或报价？', 'home.ctaBannerBtn': '发送消息',
-    'cat.title': '产品分类', 'cat.sub': '200+ 款小家电，按品类快速查找', 'cat.search': '输入型号或产品名称搜索…', 'cat.count': '款产品', 'cat.empty': '没有找到匹配的产品',
+    'cat.title': '产品目录', 'cat.sub': '249 款型号：搜索、筛选并加入询价单', 'cat.search': '输入型号或产品名称搜索…', 'cat.count': '款产品', 'cat.empty': '没有找到匹配的产品',
     'prod.overview': '产品概述', 'prod.specs': '规格参数', 'prod.desc': '产品描述', 'prod.inquire': '咨询此产品',
     'prod.notFound': '未找到该产品', 'prod.backHome': '返回首页', 'prod.note': '更多规格、认证与包装细节，请联系我们获取完整资料。',
     'about.title': '关于 MIXDOR', 'about.sub': 'YOUR FAMILY’S BEST CHOICE', 'about.story1': 'MIXDOR 是专注中高端小家电的品牌，产品涵盖破壁机、榨汁机、空气炸锅、电熨斗、电水壶以及多种早餐机。',
@@ -2070,23 +2070,24 @@ window.I18N = {
     'contact.sending': '发送中…', 'contact.success': '提交成功，我们会尽快联系您！', 'contact.fail': '发送失败，请直接发邮件给我们。',
     'contact.note': '我们通常在 12 小时内回复，您的信息将被严格保密。', 'contact.brandTitle': 'MIXDOR 品牌',
     'cat.loadMore': '加载更多', 'common.weight': '毛重/净重', 'contact.company': '公司', 'contact.country': '国家 / 目的地', 'contact.whatsapp': 'WhatsApp', 'contact.service': '询盘类型', 'contact.whatsappSubmit': '通过 WhatsApp 发送', 'contact.invalid': '请填写姓名、有效邮箱和需求描述。', 'contact.mailOpened': '已打开邮件客户端，请确认发送。',
+    'home.point1': '支持 OEM / ODM', 'home.point2': '可跨品类组合询价', 'home.point3': '提供出口包装信息', 'home.heroNote': '批发与贴牌询盘', 'common.addInquiry': '加入询价单', 'common.added': '已加入', 'common.inquiryList': '询价单', 'common.sendInquiry': '通过 WhatsApp 发送询价单', 'common.clear': '清空', 'common.emptyInquiry': '询价单还是空的，先添加感兴趣的产品。', 'common.catalog': '产品目录', 'common.whatsappQuote': 'WhatsApp 报价', 'cat.subcategory': '子类', 'cat.allSub': '全部子类', 'cat.sort': '排序', 'cat.sortFeatured': '推荐', 'cat.sortHot': '热销优先', 'cat.sortModel': '型号 A–Z', 'cat.onlyHot': '只看热销',
     'footer.tagline': 'YOUR FAMILY’S BEST CHOICE', 'footer.explore': '快速导航', 'footer.contact': '联系方式',
     'footer.rights': '版权所有', 'footer.note': '源头工厂 · 中高端小家电 · 中国义乌'
   },
   en: {
     'common.packing': 'Packing', 'common.pcs': 'pcs/ctn', 'common.carton': 'Carton size', 'common.cbm': 'CBM', 'common.inquireWa': 'Inquire on WhatsApp', 'common.inquire': 'Inquire',
-    'top.notice': 'MIXDOR · 200+ small home appliances · OEM / ODM · Worldwide shipping',
+    'top.notice': 'MIXDOR · 249 models · Wholesale · OEM / ODM · Yiwu, China',
     'nav.home': 'Home', 'nav.products': 'Products', 'nav.categories': 'Categories', 'nav.about': 'About Us', 'nav.contact': 'Contact', 'nav.quote': 'Get a Quote',
     'lang.label': 'Language', 'common.search': 'Search products', 'common.all': 'All', 'common.view': 'View Details', 'common.inquire': 'Inquire Now',
     'common.price': 'Reference price', 'common.moq': 'MOQ', 'common.specs': 'Specifications', 'common.model': 'Model', 'common.related': 'Related Products', 'common.back': 'Back to list',
     'common.unit': '/ pc', 'common.priceNote': 'Price and full details are available upon inquiry.',
-    'home.badge': 'MIXDOR · PREMIUM HOME APPLIANCES', 'home.title1': 'Better Appliances', 'home.title2': 'For Every Family',
-    'home.sub': 'MIXDOR small home appliances direct from our Yiwu factory. 200+ products including blenders, juicers, air fryers, steam irons, kettles and breakfast makers. Premium quality, factory-direct.',
-    'home.cta1': 'Explore Products', 'home.cta2': 'Contact Us', 'home.catTitle': 'Explore by Category', 'home.catSub': 'Small appliances for kitchen, cleaning and home care',
+    'home.badge': 'WHOLESALE · OEM / ODM · PRIVATE LABEL', 'home.title1': 'Wholesale Small', 'home.title2': 'Home Appliances',
+    'home.sub': '249 MIXDOR models for importers, distributors and private-label buyers — air fryers, blenders, kettles, garment care, breakfast makers and more.',
+    'home.cta1': 'View Catalog', 'home.cta2': 'Get a WhatsApp Quote', 'home.catTitle': 'Explore by Category', 'home.catSub': 'Small appliances for kitchen, cleaning and home care',
     'home.prodTitle': 'Featured Products', 'home.prodSub': 'Premium positioning with private label support', 'home.aboutTitle': 'About MIXDOR',
-    'home.aboutText': 'MIXDOR focuses on premium small home appliances. Backed by Yiwu’s mature supply chain, we deliver reliable, durable and well-designed products to families worldwide.',
+    'home.aboutText': 'MIXDOR serves importers, distributors and private-label buyers with 249 small home appliances across kitchen, garment-care and personal-care categories, with OEM / ODM support.',
     'home.valueTitle': 'Why Choose MIXDOR', 'home.ctaBanner': 'Need a catalog or quotation?', 'home.ctaBannerBtn': 'Send a Message',
-    'cat.title': 'Product Categories', 'cat.sub': '200+ small appliances — find yours by category', 'cat.search': 'Search by model or product name…', 'cat.count': 'products', 'cat.empty': 'No products found',
+    'cat.title': 'Product Catalog', 'cat.sub': '249 models — search, filter and build an inquiry list', 'cat.search': 'Search by model or product name…', 'cat.count': 'products', 'cat.empty': 'No products found',
     'prod.overview': 'Product Overview', 'prod.specs': 'Specifications', 'prod.desc': 'Description', 'prod.inquire': 'Inquire About This Product',
     'prod.notFound': 'Product not found', 'prod.backHome': 'Back to home', 'prod.note': 'For full specifications, certificates and packaging details, please contact us.',
     'about.title': 'About MIXDOR', 'about.sub': 'YOUR FAMILY’S BEST CHOICE', 'about.story1': 'MIXDOR is a premium small home appliance brand covering blenders, juicers, air fryers, steam irons, electric kettles and a wide range of breakfast makers.',
@@ -2098,6 +2099,7 @@ window.I18N = {
     'contact.sending': 'Sending…', 'contact.success': 'Thank you! We will contact you soon.', 'contact.fail': 'Sending failed. Please email us directly.',
     'contact.note': 'We usually reply within 12 hours. Your information stays confidential.', 'contact.brandTitle': 'MIXDOR Brand',
     'cat.loadMore': 'Load More', 'common.weight': 'Gross / Net Weight', 'contact.company': 'Company', 'contact.country': 'Country / Destination', 'contact.whatsapp': 'WhatsApp', 'contact.service': 'Inquiry Type', 'contact.whatsappSubmit': 'Send via WhatsApp', 'contact.invalid': 'Please enter your name, a valid email and your message.', 'contact.mailOpened': 'Your email app is opening. Please confirm sending.',
+    'home.point1': 'OEM / ODM support', 'home.point2': 'Mixed-category inquiries', 'home.point3': 'Export packing details', 'home.heroNote': 'Wholesale & private-label inquiries', 'common.addInquiry': 'Add to Inquiry', 'common.added': 'Added', 'common.inquiryList': 'Inquiry List', 'common.sendInquiry': 'Send Inquiry via WhatsApp', 'common.clear': 'Clear', 'common.emptyInquiry': 'Your inquiry list is empty. Add products you are interested in.', 'common.catalog': 'Catalog', 'common.whatsappQuote': 'WhatsApp Quote', 'cat.subcategory': 'Subcategory', 'cat.allSub': 'All subcategories', 'cat.sort': 'Sort', 'cat.sortFeatured': 'Featured', 'cat.sortHot': 'Hot first', 'cat.sortModel': 'Model A–Z', 'cat.onlyHot': 'Hot only',
     'footer.tagline': 'YOUR FAMILY’S BEST CHOICE', 'footer.explore': 'Explore', 'footer.contact': 'Contact',
     'footer.rights': 'All rights reserved', 'footer.note': 'Source factory · Premium small appliances · Yiwu, China'
   },
@@ -2126,6 +2128,7 @@ window.I18N = {
     'contact.sending': 'جارٍ الإرسال…', 'contact.success': 'شكراً لك! سنتواصل معك قريباً.', 'contact.fail': 'فشل الإرسال، يرجى مراسلتنا مباشرة.',
     'contact.note': 'نرد عادة خلال 12 ساعة. معلوماتك سرية.', 'contact.brandTitle': 'علامة MIXDOR',
     'cat.loadMore': 'تحميل المزيد', 'common.weight': 'الوزن الإجمالي / الصافي', 'contact.company': 'الشركة', 'contact.country': 'الدولة / الوجهة', 'contact.whatsapp': 'واتساب', 'contact.service': 'نوع الاستفسار', 'contact.whatsappSubmit': 'إرسال عبر واتساب', 'contact.invalid': 'يرجى إدخال الاسم وبريد إلكتروني صحيح ورسالتك.', 'contact.mailOpened': 'يتم فتح تطبيق البريد. يرجى تأكيد الإرسال.',
+    'home.point1': 'دعم OEM / ODM', 'home.point2': 'استفسارات متعددة الفئات', 'home.point3': 'تفاصيل تعبئة التصدير', 'home.heroNote': 'استفسارات الجملة والعلامة الخاصة', 'common.addInquiry': 'أضف للاستفسار', 'common.added': 'تمت الإضافة', 'common.inquiryList': 'قائمة الاستفسار', 'common.sendInquiry': 'إرسال عبر واتساب', 'common.clear': 'مسح', 'common.emptyInquiry': 'قائمة الاستفسار فارغة.', 'common.catalog': 'الكتالوج', 'common.whatsappQuote': 'عرض واتساب', 'cat.subcategory': 'الفئة الفرعية', 'cat.allSub': 'كل الفئات الفرعية', 'cat.sort': 'الترتيب', 'cat.sortFeatured': 'مميز', 'cat.sortHot': 'الأكثر مبيعاً', 'cat.sortModel': 'الموديل A–Z', 'cat.onlyHot': 'الأكثر مبيعاً فقط',
     'footer.tagline': 'الخيار الأفضل لعائلتك', 'footer.explore': 'استكشف', 'footer.contact': 'تواصل',
     'footer.rights': 'جميع الحقوق محفوظة', 'footer.note': 'مصنع مباشر · أجهزة فاخرة · ييوو، الصين'
   },
@@ -2154,6 +2157,7 @@ window.I18N = {
     'contact.sending': 'در حال ارسال…', 'contact.success': 'با تشکر! به زودی با شما تماس می گیریم.', 'contact.fail': 'ارسال ناموفق بود، لطفاً مستقیم ایمیل بزنید.',
     'contact.note': 'معمولاً ظرف ۱۲ ساعت پاسخ می دهیم. اطلاعات شما محرمانه است.', 'contact.brandTitle': 'برند MIXDOR',
     'cat.loadMore': 'بارگذاری بیشتر', 'common.weight': 'وزن ناخالص / خالص', 'contact.company': 'شرکت', 'contact.country': 'کشور / مقصد', 'contact.whatsapp': 'واتساپ', 'contact.service': 'نوع استعلام', 'contact.whatsappSubmit': 'ارسال از طریق واتساپ', 'contact.invalid': 'لطفاً نام، ایمیل معتبر و پیام خود را وارد کنید.', 'contact.mailOpened': 'برنامه ایمیل باز می‌شود. لطفاً ارسال را تأیید کنید.',
+    'home.point1': 'پشتیبانی OEM / ODM', 'home.point2': 'استعلام چند دسته‌ای', 'home.point3': 'جزئیات بسته‌بندی صادراتی', 'home.heroNote': 'استعلام عمده و برند خصوصی', 'common.addInquiry': 'افزودن به استعلام', 'common.added': 'افزوده شد', 'common.inquiryList': 'لیست استعلام', 'common.sendInquiry': 'ارسال با واتساپ', 'common.clear': 'پاک کردن', 'common.emptyInquiry': 'لیست استعلام خالی است.', 'common.catalog': 'کاتالوگ', 'common.whatsappQuote': 'پیشنهاد واتساپ', 'cat.subcategory': 'زیر دسته', 'cat.allSub': 'همه زیر دسته‌ها', 'cat.sort': 'مرتب‌سازی', 'cat.sortFeatured': 'پیشنهادی', 'cat.sortHot': 'پرفروش اول', 'cat.sortModel': 'مدل A–Z', 'cat.onlyHot': 'فقط پرفروش',
     'footer.tagline': 'بهترین انتخاب خانواده شما', 'footer.explore': 'کاوش', 'footer.contact': 'تماس',
     'footer.rights': 'کلیه حقوق محفوظ است', 'footer.note': 'کارخانه منبع · لوازم خانگی ممتاز · ییوو، چین'
   },
@@ -2182,6 +2186,7 @@ window.I18N = {
     'contact.sending': 'Envoi…', 'contact.success': 'Merci ! Nous vous contacterons bientôt.', 'contact.fail': 'Échec de l’envoi, écrivez-nous directement.',
     'contact.note': 'Nous répondons généralement sous 12 heures. Vos informations restent confidentielles.', 'contact.brandTitle': 'Marque MIXDOR',
     'cat.loadMore': 'Charger plus', 'common.weight': 'Poids brut / net', 'contact.company': 'Entreprise', 'contact.country': 'Pays / Destination', 'contact.whatsapp': 'WhatsApp', 'contact.service': 'Type de demande', 'contact.whatsappSubmit': 'Envoyer via WhatsApp', 'contact.invalid': 'Veuillez saisir votre nom, un e-mail valide et votre message.', 'contact.mailOpened': 'Votre application e-mail s’ouvre. Veuillez confirmer l’envoi.',
+    'home.point1': 'Support OEM / ODM', 'home.point2': 'Demandes multi-catégories', 'home.point3': 'Détails d’emballage export', 'home.heroNote': 'Demandes gros & marque privée', 'common.addInquiry': 'Ajouter à la demande', 'common.added': 'Ajouté', 'common.inquiryList': 'Liste de demande', 'common.sendInquiry': 'Envoyer via WhatsApp', 'common.clear': 'Effacer', 'common.emptyInquiry': 'Votre liste de demande est vide.', 'common.catalog': 'Catalogue', 'common.whatsappQuote': 'Devis WhatsApp', 'cat.subcategory': 'Sous-catégorie', 'cat.allSub': 'Toutes les sous-catégories', 'cat.sort': 'Trier', 'cat.sortFeatured': 'Sélection', 'cat.sortHot': 'Populaires d’abord', 'cat.sortModel': 'Modèle A–Z', 'cat.onlyHot': 'Populaires uniquement',
     'footer.tagline': 'LE MEILLEUR CHOIX DE VOTRE FAMILLE', 'footer.explore': 'Explorer', 'footer.contact': 'Contact',
     'footer.rights': 'Tous droits réservés', 'footer.note': 'Usine directe · Électroménager premium · Yiwu, Chine'
   },
@@ -2210,6 +2215,7 @@ window.I18N = {
     'contact.sending': 'Enviando…', 'contact.success': '¡Gracias! Le contactaremos pronto.', 'contact.fail': 'Error al enviar, escríbanos directamente.',
     'contact.note': 'Normalmente respondemos en 12 horas. Su información es confidencial.', 'contact.brandTitle': 'Marca MIXDOR',
     'cat.loadMore': 'Cargar más', 'common.weight': 'Peso bruto / neto', 'contact.company': 'Empresa', 'contact.country': 'País / Destino', 'contact.whatsapp': 'WhatsApp', 'contact.service': 'Tipo de consulta', 'contact.whatsappSubmit': 'Enviar por WhatsApp', 'contact.invalid': 'Introduzca su nombre, un correo válido y su mensaje.', 'contact.mailOpened': 'Se está abriendo su aplicación de correo. Confirme el envío.',
+    'home.point1': 'Soporte OEM / ODM', 'home.point2': 'Consultas multicategoría', 'home.point3': 'Detalles de embalaje export', 'home.heroNote': 'Consultas mayoristas y marca privada', 'common.addInquiry': 'Añadir a consulta', 'common.added': 'Añadido', 'common.inquiryList': 'Lista de consulta', 'common.sendInquiry': 'Enviar por WhatsApp', 'common.clear': 'Limpiar', 'common.emptyInquiry': 'Su lista de consulta está vacía.', 'common.catalog': 'Catálogo', 'common.whatsappQuote': 'Presupuesto WhatsApp', 'cat.subcategory': 'Subcategoría', 'cat.allSub': 'Todas las subcategorías', 'cat.sort': 'Ordenar', 'cat.sortFeatured': 'Destacados', 'cat.sortHot': 'Populares primero', 'cat.sortModel': 'Modelo A–Z', 'cat.onlyHot': 'Solo populares',
     'footer.tagline': 'LA MEJOR ELECCIÓN DE SU FAMILIA', 'footer.explore': 'Explorar', 'footer.contact': 'Contacto',
     'footer.rights': 'Todos los derechos reservados', 'footer.note': 'Fábrica directa · Electrodomésticos premium · Yiwu, China'
   }
