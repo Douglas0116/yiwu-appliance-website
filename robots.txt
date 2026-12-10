@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://douglas0116.github.io/yiwu-appliance-website/sitemap.xml
