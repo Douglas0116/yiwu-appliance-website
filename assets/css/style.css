@@ -473,3 +473,5 @@ body.inquiry-open { overflow:hidden; }
   body { padding-bottom:82px; }
   .hero-actions .btn { flex:1 1 150px; text-align:center; justify-content:center; }
 }
+.detail-spec-table { margin: 14px 0 20px; }
+.detail-spec-table td:first-child { inline-size: 34%; }

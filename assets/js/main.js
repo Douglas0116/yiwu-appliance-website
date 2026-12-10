@@ -37,7 +37,7 @@
     var lines = inquiryProducts().map(function (p, i) {
       return (i + 1) + '. ' + p.item_no + ' - ' + tr(p.name) + (p.pcs_per_ctn ? ' (' + p.pcs_per_ctn + ' pcs/ctn)' : '');
     });
-    return 'Hello MIXDOR, please send me quotations, MOQ and full specifications for these models:\n\n' + lines.join('\n') + '\n\nQuantity: ___\nDestination: ___\nOEM/private label: ___';
+    return 'Hello MIXDOR, please send me quotations for these models:\n\n' + lines.join('\n') + '\n\nQuantity: ___\nDestination: ___\nOEM/private label: ___';
   }
   function renderInquiryUI() {
     var drawer = $('#inquiryDrawer');
@@ -261,7 +261,7 @@
   }
 
   function productImage(p) {
-    if (p.image && /\.(jpe?g|png|webp|avif)$/i.test(p.image)) return p.image;
+    if (p.image && (p.image.indexOf('/') >= 0 || /\.(jpe?g|png|webp|avif)$/i.test(p.image))) return p.image;
     var sub = (p.subcategory || '').toLowerCase();
     if (sub.indexOf('air fryer') >= 0) return 'airfryer-mx550.svg';
     if (sub.indexOf('blender') >= 0 || sub.indexOf('food processor') >= 0) return 'blender-mx808.svg';
@@ -276,25 +276,15 @@
     return p.image || 'hero-mixdor.svg';
   }
   function productSummary(p) {
-    var specs = String(p.specs || '').replace(/\s+/g, ' ');
-    var bits = [];
-    var capacity = specs.match(/(?:capacity|容量)\s*[:：]?\s*([0-9.]+\s*(?:ml|l)\b)/i) || specs.match(/\b([0-9.]+\s*(?:ml|l))\b/i);
-    var power = specs.match(/\b([0-9]{3,4}\s*W)\b/i);
-    var voltage = specs.match(/\b(1[01][0-9]\s*[-–—~]\s*2[24][0-9]\s*V|2[24][0-9]\s*[-–—~]\s*1[01][0-9]\s*V|220\s*[-–—~]\s*240\s*V|110\s*V|220\s*V)\b/i);
-    if (capacity) bits.push(capacity[1].replace(/\s+/g, ''));
-    if (power) bits.push(power[1].replace(/\s+/g, ''));
-    if (voltage) bits.push(voltage[1].replace(/\s+/g, ''));
-    if (bits.length) return (p.subcategory ? p.subcategory + ' · ' : '') + bits.join(' · ');
-    return tr(p.desc);
+    return p.power ? t('prod.power') + ': ' + p.power : '';
   }
   function productCard(p) {
     var b = tr(p.badge);
     var nm = tr(p.name);
     var link = 'product.html?id=' + encodeURIComponent(p.id);
-    var wa = waLink('Hello MIXDOR, I am interested in ' + p.item_no + ' (' + nm + '). Please send me the quotation, MOQ and full specifications.');
+    var wa = waLink('Hello MIXDOR, I am interested in ' + p.item_no + ' (' + nm + '). Please send me the quotation.');
     var chips = '';
-    if (p.pcs_per_ctn) chips += '<span>' + esc(p.pcs_per_ctn) + ' ' + esc(t('common.pcs')) + '</span>';
-    if (p.note && /^[0-9]/.test(p.note)) chips += '<span>MOQ: ' + esc(p.note) + '</span>';
+    if (p.pcs_per_ctn) chips += '<span>PCS/CTN: ' + esc(p.pcs_per_ctn) + '</span>';
     if (p.cbm) chips += '<span>CBM: ' + esc(p.cbm) + '</span>';
     return '<article class="product-card reveal" data-id="' + esc(p.id) + '">' +
       '<a class="product-media" href="' + link + '" aria-label="' + esc(nm) + '">' +
@@ -326,9 +316,8 @@
       if (!query) return true;
       var cat = (SITE.categories || []).filter(function (c) { return c.key === p.category; })[0];
       var haystack = [
-        p.item_no, p.subcategory, p.specs,
+        p.item_no, p.subcategory, p.power, p.pcs_per_ctn, p.ctn_size, p.cbm, p.nw_gw,
         p.name && p.name.zh, p.name && p.name.en,
-        p.desc && p.desc.zh, p.desc && p.desc.en,
         cat && cat.name.zh, cat && cat.name.en
       ].join(' ').toLowerCase();
       return haystack.indexOf(query) >= 0;
@@ -436,18 +425,21 @@
   }
 
   function specRows(p) {
-    var lines = String(p.specs || '').replace(/\r/g, '').split(/\n+/).map(function (x) { return x.trim(); }).filter(Boolean);
-    if (!lines.length) return '<tr><td>' + esc(t('prod.overview')) + '</td><td>' + esc(tr(p.desc)) + '</td></tr>';
-    return lines.map(function (line) {
-      var clean = line.replace(/^\s*\d+[\.、)]\s*/, '');
-      var match = clean.match(/^([^:：]{2,42})[:：]\s*(.+)$/);
-      if (match) return '<tr><td>' + esc(match[1].trim()) + '</td><td>' + esc(match[2].trim()) + '</td></tr>';
-      return '<tr><td>' + esc(t('common.specs')) + '</td><td>' + esc(clean) + '</td></tr>';
+    var rows = [
+      [t('prod.name'), tr(p.name)],
+      [t('prod.power'), p.power],
+      [t('common.packing'), p.pcs_per_ctn],
+      [t('common.carton'), p.ctn_size],
+      [t('common.cbm'), p.cbm],
+      [t('common.weight'), p.nw_gw]
+    ].filter(function (item) { return item[1]; });
+    return rows.map(function (item) {
+      return '<tr><td>' + esc(item[0]) + '</td><td>' + esc(item[1]) + '</td></tr>';
     }).join('');
   }
   function updateProductSeo(p, nm, cat) {
     var title = nm + ' | MIXDOR';
-    var description = productSummary(p) + '. Wholesale, OEM and ODM inquiries welcome.';
+    var description = [nm, p.power, p.pcs_per_ctn ? 'PCS/CTN ' + p.pcs_per_ctn : '', p.ctn_size, p.cbm ? 'CBM ' + p.cbm : '', p.nw_gw].filter(Boolean).join(' · ');
     document.title = title;
     setMeta('meta[name="description"]', description);
     setMeta('meta[property="og:title"]', title);
@@ -464,7 +456,6 @@
       '@type': 'Product',
       name: nm,
       sku: p.item_no,
-      category: cat ? tr(cat.name) : p.subcategory,
       description: description,
       image: new URL('assets/images/' + productImage(p), location.href).href,
       brand: { '@type': 'Brand', name: 'MIXDOR' }
@@ -486,29 +477,15 @@
     var nm = tr(p.name);
     updateProductSeo(p, nm, cat);
     var wa = waLink('Hello MIXDOR, please quote ' + p.item_no + ' (' + nm + '). Quantity: ___ . Destination: ___ . OEM/private label: ___ .');
-    var meta = [
-      [t('common.model'), p.item_no],
-      [t('common.packing'), p.pcs_per_ctn ? p.pcs_per_ctn + ' ' + t('common.pcs') : ''],
-      [t('common.carton'), p.ctn_size],
-      [t('common.cbm'), p.cbm],
-      [t('common.weight'), p.nw_gw],
-      [t('common.moq'), p.note && /^[0-9]/.test(p.note) ? p.note : '']
-    ].filter(function (item) { return item[1]; });
     box.innerHTML =
       '<div class="detail-media"><img src="assets/images/' + esc(productImage(p)) + '" alt="' + esc(nm) + '" width="720" height="540" /></div>' +
       '<div class="detail-info"><a class="back-link" href="categories.html?cat=' + esc(p.category) + '">← ' + esc(t('common.back')) + '</a>' +
-      '<div><span class="detail-model">' + esc(p.item_no) + (cat ? ' · ' + esc(tr(cat.name)) : '') + (p.subcategory ? ' · ' + esc(p.subcategory) : '') + '</span></div>' +
       '<h1>' + esc(nm) + '</h1>' +
-      '<p class="detail-summary">' + esc(productSummary(p)) + '</p>' +
-      '<div class="detail-meta">' + meta.map(function (item) {
-        return '<div><small>' + esc(item[0]) + '</small><strong>' + esc(item[1]) + '</strong></div>';
-      }).join('') + '</div>' +
+      '<table class="spec-table detail-spec-table"><tbody>' + specRows(p) + '</tbody></table>' +
       '<div class="detail-actions"><a class="btn btn-primary btn-lg" href="' + wa + '" target="_blank" rel="noopener">' + esc(t('common.inquireWa')) + '</a>' +
       '<a class="btn btn-outline btn-lg" href="contact.html?product=' + encodeURIComponent(nm + ' ' + p.item_no) + '">' + esc(t('prod.inquire')) + '</a>' +
       '<button type="button" class="btn btn-outline btn-lg detail-add' + (inquiryIds.indexOf(p.id) >= 0 ? ' added' : '') + '" data-inquiry-toggle="' + esc(p.id) + '">' + esc(inquiryIds.indexOf(p.id) >= 0 ? t('common.added') : t('common.addInquiry')) + '</button></div>' +
-      '<p class="detail-note">' + esc(t('prod.note')) + '</p></div>' +
-      '<div class="detail-section"><h2>' + esc(t('prod.specs')) + '</h2>' +
-      '<table class="spec-table"><tbody>' + specRows(p) + '</tbody></table></div>';
+      '</div>';
     var rel = $('#relatedProducts');
     if (rel) {
       var others = (SITE.products || []).filter(function (x) { return x.id !== p.id && x.category === p.category; }).slice(0, 4);
