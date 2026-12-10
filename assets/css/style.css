@@ -160,7 +160,7 @@ svg { display: block; }
 }
 .hero-product-grid { position: relative; z-index: 1; inline-size: min(100%, 430px); display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .hero-product { position: relative; display: block; background: #fff; border: 1px solid var(--green-line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-sm); }
-.hero-product img { display: block; inline-size: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; }
+.hero-product img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; }
 .hero-product span { position: absolute; inset-block-end: 8px; inset-inline-start: 8px; background: rgba(6,40,26,.88); color: #fff; border-radius: 99px; padding: 3px 8px; font-size: 10px; font-weight: 800; letter-spacing: .4px; }
 .hero-note {
   position: absolute; z-index: 2; inset-block-end: 0; inset-inline-end: 0; background: #fff;
