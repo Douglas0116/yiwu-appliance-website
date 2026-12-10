@@ -152,13 +152,13 @@ svg { display: block; }
 .hero-copy h1 .text-green { background: linear-gradient(95deg, #00b862, var(--green) 45%, #00e07c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 .hero-sub { font-size: 14px; color: var(--muted); max-inline-size: 520px; margin: 0 0 22px; line-height: 1.75; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
-.hero-visual { position: relative; min-block-size: 390px; display: grid; place-items: center; padding-block-end: 34px; }
+.hero-visual { position: relative; min-block-size: 0; display: grid; place-items: center; padding-block-end: 68px; }
 .hero-visual::before {
   content: ''; position: absolute; inline-size: 300px; block-size: 300px; border-radius: 50%;
   border: 1px dashed rgba(0,207,110,.35); inset-block-start: 22px; inset-inline-start: 50%;
   transform: translateX(-50%); pointer-events: none;
 }
-.hero-product-grid { position: relative; z-index: 1; inline-size: min(100%, 520px); display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.hero-product-grid { position: relative; z-index: 1; inline-size: min(100%, 430px); display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .hero-product { position: relative; display: block; background: #fff; border: 1px solid var(--green-line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-sm); }
 .hero-product img { display: block; inline-size: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; }
 .hero-product span { position: absolute; inset-block-end: 8px; inset-inline-start: 8px; background: rgba(6,40,26,.88); color: #fff; border-radius: 99px; padding: 3px 8px; font-size: 10px; font-weight: 800; letter-spacing: .4px; }
@@ -368,7 +368,7 @@ svg { display: block; }
   .main-nav a { padding: 10px 4px; border-block-end: 1px solid var(--line); }
   .hero::after { display: none; }
   .hero-inner { grid-template-columns: 1fr; padding-block: 38px 30px; gap: 12px; }
-  .hero-visual { min-block-size: 0; padding-block-end: 38px; } .hero-product-grid { inline-size: min(100%, 460px); gap: 9px; }
+  .hero-visual { min-block-size: 0; padding-block-end: 68px; } .hero-product-grid { inline-size: min(100%, 400px); gap: 9px; }
   .hero-visual::before { inline-size: 240px; block-size: 240px; }
   .stats-grid { grid-template-columns: 1fr 1fr; }
   .stat-item:nth-child(2) { border-inline-end: 0; }
