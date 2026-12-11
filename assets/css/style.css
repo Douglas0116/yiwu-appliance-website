@@ -482,3 +482,29 @@ body.inquiry-open { overflow:hidden; }
   .detail-media { padding: 22px; max-block-size: 430px; }
   .detail-media img { max-inline-size: min(100%, 360px); max-block-size: min(100%, 360px); }
 }
+
+/* ---------- 手机端类目筛选折叠 ---------- */
+.toolbar-toggle { display:none; }
+.toolbar-body { display:contents; }
+.catalog-tools { flex:1 1 100%; }
+@media (max-width:760px) {
+  .toolbar { padding:8px; margin-bottom:14px; }
+  .toolbar-toggle {
+    display:flex; align-items:center; gap:8px; width:100%; min-height:44px;
+    border:0; border-radius:11px; padding:9px 12px; background:var(--green-soft);
+    color:var(--ink); font:inherit; font-size:13px; font-weight:800; cursor:pointer; text-align:start;
+  }
+  .toolbar-toggle-current {
+    margin-inline-start:auto; max-width:46%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+    color:var(--green-dark); font-size:12px; font-weight:750;
+  }
+  .toolbar-chevron { flex:0 0 auto; font-size:18px; line-height:1; transition:transform .2s; }
+  .toolbar.open .toolbar-chevron { transform:rotate(180deg); }
+  .toolbar-body { display:none; padding:12px 4px 4px; }
+  .toolbar.open .toolbar-body { display:block; }
+  .toolbar .filter-tabs { gap:7px; }
+  .toolbar .filter-tab { padding:8px 13px; font-size:12.5px; }
+  .toolbar .search-box { min-inline-size:0; margin-top:12px; }
+  .toolbar .search-box input { min-height:42px; font-size:13px; }
+  .toolbar .catalog-tools { margin-top:12px; }
+}

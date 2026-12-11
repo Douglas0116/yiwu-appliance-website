@@ -348,6 +348,7 @@
   var visibleLimit = 24;
   var catalogInitialized = false;
   var catalogBound = false;
+  var toolbarOpen = false;
   function filteredProducts() {
     var list = (SITE.products || []).filter(function (p) {
       if (activeCat !== 'all' && p.category !== activeCat) return false;
@@ -375,6 +376,18 @@
     if (sortMode !== 'featured') params.set('sort', sortMode);
     if (onlyHot) params.set('hot', '1');
     history.replaceState(null, '', 'categories.html' + (params.toString() ? '?' + params.toString() : ''));
+  }
+  function renderToolbarToggle() {
+    var toolbar = $('#catalogToolbar');
+    var toggle = $('#toolbarToggle');
+    var current = $('#toolbarCurrent');
+    if (!toolbar || !toggle) return;
+    toolbar.classList.toggle('open', toolbarOpen);
+    toggle.setAttribute('aria-expanded', toolbarOpen ? 'true' : 'false');
+    if (current) {
+      var cat = (SITE.categories || []).filter(function (c) { return c.key === activeCat; })[0];
+      current.textContent = cat ? tr(cat.name) : t('common.all');
+    }
   }
   function renderCatalog() {
     var grid = $('#catalogGrid');
@@ -412,11 +425,13 @@
           activeCat = b.getAttribute('data-cat');
           activeSub = 'all';
           visibleLimit = 24;
+          if (window.innerWidth <= 760) toolbarOpen = false;
           syncCatalogUrl();
           renderCategoriesPage();
         });
       });
     }
+    renderToolbarToggle();
     var tools = $('#catalogTools');
     if (tools) {
       var subs = [];
@@ -445,6 +460,11 @@
     }
     if (!catalogBound) {
       catalogBound = true;
+      var toolbarToggle = $('#toolbarToggle');
+      if (toolbarToggle) toolbarToggle.addEventListener('click', function () {
+        toolbarOpen = !toolbarOpen;
+        renderToolbarToggle();
+      });
       var timer = null;
       if (search) search.addEventListener('input', function () {
         clearTimeout(timer);
