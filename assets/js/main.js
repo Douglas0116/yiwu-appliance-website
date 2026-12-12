@@ -348,7 +348,7 @@
   var visibleLimit = 24;
   var catalogInitialized = false;
   var catalogBound = false;
-  var toolbarOpen = false;
+  var toolbarOpen = window.innerWidth > 760;
   function filteredProducts() {
     var list = (SITE.products || []).filter(function (p) {
       if (activeCat !== 'all' && p.category !== activeCat) return false;
@@ -603,7 +603,7 @@
     if (waButton) waButton.addEventListener('click', function () {
       var data = collectForm(form);
       if (data.website) return;
-      if (!validInquiry(data)) { showInvalid(); return; }
+      if (!data.name || !data.message || (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))) { showInvalid(); return; }
       window.open(waLink('Hello MIXDOR, I would like to send an inquiry.\n\n' + inquiryBody(data)), '_blank', 'noopener');
     });
     form.addEventListener('submit', function (e) {
